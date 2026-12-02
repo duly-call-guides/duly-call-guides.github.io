@@ -12,6 +12,9 @@ li{border-bottom:1px solid var(--line)}
 li a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none}
 li a:hover{color:var(--cyan)}
 #none{display:none}
+.ng{margin-top:12vh;text-align:center}.ng h1{margin-bottom:12px}.ng p{color:var(--muted)}.ng strong{color:var(--fg)}
+.ng button{font:inherit;padding:10px 22px;border-radius:10px;border:1px solid var(--line);border-left:6px solid var(--cyan);background:var(--card);color:var(--fg);cursor:pointer}
+.ng button:hover{color:var(--cyan)}.ng button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}.ng-small{font-size:.9rem}.ng-small a{color:var(--cyan)}
 </style></head><body><main class="wrap">
 <h1>Call guides</h1><p>39 department guides. Type to filter.</p>
 <label for="q" style="position:absolute;left:-9999px">Filter guides</label>
@@ -105,6 +108,25 @@ const RULES=[
  [/switchboard|operator/,'switchboard.html'],
  [/urolog|\buro\b/,'urology.html']
 ];
+/* Non-Central, non-Switchboard skill: show a short message, count down, then try to close the window.
+   Browsers only allow window.close() on windows opened by script, so if it stays open, ask the agent to close it. */
+function noGuide(){
+ const SECONDS=5;
+ document.title='No call guide';
+ const m=document.querySelector('main');
+ m.innerHTML=`<div class="ng"><h1>No call guide for this call</h1>
+  <p id="ng-msg">This window will close in <strong id="ng-n">${SECONDS}</strong> seconds.</p>
+  <p><button id="ng-close" type="button">Close now</button></p>
+  <p class="ng-small"><a href="./">Browse all call guides</a></p></div>`;
+ const msg=document.getElementById('ng-msg'), num=document.getElementById('ng-n');
+ function tryClose(){
+  window.close();
+  setTimeout(()=>{ if(!window.closed){ msg.innerHTML='<strong>This window could not close automatically. Please close it.</strong>'; } },400);
+ }
+ document.getElementById('ng-close').addEventListener('click',()=>{clearInterval(t);tryClose()});
+ let n=SECONDS;
+ const t=setInterval(()=>{n--; if(n>0){num.textContent=n} else {clearInterval(t);tryClose()}},1000);
+}
 function norm(v){return (v||'').toLowerCase().replace(/[^a-z0-9&]+/g,' ').replace(/&/g,' ').trim()}
 function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re.test(n))return page}return null}
 (function(){
@@ -112,6 +134,7 @@ function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re
  if(!skill)return;
  const n=norm(skill), sb=/switchboard/.test(n), central=sb||/\bcentral\b/.test(n), page=sb?(matchGuide(skill.replace(/switchboard|central/ig,' '))||'switchboard.html'):(central?matchGuide(skill.replace(/central/ig,' ')):null);
  if(page&&!debug){location.replace(page);return}
+ if(!central&&!debug){noGuide();return}
  const box=document.createElement('p');box.id='route';
  box.textContent=debug?`Skill "${skill}" → ${central?(page||'no guide matched'):'not a Central or Switchboard skill, no guide opened'}`:
    (central?`No guide is mapped to skill "${skill}". Pick one below.`:'');
