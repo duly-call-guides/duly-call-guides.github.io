@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Connector test: Central</title><style>
+:root{--bg:#F6F8FB;--fg:#16233A;--muted:#52627C;--accent:#12305B;--ok:#0F7A3D;--okbg:#E5F5EC;--cyan:#0A8FC4;--card:#FFFFFF;--line:#D3DCE9}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;--bg:#0E1626;--fg:#E6ECF5;--muted:#A4B4CB;--accent:#8FD0F5;--ok:#7BE0A6;--okbg:#123326;--cyan:#6CC4F0;--card:#16233A;--line:#2B3A55}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:40px 20px}
+.banner{background:var(--okbg);border-left:8px solid var(--ok);border-radius:10px;padding:18px 22px}
+.banner h1{margin:0;font-size:1.8rem;line-height:1.2;color:var(--ok)}.banner p{margin:6px 0 0}
+h2{font-size:1.1rem;color:var(--accent);margin:28px 0 8px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:8px 12px;border-top:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;width:48%}
+tr:first-child th,tr:first-child td{border-top:0}
+button{font:inherit;padding:10px 20px;border-radius:10px;border:1px solid var(--line);border-left:6px solid var(--cyan);background:var(--card);color:var(--fg);cursor:pointer}
+button:hover{color:var(--cyan)}button:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+#closeResult{color:var(--muted)}a{color:var(--cyan)}
+</style></head><body><main class="wrap">
+<div class="banner"><h1>Connector test passed: Central path</h1><p>Five9 opened the call guide page and the router sent this skill to the test guide.</p></div>
+<h2>What Five9 sent</h2><table id="diag"></table>
+<h2>Auto-close check</h2>
+<p><button id="closeBtn" type="button">Try to close this window</button></p>
+<p id="closeResult">If the window closes, office-skill windows can auto-close in this setup.</p>
+<p><a href="./">Back to all call guides</a></p>
+</main><script>
+const p=new URLSearchParams(location.search),e=v=>String(v).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+const rows=[['Skill received',p.get('skill')||'(none)'],['Campaign received',p.get('campaign')||'(none)'],['Loaded at',new Date().toLocaleString()],
+ ['Opened by a script (opener found)',window.opener?'Yes':'No / not detectable'],['History entries in this tab',history.length],['Inside a frame',window.top!==window.self?'Yes':'No']];
+document.getElementById('diag').innerHTML=rows.map(r=>`<tr><th>${e(r[0])}</th><td>${e(r[1])}</td></tr>`).join('');
+document.getElementById('closeBtn').addEventListener('click',()=>{window.close();setTimeout(()=>{if(!window.closed)document.getElementById('closeResult').innerHTML='<strong>Edge blocked the close.</strong> Office-skill windows will show the "please close it" message in this setup.'},400)});
+</script></body></html>

@@ -15,6 +15,9 @@ li a:hover{color:var(--cyan)}
 .ng{margin-top:12vh;text-align:center}.ng h1{margin-bottom:12px}.ng p{color:var(--muted)}.ng strong{color:var(--fg)}
 .ng button{font:inherit;padding:10px 22px;border-radius:10px;border:1px solid var(--line);border-left:6px solid var(--cyan);background:var(--card);color:var(--fg);cursor:pointer}
 .ng button:hover{color:var(--cyan)}.ng button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}.ng-small{font-size:.9rem}.ng-small a{color:var(--cyan)}
+.ng-diag{margin:32px auto 0;max-width:560px;text-align:left;border:1px solid var(--line);border-radius:10px;padding:14px 18px;background:var(--card)}
+.ng-diag h2{font-size:1.05rem;margin:0 0 8px;color:var(--accent)}.ng-diag table{width:100%;border-collapse:collapse;font-size:.92rem}
+.ng-diag th,.ng-diag td{text-align:left;padding:5px 6px;border-top:1px solid var(--line);vertical-align:top}.ng-diag th{color:var(--muted);font-weight:600;width:52%}
 </style></head><body><main class="wrap">
 <h1>Call guides</h1><p>39 department guides. Type to filter.</p>
 <label for="q" style="position:absolute;left:-9999px">Filter guides</label>
@@ -68,6 +71,7 @@ q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;li.
    Only skills containing "central" or "switchboard" auto-open a guide. Add &debug=1 to see the match without redirecting.
    Rules are checked top to bottom; first match wins, so specific rules come first. */
 const RULES=[
+ [/\bdavid test\b/,'test-central.html'],
  [/gyn ?onc|gynecologic onc/,'gyn-onc.html'],
  [/high ?risk ?breast|\bhrb\b/,'high-risk-breast.html'],
  [/mammo/,'radiology-mammo.html'],
@@ -118,6 +122,11 @@ function noGuide(){
   <p id="ng-msg">This window will close in <strong id="ng-n">${SECONDS}</strong> seconds.</p>
   <p><button id="ng-close" type="button">Close now</button></p>
   <p class="ng-small"><a href="./">Browse all call guides</a></p></div>`;
+ if(/david practice test/.test(norm(new URLSearchParams(location.search).get('skill')))){
+  const d=document.createElement('div');d.className='ng-diag';
+  d.innerHTML='<h2>Practice test: no-guide path</h2>'+diagRows();
+  m.querySelector('.ng').appendChild(d);
+ }
  const msg=document.getElementById('ng-msg'), num=document.getElementById('ng-n');
  function tryClose(){
   window.close();
@@ -127,13 +136,20 @@ function noGuide(){
  let n=SECONDS;
  const t=setInterval(()=>{n--; if(n>0){num.textContent=n} else {clearInterval(t);tryClose()}},1000);
 }
+function diagRows(){
+ const p=new URLSearchParams(location.search), e=v=>String(v).replace(/[<>&"]/g,c=>({'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]));
+ const rows=[['Skill received',p.get('skill')||'(none)'],['Campaign received',p.get('campaign')||'(none)'],
+  ['Loaded at',new Date().toLocaleString()],['Opened by a script (opener found)',window.opener?'Yes':'No / not detectable'],
+  ['History entries in this tab',history.length],['Inside a frame',window.top!==window.self?'Yes':'No']];
+ return '<table>'+rows.map(r=>`<tr><th>${e(r[0])}</th><td>${e(r[1])}</td></tr>`).join('')+'</table>';
+}
 function norm(v){return (v||'').toLowerCase().replace(/[^a-z0-9&]+/g,' ').replace(/&/g,' ').trim()}
 function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re.test(n))return page}return null}
 (function(){
  const p=new URLSearchParams(location.search), skill=p.get('skill')||'', debug=p.get('debug')==='1';
  if(!skill)return;
  const n=norm(skill), sb=/switchboard/.test(n), central=sb||/\bcentral\b/.test(n), page=sb?(matchGuide(skill.replace(/switchboard|central/ig,' '))||'switchboard.html'):(central?matchGuide(skill.replace(/central/ig,' ')):null);
- if(page&&!debug){location.replace(page);return}
+ if(page&&!debug){location.replace(page==='test-central.html'?page+location.search:page);return}
  if(!central&&!debug){noGuide();return}
  const box=document.createElement('p');box.id='route';
  box.textContent=debug?`Skill "${skill}" → ${central?(page||'no guide matched'):'not a Central or Switchboard skill, no guide opened'}`:
