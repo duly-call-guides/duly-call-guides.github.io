@@ -60,4 +60,61 @@ li a:hover{color:var(--cyan)}
 </main><script>
 const q=document.getElementById('q'),li=[...document.querySelectorAll('#list li')],none=document.getElementById('none');
 q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;li.forEach(l=>{const s=l.textContent.toLowerCase().includes(v);l.style.display=s?'':'none';n+=s});none.style.display=n?'none':'block'});
+</script><script>
+/* Five9 connector router. Connector passes ?skill=<Call.skill_name>&campaign=<Call.campaign_name>.
+   Only skills containing "central" auto-open a guide. Add &debug=1 to see the match without redirecting.
+   Rules are checked top to bottom; first match wins, so specific rules come first. */
+const RULES=[
+ [/gyn ?onc|gynecologic onc/,'gyn-onc.html'],
+ [/high ?risk ?breast|\bhrb\b/,'high-risk-breast.html'],
+ [/mammo/,'radiology-mammo.html'],
+ [/dexa/,'radiology-dexa.html'],
+ [/\bmri\b/,'radiology-mri.html'],
+ [/\bpet\b|nuc/,'radiology-pet-nuclear.html'],
+ [/ultrasound|sono|\bus\b/,'radiology-ultrasound.html'],
+ [/allerg|asthma/,'allergy-asthma.html'],
+ [/bone ?health|fracture/,'bone-health.html'],
+ [/cardio/,'cardiology.html'],
+ [/chiro/,'chiropractic.html'],
+ [/derm/,'dermatology.html'],
+ [/diabet|\bdsme\b|\bcde\b/,'diabetic-education.html'],
+ [/\bent\b|otolaryn/,'ent.html'],
+ [/endo/,'endocrinology.html'],
+ [/gastro|\bgi\b/,'gastroenterology.html'],
+ [/surg|plastic/,'general-surgery.html'],
+ [/hem ?onc|hematol|\bheme?\b/,'hematology.html'],
+ [/oncol|\bonc\b/,'oncology.html'],
+ [/\bicc\b|immediate care/,'icc.html'],
+ [/infectious|\bid\b/,'infectious-disease.html'],
+ [/infusion/,'infusion.html'],
+ [/my ?chart/,'mychart-support.html'],
+ [/nephro/,'nephrology.html'],
+ [/neuro/,'neurology.html'],
+ [/ob ?gyn|\bob\b|\bgyn\b/,'obgyn.html'],
+ [/ophth|\beye\b/,'ophthalmology.html'],
+ [/spine/,'spine.html'],
+ [/pain/,'pain-management.html'],
+ [/physiatr|\bpm ?r\b/,'physiatry.html'],
+ [/ortho|\bmsk\b/,'ortho.html'],
+ [/pediatric|\bpeds?\b/,'pediatrics.html'],
+ [/podiat/,'podiatry.html'],
+ [/primary|family med|internal med|\bfp\b|\bfm\b|\bim\b/,'primary-care.html'],
+ [/pt ?ot|physical therapy|occupational|\bpt\b|\bot\b|rehab/,'pt-ot.html'],
+ [/pulm/,'pulmonary.html'],
+ [/rheum/,'rheumatology.html'],
+ [/switchboard|operator/,'switchboard.html'],
+ [/urolog|\buro\b/,'urology.html']
+];
+function norm(v){return (v||'').toLowerCase().replace(/[^a-z0-9&]+/g,' ').replace(/&/g,' ').trim()}
+function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re.test(n))return page}return null}
+(function(){
+ const p=new URLSearchParams(location.search), skill=p.get('skill')||'', debug=p.get('debug')==='1';
+ if(!skill)return;
+ const n=norm(skill), central=/\bcentral\b/.test(n), page=central?matchGuide(skill.replace(/central/ig,' ')):null;
+ if(page&&!debug){location.replace(page);return}
+ const box=document.createElement('p');box.id='route';
+ box.textContent=debug?`Skill "${skill}" → ${central?(page||'no guide matched'):'not a Central skill, no guide opened'}`:
+   (central?`No guide is mapped to skill "${skill}". Pick one below.`:'');
+ if(box.textContent)document.querySelector('h1').after(box);
+})();
 </script></body></html>
