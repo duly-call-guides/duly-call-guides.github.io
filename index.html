@@ -62,7 +62,7 @@ const q=document.getElementById('q'),li=[...document.querySelectorAll('#list li'
 q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;li.forEach(l=>{const s=l.textContent.toLowerCase().includes(v);l.style.display=s?'':'none';n+=s});none.style.display=n?'none':'block'});
 </script><script>
 /* Five9 connector router. Connector passes ?skill=<Call.skill_name>&campaign=<Call.campaign_name>.
-   Only skills containing "central" auto-open a guide. Add &debug=1 to see the match without redirecting.
+   Only skills containing "central" or "switchboard" auto-open a guide. Add &debug=1 to see the match without redirecting.
    Rules are checked top to bottom; first match wins, so specific rules come first. */
 const RULES=[
  [/gyn ?onc|gynecologic onc/,'gyn-onc.html'],
@@ -110,10 +110,10 @@ function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re
 (function(){
  const p=new URLSearchParams(location.search), skill=p.get('skill')||'', debug=p.get('debug')==='1';
  if(!skill)return;
- const n=norm(skill), central=/\bcentral\b/.test(n), page=central?matchGuide(skill.replace(/central/ig,' ')):null;
+ const n=norm(skill), sb=/switchboard/.test(n), central=sb||/\bcentral\b/.test(n), page=sb?(matchGuide(skill.replace(/switchboard|central/ig,' '))||'switchboard.html'):(central?matchGuide(skill.replace(/central/ig,' ')):null);
  if(page&&!debug){location.replace(page);return}
  const box=document.createElement('p');box.id='route';
- box.textContent=debug?`Skill "${skill}" → ${central?(page||'no guide matched'):'not a Central skill, no guide opened'}`:
+ box.textContent=debug?`Skill "${skill}" → ${central?(page||'no guide matched'):'not a Central or Switchboard skill, no guide opened'}`:
    (central?`No guide is mapped to skill "${skill}". Pick one below.`:'');
  if(box.textContent)document.querySelector('h1').after(box);
 })();
