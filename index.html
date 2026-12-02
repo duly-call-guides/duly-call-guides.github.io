@@ -1,0 +1,63 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Call guides</title><style>
+:root{--bg:#F6F8FB;--fg:#16233A;--muted:#52627C;--accent:#12305B;--cyan:#0A8FC4;--card:#FFFFFF;--line:#D3DCE9;}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;--bg:#0E1626;--fg:#E6ECF5;--muted:#A4B4CB;--accent:#8FD0F5;--cyan:#6CC4F0;--card:#16233A;--line:#2B3A55;}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:760px;margin:0 auto;padding:36px 20px 48px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 6px;color:var(--accent)}
+p{color:var(--muted);margin:0 0 20px}
+input{width:100%;font:inherit;padding:10px 14px;border:1px solid var(--line);border-left:6px solid var(--cyan);border-radius:10px;background:var(--card);color:var(--fg)}
+input:focus-visible,a:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+ul{list-style:none;padding:0;margin:18px 0 0;border-top:1px solid var(--line)}
+li{border-bottom:1px solid var(--line)}
+li a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none}
+li a:hover{color:var(--cyan)}
+#none{display:none}
+</style></head><body><main class="wrap">
+<h1>Call guides</h1><p>39 department guides. Type to filter.</p>
+<label for="q" style="position:absolute;left:-9999px">Filter guides</label>
+<input id="q" type="search" placeholder="Search by department" autocomplete="off">
+<ul id="list">
+<li><a href="allergy-asthma.html">Allergy and Asthma</a></li>
+<li><a href="bone-health.html">Bone Health Clinic</a></li>
+<li><a href="cardiology.html">Cardiology</a></li>
+<li><a href="chiropractic.html">Chiropractic</a></li>
+<li><a href="dermatology.html">Dermatology</a></li>
+<li><a href="diabetic-education.html">Diabetic Education</a></li>
+<li><a href="endocrinology.html">Endocrinology</a></li>
+<li><a href="ent.html">ENT (Otolaryngology)</a></li>
+<li><a href="gastroenterology.html">Gastroenterology</a></li>
+<li><a href="gyn-onc.html">Gyn Onc</a></li>
+<li><a href="hematology.html">Hematology</a></li>
+<li><a href="high-risk-breast.html">High Risk Breast</a></li>
+<li><a href="icc.html">Immediate Care Center (ICC)</a></li>
+<li><a href="infectious-disease.html">Infectious Disease</a></li>
+<li><a href="infusion.html">Infusion</a></li>
+<li><a href="mychart-support.html">MyChart support</a></li>
+<li><a href="nephrology.html">Nephrology</a></li>
+<li><a href="neurology.html">Neurology</a></li>
+<li><a href="obgyn.html">OB/GYN</a></li>
+<li><a href="oncology.html">Oncology</a></li>
+<li><a href="ophthalmology.html">Ophthalmology</a></li>
+<li><a href="ortho.html">Orthopedics (MSK)</a></li>
+<li><a href="pain-management.html">Pain Management</a></li>
+<li><a href="pediatrics.html">Pediatrics</a></li>
+<li><a href="physiatry.html">Physiatry</a></li>
+<li><a href="pt-ot.html">Physical Therapy and Occupational Therapy</a></li>
+<li><a href="podiatry.html">Podiatry</a></li>
+<li><a href="primary-care.html">Primary Care</a></li>
+<li><a href="pulmonary.html">Pulmonary</a></li>
+<li><a href="radiology-dexa.html">Radiology: Dexa</a></li>
+<li><a href="radiology-mammo.html">Radiology: Mammography</a></li>
+<li><a href="radiology-mri.html">Radiology: MRI</a></li>
+<li><a href="radiology-pet-nuclear.html">Radiology: PET and Nuclear Medicine</a></li>
+<li><a href="radiology-ultrasound.html">Radiology: Ultrasound</a></li>
+<li><a href="rheumatology.html">Rheumatology</a></li>
+<li><a href="spine.html">Spine</a></li>
+<li><a href="general-surgery.html">Surgery: General and Plastic Surgery</a></li>
+<li><a href="switchboard.html">Switchboard</a></li>
+<li><a href="urology.html">Urology</a></li>
+</ul><p id="none">No guide matches that search.</p>
+</main><script>
+const q=document.getElementById('q'),li=[...document.querySelectorAll('#list li')],none=document.getElementById('none');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;li.forEach(l=>{const s=l.textContent.toLowerCase().includes(v);l.style.display=s?'':'none';n+=s});none.style.display=n?'none':'block'});
+</script></body></html>

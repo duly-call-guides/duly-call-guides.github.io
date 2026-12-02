@@ -1,0 +1,1941 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Immediate Care Center (ICC) call guide</title><style>
+:root{--bg:#F6F8FB;--fg:#16233A;--muted:#52627C;--accent:#12305B;--cyan:#0A8FC4;--card:#FFFFFF;--line:#D3DCE9;--paper:#FFFFFF;--tint:#EAF4FB;--warn:#FFF3D1;--warnline:#C58B1B;}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;--bg:#0E1626;--fg:#E6ECF5;--muted:#A4B4CB;--accent:#8FD0F5;--cyan:#6CC4F0;--card:#16233A;--line:#2B3A55;--paper:#F4F7FB;--tint:#17304A;--warn:#3A3115;--warnline:#D9A93B;}}
+*{box-sizing:border-box}
+html{scroll-padding-top:84px}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+a{color:var(--cyan)}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header .wrap>p,header .rules,.when,details,.note,section>p,section>h2,section>h3{max-width:760px}
+header{padding:36px 0 8px}
+h1{font-size:2rem;line-height:1.2;margin:0 0 10px;color:var(--accent);letter-spacing:-.01em}
+h2{font-size:1.5rem;line-height:1.25;margin:0 0 6px;color:var(--accent)}
+h3{font-size:1.1rem;margin:26px 0 8px;color:var(--accent)}
+.lede{font-size:1.1rem;color:var(--muted);margin:0 0 18px}
+.rules{background:var(--card);border:1px solid var(--line);border-left:6px solid var(--cyan);border-radius:10px;padding:16px 20px;margin:18px 0}
+.rules h2{font-size:1.1rem;margin-bottom:8px}
+.rules ol{margin:0;padding-left:22px}.rules li{margin:6px 0}
+nav.jump{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 0}
+nav.jump .wrap{display:flex;flex-wrap:wrap;gap:6px 8px}
+nav.jump a{font-size:.88rem;text-decoration:none;color:var(--fg);background:var(--card);border:1px solid var(--line);padding:5px 11px;border-radius:999px}
+nav.jump a:hover{border-color:var(--cyan)}
+section{padding:34px 0 10px;border-bottom:1px solid var(--line)}
+section:last-of-type{border-bottom:0}
+.when{color:var(--muted);margin:0 0 14px}
+.chart{background:var(--paper);border:1px solid var(--line);border-radius:12px;padding:14px 8px;margin:14px 0}
+.chart svg{display:block;width:100%;height:auto;max-width:900px;margin:0 auto}
+.chart svg g[id^="jump__"]{cursor:pointer}
+.chart svg text[data-go]:hover{text-decoration:underline;fill:#0B3F7A}
+.chart svg text[data-go]:focus-visible{outline:2px solid var(--cyan)}
+.chart svg g[id^="jump__"]:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+.key{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:.88rem;color:var(--muted);margin:10px 0 0}
+.key span{display:inline-flex;align-items:center;gap:6px}
+.key i{width:14px;height:14px;border-radius:4px;border:2px solid;display:inline-block}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin:12px 0;padding:0}
+summary{cursor:pointer;padding:12px 16px;font-weight:600;color:var(--accent)}
+details[open] summary{border-bottom:1px solid var(--line)}
+details .in{padding:6px 18px 14px}
+details ul{padding-left:20px;margin:8px 0}details li{margin:5px 0}
+.note{background:var(--warn);border:1px solid var(--warnline);border-radius:10px;padding:12px 16px;margin:14px 0;font-size:.97rem}
+.top{font-size:.9rem;margin:6px 0 0}
+.tbl{overflow-x:auto;margin:10px 0;border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;font-size:.93rem;background:var(--card)}
+th,td{padding:8px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--tint);color:var(--accent)}
+tr:last-child td{border-bottom:0}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+@media (max-width:640px){.two{grid-template-columns:1fr}body{font-size:16px}h1{font-size:1.6rem}}
+footer{padding:24px 0 60px;color:var(--muted);font-size:.9rem}
+
+details.secd{background:transparent;border:0;border-radius:0;margin:0;max-width:none}
+details.secd>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;padding:12px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+details.secd>summary::-webkit-details-marker{display:none}
+details.secd>summary::before{content:"\25B8";font-size:1.2rem;color:var(--accent);flex:none}
+details.secd[open]>summary::before{content:"\25BE"}
+details.secd[open]>summary{border-bottom:1px solid var(--line);border-radius:12px 12px 0 0}
+details.secd>summary h2{margin:0;font-size:1.25rem;max-width:none}
+details.secd>.secbody{padding:14px 4px 6px}
+section.sec-closed{padding:8px 0 4px;border-bottom:0}
+.chart{overflow-x:auto}
+details:has(.chart){max-width:none}
+</style></head><body id="top">
+<header><div class="wrap"><h1>Immediate Care Center (ICC) call guide</h1><p class="lede">A step-by-step guide for handling inbound Immediate Care Center and Express Care calls. Scroll down the chart, answer each question, and open a section when a yellow box tells you to.</p>
+<div class="rules"><h2>Five rules for every call</h2><ol><li>Confirm who you are speaking with before you share anything: two identifiers, and check for release restrictions. No match, no PHI.</li><li>Check the ED list first. Never offer ICC as an alternative to the Emergency Department. When in doubt about a possible emergency, tell the caller to call 911.</li><li>ICC visits are same day only: Sick/Injury in decision tree 8049, then ICC, then the ICC tree 8072. Book them sooner than 1 hour out. Under 2 months old: Epic denies, and a fever workup under 2 months is ED now.</li><li>BCBS Community patients: do NOT offer ICC. Offer the PCP, then a PA/NP, then associates in the same office.</li><li>Check what each ICC can treat before you book. Do not book abdominal pain, shortness of breath or OB/GYN complaints in the last 2 hours. No chest discomfort evaluation at Westmont, Lockport or Saddlewood.</li></ol></div></div></header>
+<nav class="jump" aria-label="Jump to a section"><div class="wrap"><a href="#sec-main">Whole call</a><a href="#sec-ed">2 Emergency or ICC</a><a href="#sec-sched">3 Scheduling</a><a href="#sec-loc">4 Locations</a><a href="#sec-staff">5 ICC staff calls</a><a href="#sec-privacy">6 Privacy</a><a href="#sec-lang">7 Interpreter</a><a href="#sec-epic">8 Epic down</a><a href="#sec-ref">Reference</a></div></nav>
+<main><div class="wrap"><section id="sec-main"><h2>The whole call, start to finish</h2><p class="when">Start at the top and follow the arrows down. Answer each yes/no question in order. Yellow boxes are links: tap one to open the detailed steps, then come back.</p><div class="chart" aria-label="Main call flow"><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" role="img" viewBox="0.00 0.00 758.00 2527.30">
+<g id="c1-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 2343.3)">
+<title>G</title>
+<!-- start -->
+<g id="c1-node1" class="node">
+<title>start</title>
+<ellipse fill="#12305b" stroke="#12305b" stroke-width="1.4" cx="218" cy="-2314.55" rx="87.86" ry="25"/>
+<text text-anchor="start" x="174" y="-2312.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Call starts</text>
+</g>
+<!-- d_epic -->
+<g id="c1-node2" class="node">
+<title>d_epic</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="350.29,-2236.8 284.15,-2254.8 151.86,-2254.8 85.72,-2236.8 151.86,-2218.8 284.15,-2218.8 350.29,-2236.8"/>
+<text text-anchor="start" x="145.5" y="-2234.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is Epic available?</text>
+</g>
+<!-- start&#45;&gt;d_epic -->
+<g id="c1-edge1" class="edge">
+<title>start-&gt;d_epic</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-2289.58C218,-2281.48 218,-2272.4 218,-2264.13"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-2263.9 218,-2254.9 214.85,-2263.9 221.15,-2263.9"/>
+</g>
+<!-- l_epic -->
+<g id="jump__sec-epic__l_epic" class="node">
+<title>l_epic</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M582,-2258.8C582,-2258.8 426,-2258.8 426,-2258.8 420,-2258.8 414,-2252.8 414,-2246.8 414,-2246.8 414,-2226.8 414,-2226.8 414,-2220.8 420,-2214.8 426,-2214.8 426,-2214.8 582,-2214.8 582,-2214.8 588,-2214.8 594,-2220.8 594,-2226.8 594,-2226.8 594,-2246.8 594,-2246.8 594,-2252.8 588,-2258.8 582,-2258.8"/>
+<text text-anchor="start" x="426" y="-2240.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 8</text>
+<text text-anchor="start" x="426" y="-2225.8" font-family="Helvetica,sans-Serif" font-size="15.00">Epic downtime steps</text>
+</g>
+<!-- d_epic&#45;&gt;l_epic -->
+<g id="c1-edge2" class="edge">
+<title>d_epic-&gt;l_epic</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M350.54,-2236.8C368.83,-2236.8 387.35,-2236.8 404.9,-2236.8"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="404.97,-2239.95 413.97,-2236.8 404.97,-2233.65 404.97,-2239.95"/>
+<text text-anchor="middle" x="382.2" y="-2243.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- s1 -->
+<g id="c1-node4" class="node">
+<title>s1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M346.83,-2169.80C346.83,-2169.80 89.17,-2169.80 89.17,-2169.80 83.17,-2169.80 77.17,-2163.80 77.17,-2157.80 77.17,-2157.80 77.17,-2017.80 77.17,-2017.80 77.17,-2011.80 83.17,-2005.80 89.17,-2005.80 89.17,-2005.80 346.83,-2005.80 346.83,-2005.80 352.83,-2005.80 358.83,-2011.80 358.83,-2017.80 358.83,-2017.80 358.83,-2157.80 358.83,-2157.80 358.83,-2163.80 352.83,-2169.80 346.83,-2169.80"/>
+<text text-anchor="start" x="89.17" y="-2151.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Step 1: Open the call</text><text text-anchor="start" x="89.17" y="-2136.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Use the Duly greeting:</text><text text-anchor="start" x="89.17" y="-2121.80" font-family="Helvetica,sans-Serif" font-size="15.00">"Hello, thank you for calling</text><text text-anchor="start" x="89.17" y="-2106.80" font-family="Helvetica,sans-Serif" font-size="15.00">Duly Health and Care. My name is</text><text text-anchor="start" x="89.17" y="-2091.80" font-family="Helvetica,sans-Serif" font-size="15.00">___, how may I support you</text><text text-anchor="start" x="89.17" y="-2076.80" font-family="Helvetica,sans-Serif" font-size="15.00">today?"</text><text text-anchor="start" x="89.17" y="-2061.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Repeat the request and say you</text><text text-anchor="start" x="89.17" y="-2046.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">can help:</text><text text-anchor="start" x="89.17" y="-2031.80" font-family="Helvetica,sans-Serif" font-size="15.00">"I'll take a look into</text><text text-anchor="start" x="89.17" y="-2016.80" font-family="Helvetica,sans-Serif" font-size="15.00">___________ and help out"</text></g>
+<!-- d_epic&#45;&gt;s1 -->
+<g id="c1-edge3" class="edge">
+<title>d_epic-&gt;s1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-2218.79C218,-2208.13 218,-2193.7 218,-2179.11"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-2179.04 218,-2170.04 214.85,-2179.04 221.15,-2179.04"/>
+<text text-anchor="middle" x="236.5" y="-2188.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_lang -->
+<g id="c1-node5" class="node">
+<title>d_lang</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="399.03,-1937.80 308.52,-1968.86 127.49,-1968.86 36.98,-1937.80 127.49,-1906.75 308.52,-1906.75 399.03,-1937.80"/>
+<text text-anchor="start" x="117" y="-1941.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Does the caller need an</text>
+<text text-anchor="start" x="165.5" y="-1926.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">interpreter?</text>
+</g>
+<!-- s1&#45;&gt;d_lang -->
+<g id="c1-edge4" class="edge">
+<title>s1-&gt;d_lang</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-2005.73C218,-1996.39 218,-1986.79 218,-1977.87"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1977.86 218,-1968.86 214.85,-1977.86 221.15,-1977.86"/>
+</g>
+<!-- l_lang -->
+<g id="jump__sec-lang__l_lang" class="node">
+<title>l_lang</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M738,-1974.80C738,-1974.80 480,-1974.80 480,-1974.80 474,-1974.80 468,-1968.80 468,-1962.80 468,-1962.80 468,-1912.80 468,-1912.80 468,-1906.80 474,-1900.80 480,-1900.80 480,-1900.80 738,-1900.80 738,-1900.80 744,-1900.80 750,-1906.80 750,-1912.80 750,-1912.80 750,-1962.80 750,-1962.80 750,-1968.80 744,-1974.80 738,-1974.80"/>
+<text text-anchor="start" x="480" y="-1956.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 7</text>
+<text text-anchor="start" x="480" y="-1941.80" font-family="Helvetica,sans-Serif" font-size="15.00">Language Line</text>
+<text text-anchor="start" x="480" y="-1926.80" font-family="Helvetica,sans-Serif" font-size="15.00">Transfer campaign: IB D Language</text>
+<text text-anchor="start" x="480" y="-1911.80" font-family="Helvetica,sans-Serif" font-size="15.00">Line or 150 (Language Line)</text>
+</g>
+<!-- d_lang&#45;&gt;l_lang -->
+<g id="c1-edge5" class="edge">
+<title>d_lang-&gt;l_lang</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M399.2,-1937.80C419.12,-1937.80 439.23,-1937.80 458.72,-1937.80"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="458.92,-1940.95 467.92,-1937.80 458.92,-1934.65 458.92,-1940.95"/>
+<text text-anchor="middle" x="433.64" y="-1944.60" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- s2 -->
+<g id="step2" class="node">
+<title>s2</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M344.5,-1855.80C344.5,-1855.80 91.5,-1855.80 91.5,-1855.80 85.5,-1855.80 79.5,-1849.80 79.5,-1843.80 79.5,-1843.80 79.5,-1736.80 79.5,-1736.80 79.5,-1730.80 85.5,-1724.80 91.5,-1724.80 91.5,-1724.80 344.5,-1724.80 344.5,-1724.80 350.5,-1724.80 356.5,-1730.80 356.5,-1736.80 356.5,-1736.80 356.5,-1843.80 356.5,-1843.80 356.5,-1849.80 350.5,-1855.80 344.5,-1855.80"/>
+<text text-anchor="start" x="91.5" y="-1837.80" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Step 2: Confirm who is calling</text>
+<text text-anchor="start" x="91.5" y="-1822.80" font-family="Helvetica,sans-Serif" font-size="15.00">Ask: "May I have the patient's</text>
+<text text-anchor="start" x="91.5" y="-1807.80" font-family="Helvetica,sans-Serif" font-size="15.00">name and date of birth?"</text>
+<text text-anchor="start" x="91.5" y="-1792.80" font-family="Helvetica,sans-Serif" font-size="15.00">Match two identifiers to the</text>
+<text text-anchor="start" x="91.5" y="-1777.80" font-family="Helvetica,sans-Serif" font-size="15.00">chart in Epic</text>
+<text text-anchor="start" x="91.5" y="-1762.80" font-family="Helvetica,sans-Serif" font-size="15.00">Check the chart for release</text>
+<text text-anchor="start" x="91.5" y="-1747.80" font-family="Helvetica,sans-Serif" font-size="15.00">restrictions</text>
+<text text-anchor="start" x="91.5" y="-1735.20" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the privacy checks</text>
+</g>
+<!-- d_lang&#45;&gt;s2 -->
+<g id="c1-edge6" class="edge">
+<title>d_lang-&gt;s2</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-1906.65C218,-1894.45 218,-1879.78 218,-1865.06"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1864.91 218,-1855.91 214.85,-1864.91 221.15,-1864.91"/>
+<text text-anchor="middle" x="233.5" y="-1874.60" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- d_auth -->
+<g id="c1-node8" class="node">
+<title>d_auth</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="387.03,-1650.53 302.52,-1693.58 133.49,-1693.58 48.98,-1650.53 133.49,-1607.48 302.52,-1607.48 387.03,-1650.53"/>
+<text text-anchor="start" x="124.5" y="-1662.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Does the caller match</text>
+<text text-anchor="start" x="126" y="-1647.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">the chart, or are they</text>
+<text text-anchor="start" x="167.5" y="-1632.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">authorized?</text>
+</g>
+<!-- s2&#45;&gt;d_auth -->
+<g id="c1-edge7" class="edge">
+<title>s2-&gt;d_auth</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-1724.45C218,-1717.25 218,-1710.00 218,-1703.00"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1702.64 218,-1693.64 214.85,-1702.64 221.15,-1702.64"/>
+</g>
+<!-- x_auth -->
+<g id="c1-node9" class="node">
+<title>x_auth</title>
+<path fill="#f5e8e8" stroke="#8e2f2f" stroke-width="1.4" d="M691,-1693.53C691,-1693.53 463,-1693.53 463,-1693.53 457,-1693.53 451,-1687.53 451,-1681.53 451,-1681.53 451,-1619.53 451,-1619.53 451,-1613.53 457,-1607.53 463,-1607.53 463,-1607.53 691,-1607.53 691,-1607.53 697,-1607.53 703,-1613.53 703,-1619.53 703,-1619.53 703,-1681.53 703,-1681.53 703,-1687.53 697,-1693.53 691,-1693.53"/>
+<text text-anchor="start" x="463" y="-1675.53" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Stop: you cannot help</text>
+<text text-anchor="start" x="463" y="-1660.53" font-family="Helvetica,sans-Serif" font-size="15.00">Share no PHI</text>
+<text text-anchor="start" x="463" y="-1645.53" font-family="Helvetica,sans-Serif" font-size="15.00">Speak only with the patient or</text>
+<text text-anchor="start" x="463" y="-1630.53" font-family="Helvetica,sans-Serif" font-size="15.00">an authorized person</text>
+<text text-anchor="start" x="463" y="-1617.93" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">then go to Step 4</text>
+</g>
+<!-- d_auth&#45;&gt;x_auth -->
+<g id="c1-edge8" class="edge">
+<title>d_auth-&gt;x_auth</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M387.25,-1650.53C405.51,-1650.53 423.91,-1650.53 441.7,-1650.53"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="441.94,-1653.68 450.94,-1650.53 441.94,-1647.38 441.94,-1653.68"/>
+<text text-anchor="middle" x="419.01" y="-1657.33" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- d_hr -->
+<g id="c1-node10" class="node">
+<title>d_hr</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="421.12,-1518.98 319.56,-1562.03 116.45,-1562.03 14.89,-1518.98 116.45,-1475.93 319.56,-1475.93 421.12,-1518.98"/>
+<text text-anchor="start" x="103.5" y="-1530.48" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Do they want to change an</text>
+<text text-anchor="start" x="115.5" y="-1515.48" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">email, phone number or</text>
+<text text-anchor="start" x="110" y="-1500.48" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">login? (high-risk request)</text>
+</g>
+<!-- d_auth&#45;&gt;d_hr -->
+<g id="c1-edge9" class="edge">
+<title>d_auth-&gt;d_hr</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-1607.47C218,-1595.93 218,-1583.29 218,-1571.29"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1571.27 218,-1562.27 214.85,-1571.27 221.15,-1571.27"/>
+<text text-anchor="middle" x="236.5" y="-1581.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- l_hr -->
+<g id="jump__high-risk__l_hr" class="node">
+<title>l_hr</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M688,-1540.98C688,-1540.98 502,-1540.98 502,-1540.98 496,-1540.98 490,-1534.98 490,-1528.98 490,-1528.98 490,-1508.98 490,-1508.98 490,-1502.98 496,-1496.98 502,-1496.98 502,-1496.98 688,-1496.98 688,-1496.98 694,-1496.98 700,-1502.98 700,-1508.98 700,-1508.98 700,-1528.98 700,-1528.98 700,-1534.98 694,-1540.98 688,-1540.98"/>
+<text text-anchor="start" x="502" y="-1522.98" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 6</text>
+<text text-anchor="start" x="502" y="-1507.98" font-family="Helvetica,sans-Serif" font-size="15.00">High-risk request checks</text>
+</g>
+<!-- d_hr&#45;&gt;l_hr -->
+<g id="c1-edge10" class="edge">
+<title>d_hr-&gt;l_hr</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M421.13,-1518.98C441.47,-1518.98 461.59,-1518.98 480.52,-1518.98"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="480.72,-1522.13 489.72,-1518.98 480.72,-1515.83 480.72,-1522.13"/>
+<text text-anchor="middle" x="455.66" y="-1525.78" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- step3 -->
+<g id="step3" class="node">
+<title>step3</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M355.5,-1430.70C355.5,-1430.70 80.5,-1430.70 80.5,-1430.70 74.5,-1430.70 68.5,-1424.70 68.5,-1418.70 68.5,-1418.70 68.5,-1383.70 68.5,-1383.70 68.5,-1377.70 74.5,-1371.70 80.5,-1371.70 80.5,-1371.70 355.5,-1371.70 355.5,-1371.70 361.5,-1371.70 367.5,-1377.70 367.5,-1383.70 367.5,-1383.70 367.5,-1418.70 367.5,-1418.70 367.5,-1424.70 361.5,-1430.70 355.5,-1430.70"/>
+<text text-anchor="start" x="80.5" y="-1412.70" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Step 3: Find out why they called</text>
+<text text-anchor="start" x="80.5" y="-1397.70" font-family="Helvetica,sans-Serif" font-size="15.00">Check the questions in order.</text>
+<text text-anchor="start" x="80.5" y="-1382.70" font-family="Helvetica,sans-Serif" font-size="15.00">Urgent items come first.</text>
+</g>
+<!-- d_hr&#45;&gt;step3 -->
+<g id="c1-edge11" class="edge">
+<title>d_hr-&gt;step3</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-1475.85C218,-1464.14 218,-1451.48 218,-1440.03"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1439.74 218,-1430.74 214.85,-1439.74 221.15,-1439.74"/>
+<text text-anchor="middle" x="233.5" y="-1449.50" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- d_e -->
+<g id="c1-node13" class="node">
+<title>d_e</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="436.01,-1223.95 327.01,-1340.46 109,-1340.46 -0,-1223.95 109,-1107.43 327.01,-1107.43 436.01,-1223.95"/>
+<text text-anchor="start" x="114" y="-1280.45" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Does the caller describe</text>
+<text text-anchor="start" x="94.5" y="-1265.45" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">an emergency, or a symptom</text>
+<text text-anchor="start" x="155.5" y="-1250.45" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">on the ED list?</text>
+<text text-anchor="start" x="129" y="-1235.45" font-family="Helvetica,sans-Serif" font-size="15.00">Severe bleeding, stroke</text>
+<text text-anchor="start" x="120.5" y="-1220.45" font-family="Helvetica,sans-Serif" font-size="15.00">symptoms, severe trouble</text>
+<text text-anchor="start" x="123.5" y="-1205.45" font-family="Helvetica,sans-Serif" font-size="15.00">breathing, major trauma,</text>
+<text text-anchor="start" x="127" y="-1190.45" font-family="Helvetica,sans-Serif" font-size="15.00">mental health concerns,</text>
+<text text-anchor="start" x="142" y="-1175.45" font-family="Helvetica,sans-Serif" font-size="15.00">severe chest pain or</text>
+<text text-anchor="start" x="185.5" y="-1160.45" font-family="Helvetica,sans-Serif" font-size="15.00">pressure</text>
+</g>
+<!-- step3&#45;&gt;d_e -->
+<g id="c1-edge12" class="edge">
+<title>step3-&gt;d_e</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-1371.66C218,-1365.10 218,-1357.72 218,-1349.85"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1349.77 218,-1340.77 214.85,-1349.77 221.15,-1349.77"/>
+</g>
+<!-- l_d_e -->
+<g id="jump__sec-ed__l_d_e" class="node">
+<title>l_d_e</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M659.5,-1245.95C659.5,-1245.95 516.5,-1245.95 516.5,-1245.95 510.5,-1245.95 504.5,-1239.95 504.5,-1233.95 504.5,-1233.95 504.5,-1213.95 504.5,-1213.95 504.5,-1207.95 510.5,-1201.95 516.5,-1201.95 516.5,-1201.95 659.5,-1201.95 659.5,-1201.95 665.5,-1201.95 671.5,-1207.95 671.5,-1213.95 671.5,-1213.95 671.5,-1233.95 671.5,-1233.95 671.5,-1239.95 665.5,-1245.95 659.5,-1245.95"/>
+<text text-anchor="start" x="516.5" y="-1227.95" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 2</text>
+<text text-anchor="start" x="516.5" y="-1212.95" font-family="Helvetica,sans-Serif" font-size="15.00">Emergency or ICC?</text>
+</g>
+<!-- d_e&#45;&gt;l_d_e -->
+<g id="c1-edge13" class="edge">
+<title>d_e-&gt;l_d_e</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M436.18,-1223.95C456.68,-1223.95 476.63,-1223.95 494.96,-1223.95"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="495.1,-1227.10 504.1,-1223.95 495.1,-1220.80 495.1,-1227.10"/>
+<text text-anchor="middle" x="470.26" y="-1230.75" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_s -->
+<g id="c1-node15" class="node">
+<title>d_s</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="404.33,-1006.67 311.17,-1062.21 124.84,-1062.21 31.68,-1006.67 124.84,-951.12 311.17,-951.12 404.33,-1006.67"/>
+<text text-anchor="start" x="114" y="-1025.67" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Schedule a sick or injury</text>
+<text text-anchor="start" x="130" y="-1010.67" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">visit, or an ICC visit?</text>
+<text text-anchor="start" x="126.5" y="-995.67" font-family="Helvetica,sans-Serif" font-size="15.00">Decision trees 8049 and</text>
+<text text-anchor="start" x="198" y="-980.67" font-family="Helvetica,sans-Serif" font-size="15.00">8072</text>
+</g>
+<!-- d_e&#45;&gt;d_s -->
+<g id="c1-edge14" class="edge">
+<title>d_e-&gt;d_s</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-1107.11C218,-1094.91 218,-1082.84 218,-1071.55"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-1071.26 218,-1062.26 214.85,-1071.26 221.15,-1071.26"/>
+<text text-anchor="middle" x="233.5" y="-1080.99" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- l_d_s -->
+<g id="jump__sec-sched__l_d_s" class="node">
+<title>l_d_s</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M643.5,-1028.67C643.5,-1028.67 484.5,-1028.67 484.5,-1028.67 478.5,-1028.67 472.5,-1022.67 472.5,-1016.67 472.5,-1016.67 472.5,-996.67 472.5,-996.67 472.5,-990.67 478.5,-984.67 484.5,-984.67 484.5,-984.67 643.5,-984.67 643.5,-984.67 649.5,-984.67 655.5,-990.67 655.5,-996.67 655.5,-996.67 655.5,-1016.67 655.5,-1016.67 655.5,-1022.67 649.5,-1028.67 643.5,-1028.67"/>
+<text text-anchor="start" x="484.5" y="-1010.67" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 3</text>
+<text text-anchor="start" x="484.5" y="-995.67" font-family="Helvetica,sans-Serif" font-size="15.00">Scheduling ICC visits</text>
+</g>
+<!-- d_s&#45;&gt;l_d_s -->
+<g id="c1-edge15" class="edge">
+<title>d_s-&gt;l_d_s</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M404.17,-1006.67C424.51,-1006.67 444.61,-1006.67 463.34,-1006.67"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="463.41,-1009.82 472.41,-1006.67 463.41,-1003.52 463.41,-1009.82"/>
+<text text-anchor="middle" x="438.34" y="-1013.47" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_i -->
+<g id="c1-node17" class="node">
+<title>d_i</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="403.19,-862.87 310.6,-905.92 125.41,-905.92 32.82,-862.87 125.41,-819.82 310.6,-819.82 403.19,-862.87"/>
+<text text-anchor="start" x="129" y="-874.37" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">A question about ICC</text>
+<text text-anchor="start" x="114.5" y="-859.37" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">hours, locations or what</text>
+<text text-anchor="start" x="154" y="-844.37" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">the ICC treats?</text>
+</g>
+<!-- d_s&#45;&gt;d_i -->
+<g id="c1-edge16" class="edge">
+<title>d_s-&gt;d_i</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-950.84C218,-939.16 218,-926.86 218,-915.31"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-915.23 218,-906.23 214.85,-915.23 221.15,-915.23"/>
+<text text-anchor="middle" x="233.5" y="-924.94" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- l_d_i -->
+<g id="jump__sec-loc__l_d_i" class="node">
+<title>l_d_i</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M706,-884.87C706,-884.87 484,-884.87 484,-884.87 478,-884.87 472,-878.87 472,-872.87 472,-872.87 472,-852.87 472,-852.87 472,-846.87 478,-840.87 484,-840.87 484,-840.87 706,-840.87 706,-840.87 712,-840.87 718,-846.87 718,-852.87 718,-852.87 718,-872.87 718,-872.87 718,-878.87 712,-884.87 706,-884.87"/>
+<text text-anchor="start" x="484" y="-866.87" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 4</text>
+<text text-anchor="start" x="484" y="-851.87" font-family="Helvetica,sans-Serif" font-size="15.00">ICC locations, hours and lines</text>
+</g>
+<!-- d_i&#45;&gt;l_d_i -->
+<g id="c1-edge17" class="edge">
+<title>d_i-&gt;l_d_i</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M403.47,-862.87C423.54,-862.87 443.66,-862.87 462.92,-862.87"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="463,-866.02 472,-862.87 463,-859.72 463,-866.02"/>
+<text text-anchor="middle" x="437.68" y="-869.67" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_o -->
+<g id="c1-node19" class="node">
+<title>d_o</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="413.29,-719.07 315.65,-774.62 120.36,-774.62 22.72,-719.07 120.36,-663.53 315.65,-663.53 413.29,-719.07"/>
+<text text-anchor="start" x="119" y="-738.07" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">A call from ICC staff, or</text>
+<text text-anchor="start" x="128.5" y="-723.07" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">about a prescription,</text>
+<text text-anchor="start" x="108.5" y="-708.07" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">results or pharmacy at an</text>
+<text text-anchor="start" x="199.5" y="-693.07" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">ICC?</text>
+</g>
+<!-- d_i&#45;&gt;d_o -->
+<g id="c1-edge18" class="edge">
+<title>d_i-&gt;d_o</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-819.71C218,-808.46 218,-796.04 218,-783.90"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-783.70 218,-774.70 214.85,-783.70 221.15,-783.70"/>
+<text text-anchor="middle" x="233.5" y="-793.39" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- l_d_o -->
+<g id="jump__sec-staff__l_d_o" class="node">
+<title>l_d_o</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M686.5,-741.07C686.5,-741.07 493.5,-741.07 493.5,-741.07 487.5,-741.07 481.5,-735.07 481.5,-729.07 481.5,-729.07 481.5,-709.07 481.5,-709.07 481.5,-703.07 487.5,-697.07 493.5,-697.07 493.5,-697.07 686.5,-697.07 686.5,-697.07 692.5,-697.07 698.5,-703.07 698.5,-709.07 698.5,-709.07 698.5,-729.07 698.5,-729.07 698.5,-735.07 692.5,-741.07 686.5,-741.07"/>
+<text text-anchor="start" x="493.5" y="-723.07" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to Section 5</text>
+<text text-anchor="start" x="493.5" y="-708.07" font-family="Helvetica,sans-Serif" font-size="15.00">ICC staff and related calls</text>
+</g>
+<!-- d_o&#45;&gt;l_d_o -->
+<g id="c1-edge19" class="edge">
+<title>d_o-&gt;l_d_o</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M413.26,-719.07C433.31,-719.07 453.22,-719.07 472.05,-719.07"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="472.2,-722.22 481.2,-719.07 472.2,-715.92 472.2,-722.22"/>
+<text text-anchor="middle" x="447.33" y="-725.87" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- x_o -->
+<g id="c1-node21" class="node">
+<title>x_o</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M341.5,-618.55C341.5,-618.55 94.5,-618.55 94.5,-618.55 88.5,-618.55 82.5,-612.55 82.5,-606.55 82.5,-606.55 82.5,-499.55 82.5,-499.55 82.5,-493.55 88.5,-487.55 94.5,-487.55 94.5,-487.55 341.5,-487.55 341.5,-487.55 347.5,-487.55 353.5,-493.55 353.5,-499.55 353.5,-499.55 353.5,-606.55 353.5,-606.55 353.5,-612.55 347.5,-618.55 341.5,-618.55"/>
+<text text-anchor="start" x="94.5" y="-600.55" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">None of these?</text>
+<text text-anchor="start" x="94.5" y="-585.55" font-family="Helvetica,sans-Serif" font-size="15.00">Ask more questions</text>
+<text text-anchor="start" x="94.5" y="-570.55" font-family="Helvetica,sans-Serif" font-size="15.00">Check the Reference section and</text>
+<text text-anchor="start" x="94.5" y="-555.55" font-family="Helvetica,sans-Serif" font-size="15.00">the ICC site tables for the</text>
+<text text-anchor="start" x="94.5" y="-540.55" font-family="Helvetica,sans-Serif" font-size="15.00">lines and nurse pools</text>
+<text text-anchor="start" x="94.5" y="-525.55" font-family="Helvetica,sans-Serif" font-size="15.00">Never guess; try to de-escalate</text>
+<text text-anchor="start" x="94.5" y="-510.55" font-family="Helvetica,sans-Serif" font-size="15.00">before escalating to leadership</text>
+<text text-anchor="start" x="94.5" y="-497.95" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">then go to Step 4</text>
+</g>
+<!-- d_o&#45;&gt;x_o -->
+<g id="c1-edge20" class="edge">
+<title>d_o-&gt;x_o</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-663.46C218,-652.02 218,-639.78 218,-627.78"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-627.67 218,-618.67 214.85,-627.67 221.15,-627.67"/>
+<text text-anchor="middle" x="233.5" y="-637.35" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- step4 -->
+<g id="step4" class="node">
+<title>step4</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M341,-456.55C341,-456.55 95,-456.55 95,-456.55 89,-456.55 83,-450.55 83,-444.55 83,-444.55 83,-319.55 83,-319.55 83,-313.55 89,-307.55 95,-307.55 95,-307.55 341,-307.55 341,-307.55 347,-307.55 353,-313.55 353,-319.55 353,-319.55 353,-444.55 353,-444.55 353,-450.55 347,-456.55 341,-456.55"/>
+<text text-anchor="start" x="95" y="-438.55" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Step 4: Recap</text>
+<text text-anchor="start" x="95" y="-423.55" font-family="Helvetica,sans-Serif" font-size="15.00">Reason for the call and what you</text>
+<text text-anchor="start" x="95" y="-408.55" font-family="Helvetica,sans-Serif" font-size="15.00">did</text>
+<text text-anchor="start" x="95" y="-393.55" font-family="Helvetica,sans-Serif" font-size="15.00">Which ICC, the date and time</text>
+<text text-anchor="start" x="95" y="-378.55" font-family="Helvetica,sans-Serif" font-size="15.00">What to bring: photo ID,</text>
+<text text-anchor="start" x="95" y="-363.55" font-family="Helvetica,sans-Serif" font-size="15.00">insurance card, medication list,</text>
+<text text-anchor="start" x="95" y="-348.55" font-family="Helvetica,sans-Serif" font-size="15.00">payment method</text>
+<text text-anchor="start" x="95" y="-333.55" font-family="Helvetica,sans-Serif" font-size="15.00">Anything that could not be done</text>
+<text text-anchor="start" x="95" y="-318.55" font-family="Helvetica,sans-Serif" font-size="15.00">and where it was sent</text>
+</g>
+<!-- x_o&#45;&gt;step4 -->
+<g id="c1-edge21" class="edge">
+<title>x_o-&gt;step4</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-487.19C218,-480.19 218,-473.00 218,-465.82"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-465.75 218,-456.75 214.85,-465.75 221.15,-465.75"/>
+</g>
+<!-- d_more -->
+<g id="c1-node23" class="node">
+<title>d_more</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="400.16,-245.52 309.08,-276.58 126.93,-276.58 35.85,-245.52 126.93,-214.47 309.08,-214.47 400.16,-245.52"/>
+<text text-anchor="start" x="116.5" y="-249.52" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Anything else the caller</text>
+<text text-anchor="start" x="187.5" y="-234.52" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">needs?</text>
+</g>
+<!-- step4&#45;&gt;d_more -->
+<g id="c1-edge22" class="edge">
+<title>step4-&gt;d_more</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-307.49C218,-299.98 218,-292.58 218,-285.67"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-285.57 218,-276.57 214.85,-285.57 221.15,-285.57"/>
+</g>
+<!-- x_more -->
+<g id="jump__step3__x_more" class="node">
+<title>x_more</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M735,-275.02C735,-275.02 481,-275.02 481,-275.02 475,-275.02 469,-269.02 469,-263.02 469,-263.02 469,-228.02 469,-228.02 469,-222.02 475,-216.02 481,-216.02 481,-216.02 735,-216.02 735,-216.02 741,-216.02 747,-222.02 747,-228.02 747,-228.02 747,-263.02 747,-263.02 747,-269.02 741,-275.02 735,-275.02"/>
+<text text-anchor="start" x="481" y="-257.02" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Handle the new request</text>
+<text text-anchor="start" x="481" y="-242.02" font-family="Helvetica,sans-Serif" font-size="15.00">Go back to Step 3 and answer the</text>
+<text text-anchor="start" x="481" y="-227.02" font-family="Helvetica,sans-Serif" font-size="15.00">questions again</text>
+</g>
+<!-- d_more&#45;&gt;x_more -->
+<g id="c1-edge23" class="edge">
+<title>d_more-&gt;x_more</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M400.16,-245.52C420.11,-245.52 440.25,-245.52 459.72,-245.52"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="459.92,-248.67 468.92,-245.52 459.92,-242.37 459.92,-248.67"/>
+<text text-anchor="middle" x="434.54" y="-252.32" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- close -->
+<g id="c1-node25" class="node">
+<title>close</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M345.49,-169.50C345.49,-169.50 90.51,-169.50 90.51,-169.50 84.51,-169.50 78.51,-163.50 78.51,-157.50 78.51,-157.50 78.51,-2.50 78.51,-2.50 78.51,3.50 84.51,9.50 90.51,9.50 90.51,9.50 345.49,9.50 345.49,9.50 351.49,9.50 357.49,3.50 357.49,-2.50 357.49,-2.50 357.49,-157.50 357.49,-157.50 357.49,-163.50 351.49,-169.50 345.49,-169.50"/>
+<text text-anchor="start" x="90.51" y="-151.50" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Step 5: Close the call</text><text text-anchor="start" x="90.51" y="-136.50" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Say the PSAT survey statement:</text><text text-anchor="start" x="90.51" y="-121.50" font-family="Helvetica,sans-Serif" font-size="15.00">"There will be a short survey</text><text text-anchor="start" x="90.51" y="-106.50" font-family="Helvetica,sans-Serif" font-size="15.00">after our call. We would greatly</text><text text-anchor="start" x="90.51" y="-91.50" font-family="Helvetica,sans-Serif" font-size="15.00">appreciate your feedback by</text><text text-anchor="start" x="90.51" y="-76.50" font-family="Helvetica,sans-Serif" font-size="15.00">staying on the line today to</text><text text-anchor="start" x="90.51" y="-61.50" font-family="Helvetica,sans-Serif" font-size="15.00">complete it."</text><text text-anchor="start" x="90.51" y="-46.50" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Say the Duly thank-you closing:</text><text text-anchor="start" x="90.51" y="-31.50" font-family="Helvetica,sans-Serif" font-size="15.00">"Thank you for calling Duly</text><text text-anchor="start" x="90.51" y="-16.50" font-family="Helvetica,sans-Serif" font-size="15.00">Health &amp; Care today, have a</text><text text-anchor="start" x="90.51" y="-1.50" font-family="Helvetica,sans-Serif" font-size="15.00">great day/night."</text></g>
+<!-- d_more&#45;&gt;close -->
+<g id="c1-edge24" class="edge">
+<title>d_more-&gt;close</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,-214.30C218,-203.19 218,-190.46 218,-178.77"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,-178.66 218,-169.66 214.85,-178.66 221.15,-178.66"/>
+<text text-anchor="middle" x="233.5" y="-188.30" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- disp -->
+<g id="c1-node26" class="node">
+<title>disp</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M342,40.50C342,40.50 94,40.50 94,40.50 88,40.50 82,46.50 82,52.50 82,52.50 82,87.50 82,87.50 82,93.50 88,99.50 94,99.50 94,99.50 342,99.50 342,99.50 348,99.50 354,93.50 354,87.50 354,87.50 354,52.50 354,52.50 354,46.50 348,40.50 342,40.50"/>
+<text text-anchor="start" x="94" y="58.50" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Step 6: Finish up</text>
+<text text-anchor="start" x="94" y="73.50" font-family="Helvetica,sans-Serif" font-size="15.00">Choose the correct disposition</text>
+<text text-anchor="start" x="94" y="88.50" font-family="Helvetica,sans-Serif" font-size="15.00">Complete, accurate notes in Epic</text>
+</g>
+<!-- close&#45;&gt;disp -->
+<g id="c1-edge25" class="edge">
+<title>close-&gt;disp</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,9.82C218,16.57 218,23.87 218,30.96"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,31.42 218,40.42 214.85,31.42 221.15,31.42"/>
+</g>
+<!-- end -->
+<g id="c1-node27" class="node">
+<title>end</title>
+<ellipse fill="#12305b" stroke="#12305b" stroke-width="1.4" cx="218" cy="155.25" rx="80.72" ry="25"/>
+<text text-anchor="start" x="179" y="157.75" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00" fill="white">Call ends</text>
+</g>
+<!-- disp&#45;&gt;end -->
+<g id="c1-edge26" class="edge">
+<title>disp-&gt;end</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M218,99.65C218,106.51 218,113.88 218,120.93"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="221.15,121.25 218,130.25 214.85,121.25 221.15,121.25"/>
+</g>
+</g>
+</svg>
+</div><div class="key"><span><i style="background:#ECE9FA;border-color:#5A49B0"></i>Decision: answer yes or no</span><span><i style="background:#F2F8FD;border-color:#12305B"></i>Do this</span><span><i style="background:#E7F5E9;border-color:#3C8D45"></i>Hand-off</span><span><i style="background:#FDE9E6;border-color:#C0392B"></i>Urgent</span><span><i style="background:#F5E8E8;border-color:#8E2F2F"></i>Stop</span><span><i style="background:#FFF3D1;border-color:#C58B1B"></i>Tap to jump</span></div>
+<details><summary>Four things that are different at the ICC</summary><div class="in"><ul><li><b>ICC is never an alternative to the Emergency Department.</b> Check the ED list first. When in doubt about a possible emergency, the answer is 911.</li><li><b>ICC visits are same day only.</b> Pick Sick/Injury in decision tree 8049, then ICC, which opens the ICC tree 8072. The 1 hour rule for same-day visits does not apply to ICC or ECC.</li><li><b>BCBS Community patients: do NOT offer ICC.</b> Offer the PCP, then a PA/NP, then associates in the same office.</li><li><b>Each ICC treats different things.</b> Saddlewood Express Care has no ultrasound or CT, Lockport has no lab, and some visits cannot be booked in the last 2 hours.</li></ul></div></details><p class="top"><a href="#top">Back to the top</a></p></section><section id="sec-ed" class="sec-closed"><details class="secd"><summary><h2>Section 2: Emergency or ICC?</h2></summary><div class="secbody"><p class="when">Use this when a caller describes symptoms. Never offer ICC as an alternative to the Emergency Department. Not sure where to go? Patients can call Duly Immediate Care at 888-693-6437 and the team helps decide.</p><div class="chart" aria-label="Emergency or ICC"><svg role="img"
+ viewBox="0.00 0.00 774.52 918.74" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="sx1-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 914.74)">
+<title>G</title>
+<g id="sx1-node1" class="node">
+<title>e0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M324.02,-910.74C324.02,-910.74 94.02,-910.74 94.02,-910.74 88.02,-910.74 82.02,-904.74 82.02,-898.74 82.02,-898.74 82.02,-848.74 82.02,-848.74 82.02,-842.74 88.02,-836.74 94.02,-836.74 94.02,-836.74 324.02,-836.74 324.02,-836.74 330.02,-836.74 336.02,-842.74 336.02,-848.74 336.02,-848.74 336.02,-898.74 336.02,-898.74 336.02,-904.74 330.02,-910.74 324.02,-910.74"/>
+<text text-anchor="start" x="94.02" y="-892.74" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Caller describes symptoms</text>
+<text text-anchor="start" x="94.02" y="-877.74" font-family="Helvetica,sans-Serif" font-size="15.00">Never offer ICC as an</text>
+<text text-anchor="start" x="94.02" y="-862.74" font-family="Helvetica,sans-Serif" font-size="15.00">alternative to the Emergency</text>
+<text text-anchor="start" x="94.02" y="-847.74" font-family="Helvetica,sans-Serif" font-size="15.00">Department</text>
+</g>
+<g id="sx1-node7" class="node">
+<title>d_sx</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="371.49,-708.74 290.26,-744.6 127.79,-744.6 46.56,-708.74 127.79,-672.89 290.26,-672.89 371.49,-708.74"/>
+<text text-anchor="start" x="121.52" y="-712.74" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Does the caller have</text>
+<text text-anchor="start" x="131.02" y="-697.74" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">suicidal thoughts?</text>
+</g>
+<g id="sx1-edge5" class="edge">
+<title>e0&#45;&gt;d_sx</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M209.02,-836.57C209.02,-812.5 209.02,-780.69 209.02,-754.95"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="212.52,-754.7 209.02,-744.7 205.52,-754.7 212.52,-754.7"/>
+</g>
+<g id="sx1-node2" class="node">
+<title>d_911</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="418.07,-469.58 313.55,-566.91 104.5,-566.91 -0.02,-469.58 104.5,-372.25 313.55,-372.25 418.07,-469.58"/>
+<text text-anchor="start" x="93.02" y="-511.08" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is it a possible emergency?</text>
+<text text-anchor="start" x="120.02" y="-496.08" font-family="Helvetica,sans-Serif" font-size="15.00">Severe bleeding, stroke</text>
+<text text-anchor="start" x="111.52" y="-481.08" font-family="Helvetica,sans-Serif" font-size="15.00">symptoms, severe trouble</text>
+<text text-anchor="start" x="114.52" y="-466.08" font-family="Helvetica,sans-Serif" font-size="15.00">breathing, major trauma,</text>
+<text text-anchor="start" x="118.02" y="-451.08" font-family="Helvetica,sans-Serif" font-size="15.00">mental health concerns,</text>
+<text text-anchor="start" x="133.02" y="-436.08" font-family="Helvetica,sans-Serif" font-size="15.00">severe chest pain or</text>
+<text text-anchor="start" x="176.52" y="-421.08" font-family="Helvetica,sans-Serif" font-size="15.00">pressure</text>
+</g>
+<g id="sx1-node3" class="node">
+<title>x911</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.4" d="M747.52,-514.08C747.52,-514.08 498.52,-514.08 498.52,-514.08 492.52,-514.08 486.52,-508.08 486.52,-502.08 486.52,-502.08 486.52,-437.08 486.52,-437.08 486.52,-431.08 492.52,-425.08 498.52,-425.08 498.52,-425.08 747.52,-425.08 747.52,-425.08 753.52,-425.08 759.52,-431.08 759.52,-437.08 759.52,-437.08 759.52,-502.08 759.52,-502.08 759.52,-508.08 753.52,-514.08 747.52,-514.08"/>
+<text text-anchor="start" x="498.52" y="-496.08" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Tell the caller to call 911 or</text>
+<text text-anchor="start" x="498.52" y="-481.08" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">go to the nearest Emergency</text>
+<text text-anchor="start" x="498.52" y="-466.08" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Department</text>
+<text text-anchor="start" x="498.52" y="-451.08" font-family="Helvetica,sans-Serif" font-size="15.00">When in doubt about a possible</text>
+<text text-anchor="start" x="498.52" y="-436.08" font-family="Helvetica,sans-Serif" font-size="15.00">emergency: 911</text>
+</g>
+<g id="sx1-edge1" class="edge">
+<title>d_911&#45;&gt;x911</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M418.15,-469.58C437.8,-469.58 457.43,-469.58 476.33,-469.58"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="476.44,-473.08 486.44,-469.58 476.44,-466.08 476.44,-473.08"/>
+<text text-anchor="start" x="433.78" y="-477.38" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<g id="sx1-node4" class="node">
+<title>d_ed</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="403.18,-208.21 306.1,-327.63 111.95,-327.63 14.87,-208.21 111.95,-88.79 306.1,-88.79 403.18,-208.21"/>
+<text text-anchor="start" x="104.02" y="-263.21" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is it on the ED NOW list?</text>
+<text text-anchor="start" x="102.02" y="-248.21" font-family="Helvetica,sans-Serif" font-size="15.00">Sexual assault, uncontrolled</text>
+<text text-anchor="start" x="118.02" y="-233.21" font-family="Helvetica,sans-Serif" font-size="15.00">bleeding, non&#45;traumatic</text>
+<text text-anchor="start" x="146.52" y="-218.21" font-family="Helvetica,sans-Serif" font-size="15.00">inability to walk,</text>
+<text text-anchor="start" x="114.02" y="-203.21" font-family="Helvetica,sans-Serif" font-size="15.00">poisoning, sudden loss of</text>
+<text text-anchor="start" x="102.02" y="-188.21" font-family="Helvetica,sans-Serif" font-size="15.00">vision, fever workup under 2</text>
+<text text-anchor="start" x="117.02" y="-173.21" font-family="Helvetica,sans-Serif" font-size="15.00">months, suspected child</text>
+<text text-anchor="start" x="146.02" y="-158.21" font-family="Helvetica,sans-Serif" font-size="15.00">abuse, and more</text>
+<text text-anchor="start" x="152.02" y="-145.61" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the ED now list</text>
+</g>
+<g id="sx1-edge2" class="edge">
+<title>d_911&#45;&gt;d_ed</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M209.02,-372.37C209.02,-361.11 209.02,-349.48 209.02,-337.87"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="212.52,-337.68 209.02,-327.68 205.52,-337.68 212.52,-337.68"/>
+<text text-anchor="start" x="209.02" y="-347.22" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<g id="sx1-node5" class="node">
+<title>xed</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.4" d="M698.52,-245.21C698.52,-245.21 483.52,-245.21 483.52,-245.21 477.52,-245.21 471.52,-239.21 471.52,-233.21 471.52,-233.21 471.52,-183.21 471.52,-183.21 471.52,-177.21 477.52,-171.21 483.52,-171.21 483.52,-171.21 698.52,-171.21 698.52,-171.21 704.52,-171.21 710.52,-177.21 710.52,-183.21 710.52,-183.21 710.52,-233.21 710.52,-233.21 710.52,-239.21 704.52,-245.21 698.52,-245.21"/>
+<text text-anchor="start" x="483.52" y="-227.21" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">ED now</text>
+<text text-anchor="start" x="483.52" y="-212.21" font-family="Helvetica,sans-Serif" font-size="15.00">Tell the caller to go to the</text>
+<text text-anchor="start" x="483.52" y="-197.21" font-family="Helvetica,sans-Serif" font-size="15.00">Emergency Department now</text>
+<text text-anchor="start" x="483.52" y="-182.21" font-family="Helvetica,sans-Serif" font-size="15.00">Do not schedule an ICC visit</text>
+</g>
+<g id="sx1-edge3" class="edge">
+<title>d_ed&#45;&gt;xed</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M403.38,-208.21C423.07,-208.21 442.7,-208.21 461.46,-208.21"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="461.48,-211.71 471.48,-208.21 461.48,-204.71 461.48,-211.71"/>
+<text text-anchor="start" x="418.94" y="-216.01" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<g id="jump__sec&#45;sched__ok" class="node">
+<title>ok</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M309.52,-44C309.52,-44 108.52,-44 108.52,-44 102.52,-44 96.52,-38 96.52,-32 96.52,-32 96.52,-12 96.52,-12 96.52,-6 102.52,0 108.52,0 108.52,0 309.52,0 309.52,0 315.52,0 321.52,-6 321.52,-12 321.52,-12 321.52,-32 321.52,-32 321.52,-38 315.52,-44 309.52,-44"/>
+<text text-anchor="start" x="108.52" y="-26" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">ICC can treat it</text>
+<text text-anchor="start" x="108.52" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">Go to the scheduling steps</text>
+</g>
+<g id="sx1-edge4" class="edge">
+<title>d_ed&#45;&gt;ok</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M209.02,-88.98C209.02,-76.43 209.02,-64.58 209.02,-54.48"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="212.52,-54.26 209.02,-44.26 205.52,-54.26 212.52,-54.26"/>
+<text text-anchor="start" x="209.02" y="-63.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<g id="sx1-edge7" class="edge">
+<title>d_sx&#45;&gt;d_911</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M209.02,-672.75C209.02,-647.36 209.02,-611.57 209.02,-577.14"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="212.52,-577 209.02,-567 205.52,-577 212.52,-577"/>
+<text text-anchor="start" x="209.02" y="-586.54" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<g id="sx1-node8" class="node">
+<title>o_sx</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.4" d="M754.52,-805.74C754.52,-805.74 451.52,-805.74 451.52,-805.74 445.52,-805.74 439.52,-799.74 439.52,-793.74 439.52,-793.74 439.52,-623.74 439.52,-623.74 439.52,-617.74 445.52,-611.74 451.52,-611.74 451.52,-611.74 754.52,-611.74 754.52,-611.74 760.52,-611.74 766.52,-617.74 766.52,-623.74 766.52,-623.74 766.52,-793.74 766.52,-793.74 766.52,-799.74 760.52,-805.74 754.52,-805.74"/>
+<text text-anchor="start" x="451.52" y="-787.74" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">WARM transfer to the nurse line so</text>
+<text text-anchor="start" x="451.52" y="-772.74" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">the nurse can call 911</text>
+<text text-anchor="start" x="451.52" y="-757.74" font-family="Helvetica,sans-Serif" font-size="15.00">Has a PCP with Duly: warm transfer to</text>
+<text text-anchor="start" x="451.52" y="-742.74" font-family="Helvetica,sans-Serif" font-size="15.00">the Site Hotword. No PCP: warm transfer</text>
+<text text-anchor="start" x="451.52" y="-727.74" font-family="Helvetica,sans-Serif" font-size="15.00">to the Central Triage Hotword (XFER D</text>
+<text text-anchor="start" x="451.52" y="-712.74" font-family="Helvetica,sans-Serif" font-size="15.00">Central FP IM Hotword)</text>
+<text text-anchor="start" x="451.52" y="-697.74" font-family="Helvetica,sans-Serif" font-size="15.00">Always a warm transfer. Never a cold</text>
+<text text-anchor="start" x="451.52" y="-682.74" font-family="Helvetica,sans-Serif" font-size="15.00">transfer</text>
+<text text-anchor="start" x="451.52" y="-667.74" font-family="Helvetica,sans-Serif" font-size="15.00">Stay on the line until the nurse has</text>
+<text text-anchor="start" x="451.52" y="-652.74" font-family="Helvetica,sans-Serif" font-size="15.00">taken the call</text>
+<text text-anchor="start" x="451.52" y="-637.74" font-family="Helvetica,sans-Serif" font-size="15.00">You do NOT call 911. Do not hold the</text>
+<text text-anchor="start" x="451.52" y="-622.74" font-family="Helvetica,sans-Serif" font-size="15.00">caller longer than necessary</text>
+</g>
+<g id="sx1-edge6" class="edge">
+<title>d_sx&#45;&gt;o_sx</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M371.55,-708.74C390.6,-708.74 410.08,-708.74 429.27,-708.74"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="429.28,-712.24 439.28,-708.74 429.28,-705.24 429.28,-712.24"/>
+<text text-anchor="start" x="387.01" y="-716.54" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+</g>
+</svg>
+
+</div>
+<details id="ed-list"><summary>ED now list (do not schedule an ICC visit)</summary><div class="in"><h3>Go to the Emergency Department for (Duly Immediate Care quick guide)</h3><ul><li>Severe bleeding</li><li>Stroke symptoms</li><li>Severe trouble breathing</li><li>Major trauma</li><li>Mental health concerns</li><li>Severe chest pain or pressure</li></ul><h3>ICC and Express Care should NOT see these (ED NOW)</h3><div class="tbl"><table><tr><th>Condition</th><th>What to say</th></tr>
+<tr><td>Sexual assault</td><td>ED now</td></tr>
+<tr><td>Active stroke symptoms</td><td>ED now</td></tr>
+<tr><td>Uncontrolled bleeding</td><td>ED now</td></tr>
+<tr><td>Non-traumatic inability to walk</td><td>ED now</td></tr>
+<tr><td>Psychological complaints (besides anxiety)</td><td>ED now: needs a social worker consult</td></tr>
+<tr><td>Poisonings</td><td>ED now: needs long-term monitoring</td></tr>
+<tr><td>Non-trauma sudden loss of vision (one or both eyes)</td><td>ED now</td></tr>
+<tr><td>Fever workup under 2 months</td><td>ED now</td></tr>
+<tr><td>Suspected child abuse</td><td>ED now</td></tr>
+<tr><td>Active chest pain over 65 with risk factors</td><td>ED now</td></tr>
+</table></div><p>For a possible emergency, call 911.</p></div></details>
+<details><summary>What the ICC treats (Duly Immediate Care website)</summary><div class="in"><h3>Go to Duly Immediate Care for</h3><ul><li>Cuts and wounds</li><li>Burns and animal bites</li><li>Dehydration</li><li>Abdominal pain</li><li>Kidney stone symptoms</li><li>Asthma or wheezing</li><li>Sprains and possible broken bones</li><li>Fever, sore throat, ear pain, UTI or other common illnesses</li><li>Diagnostic testing (X-ray, CT, ultrasound, labs)</li><li>Chest discomfort or non-severe chest pain (available at most locations except Westmont, Lockport and South Naperville)</li></ul><h3>Conditions treated</h3><ul><li><b>Injuries:</b> sprains, minor fractures, cuts needing stitches, burns, animal bites, sports injuries</li><li><b>Illnesses:</b> cold and flu symptoms, sore throats, ear infections, sinus infections, COVID-19 symptoms, fevers, allergic reactions</li><li><b>Common concerns:</b> UTIs, kidney stones, skin rashes, seasonal allergies</li></ul><h3>Services</h3><ul><li><b>On-site imaging:</b> X-rays, CT scans and ultrasounds</li><li><b>Rapid lab testing:</b> strep, flu, COVID-19, pregnancy tests, blood work and urinalysis</li><li><b>Additional services:</b> vaccinations, minor procedures, wound care and prescription medications</li></ul></div></details>
+<details id="np-script"><summary>Scripting for a new patient with an urgent concern, when you cannot page or transfer</summary><div class="in"><ul><li>Thank the caller for contacting Duly and say you are sorry they are going through this.</li><li>ICC open: "We have a few ICC locations that you are welcome to go to if you feel that you need to be seen. I am not able to page the provider as you are not an established patient. But I can set you up for a new patient appt if you would like to establish care in the future."</li><li>After hours: "Our ICC is currently closed but you always have the option for another urgent care or the ER if you feel the need to be seen. I am not able to page the on-call provider as you are not an established patient, but I can set you up for a new patient appt if you would like to establish care in the future."</li></ul></div></details>
+<p class="top"><a href="#top">Back to the top</a></p></div></details></section><section id="sec-sched" class="sec-closed"><details class="secd"><summary><h2>Section 3: Scheduling ICC visits</h2></summary><div class="secbody"><p class="when">Use this when a caller wants a sick or injury visit and the ICC may be the right place. Use decision tree 8049 (Sick/Injury, then ICC), which opens the ICC tree 8072.</p>
+<h3 id="offer">Should you offer the ICC?</h3><div class="chart" aria-label="Should you offer the ICC"><svg role="img"
+ viewBox="0.00 0.00 798.00 740.05" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c3-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 736.05)">
+<title>G</title>
+<!-- s0 -->
+<g id="c3-node1" class="node">
+<title>s0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M432.5,-732.05C432.5,-732.05 196.5,-732.05 196.5,-732.05 190.5,-732.05 184.5,-726.05 184.5,-720.05 184.5,-720.05 184.5,-655.05 184.5,-655.05 184.5,-649.05 190.5,-643.05 196.5,-643.05 196.5,-643.05 432.5,-643.05 432.5,-643.05 438.5,-643.05 444.5,-649.05 444.5,-655.05 444.5,-655.05 444.5,-720.05 444.5,-720.05 444.5,-726.05 438.5,-732.05 432.5,-732.05"/>
+<text text-anchor="start" x="196.5" y="-714.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Caller wants a sick or injury</text>
+<text text-anchor="start" x="196.5" y="-699.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">visit</text>
+<text text-anchor="start" x="196.5" y="-684.05" font-family="Helvetica,sans-Serif" font-size="15.00">Not a hotword. Listen for</text>
+<text text-anchor="start" x="196.5" y="-669.05" font-family="Helvetica,sans-Serif" font-size="15.00">hotwords first and transfer to</text>
+<text text-anchor="start" x="196.5" y="-654.05" font-family="Helvetica,sans-Serif" font-size="15.00">the clinical team if necessary.</text>
+</g>
+<!-- d_bc -->
+<g id="c3-node2" class="node">
+<title>d_bc</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="486.56,-575.05 400.53,-606.11 228.47,-606.11 142.44,-575.05 228.47,-544 400.53,-544 486.56,-575.05"/>
+<text text-anchor="start" x="219" y="-579.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is the patient on BCBS</text>
+<text text-anchor="start" x="261.5" y="-564.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Community?</text>
+</g>
+<!-- s0&#45;&gt;d_bc -->
+<g id="c3-edge1" class="edge">
+<title>s0&#45;&gt;d_bc</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M314.5,-642.88C314.5,-633.75 314.5,-624.17 314.5,-615.21"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="317.65,-615.15 314.5,-606.15 311.35,-615.15 317.65,-615.15"/>
+</g>
+<!-- x_bc -->
+<g id="c3-node3" class="node">
+<title>x_bc</title>
+<path fill="#f5e8e8" stroke="#8e2f2f" stroke-width="1.4" d="M778,-612.05C778,-612.05 567,-612.05 567,-612.05 561,-612.05 555,-606.05 555,-600.05 555,-600.05 555,-550.05 555,-550.05 555,-544.05 561,-538.05 567,-538.05 567,-538.05 778,-538.05 778,-538.05 784,-538.05 790,-544.05 790,-550.05 790,-550.05 790,-600.05 790,-600.05 790,-606.05 784,-612.05 778,-612.05"/>
+<text text-anchor="start" x="567" y="-594.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Do NOT offer ICC</text>
+<text text-anchor="start" x="567" y="-579.05" font-family="Helvetica,sans-Serif" font-size="15.00">Offer the PCP, then a PA/NP,</text>
+<text text-anchor="start" x="567" y="-564.05" font-family="Helvetica,sans-Serif" font-size="15.00">then associates in the same</text>
+<text text-anchor="start" x="567" y="-549.05" font-family="Helvetica,sans-Serif" font-size="15.00">office</text>
+</g>
+<!-- d_bc&#45;&gt;x_bc -->
+<g id="c3-edge2" class="edge">
+<title>d_bc&#45;&gt;x_bc</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M486.68,-575.05C506.63,-575.05 526.69,-575.05 545.87,-575.05"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="545.92,-578.2 554.92,-575.05 545.92,-571.9 545.92,-578.2"/>
+<text text-anchor="middle" x="520.89" y="-581.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- o1 -->
+<g id="c3-node4" class="node">
+<title>o1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M436.5,-493.05C436.5,-493.05 192.5,-493.05 192.5,-493.05 186.5,-493.05 180.5,-487.05 180.5,-481.05 180.5,-481.05 180.5,-389.05 180.5,-389.05 180.5,-383.05 186.5,-377.05 192.5,-377.05 192.5,-377.05 436.5,-377.05 436.5,-377.05 442.5,-377.05 448.5,-383.05 448.5,-389.05 448.5,-389.05 448.5,-481.05 448.5,-481.05 448.5,-487.05 442.5,-493.05 436.5,-493.05"/>
+<text text-anchor="start" x="192.5" y="-475.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Offer in this order</text>
+<text text-anchor="start" x="192.5" y="-460.05" font-family="Helvetica,sans-Serif" font-size="15.00">1. The PCP</text>
+<text text-anchor="start" x="192.5" y="-445.05" font-family="Helvetica,sans-Serif" font-size="15.00">2. A PA/NP</text>
+<text text-anchor="start" x="192.5" y="-430.05" font-family="Helvetica,sans-Serif" font-size="15.00">3. The Teams (care team) button</text>
+<text text-anchor="start" x="192.5" y="-415.05" font-family="Helvetica,sans-Serif" font-size="15.00">4. Another office</text>
+<text text-anchor="start" x="192.5" y="-400.05" font-family="Helvetica,sans-Serif" font-size="15.00">5. The ICC</text>
+<text text-anchor="start" x="192.5" y="-387.45" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the offer order</text>
+</g>
+<!-- d_bc&#45;&gt;o1 -->
+<g id="c3-edge3" class="edge">
+<title>d_bc&#45;&gt;o1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M314.5,-543.77C314.5,-531.48 314.5,-516.77 314.5,-502.23"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="317.65,-502.22 314.5,-493.22 311.35,-502.22 317.65,-502.22"/>
+<text text-anchor="middle" x="330" y="-511.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- d_icc -->
+<g id="c3-node5" class="node">
+<title>d_icc</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="486.56,-315.03 400.53,-346.08 228.47,-346.08 142.44,-315.03 228.47,-283.97 400.53,-283.97 486.56,-315.03"/>
+<text text-anchor="start" x="219" y="-319.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is the patient going to</text>
+<text text-anchor="start" x="279" y="-304.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">the ICC?</text>
+</g>
+<!-- o1&#45;&gt;d_icc -->
+<g id="c3-edge4" class="edge">
+<title>o1&#45;&gt;d_icc</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M314.5,-376.77C314.5,-369.5 314.5,-362.2 314.5,-355.3"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="317.65,-355.19 314.5,-346.19 311.35,-355.19 317.65,-355.19"/>
+</g>
+<!-- t1 -->
+<g id="c3-node6" class="node">
+<title>t1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M297,-239C297,-239 12,-239 12,-239 6,-239 0,-233 0,-227 0,-227 0,-87 0,-87 0,-81 6,-75 12,-75 12,-75 297,-75 297,-75 303,-75 309,-81 309,-87 309,-87 309,-227 309,-227 309,-233 303,-239 297,-239"/>
+<text text-anchor="start" x="12" y="-221" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Open decision tree 8049 and pick</text>
+<text text-anchor="start" x="12" y="-206" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Sick/Injury</text>
+<text text-anchor="start" x="12" y="-191" font-family="Helvetica,sans-Serif" font-size="15.00">The tree asks: PCP, ICC or</text>
+<text text-anchor="start" x="12" y="-176" font-family="Helvetica,sans-Serif" font-size="15.00">Orthopedic?</text>
+<text text-anchor="start" x="12" y="-161" font-family="Helvetica,sans-Serif" font-size="15.00">Choose ICC. It limits scheduling</text>
+<text text-anchor="start" x="12" y="-146" font-family="Helvetica,sans-Serif" font-size="15.00">to the ICC and ECC locations,</text>
+<text text-anchor="start" x="12" y="-131" font-family="Helvetica,sans-Serif" font-size="15.00">same day only.</text>
+<text text-anchor="start" x="12" y="-116" font-family="Helvetica,sans-Serif" font-size="15.00">Ask and answer the symptom</text>
+<text text-anchor="start" x="12" y="-101" font-family="Helvetica,sans-Serif" font-size="15.00">prompts: some complaints are</text>
+<text text-anchor="start" x="12" y="-86" font-family="Helvetica,sans-Serif" font-size="15.00">limited to certain locations.</text>
+</g>
+<!-- d_icc&#45;&gt;t1 -->
+<g id="c3-edge5" class="edge">
+<title>d_icc&#45;&gt;t1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M283.65,-283.94C272.15,-272.73 258.44,-259.36 244.32,-245.59"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="246.45,-243.27 237.81,-239.24 242.05,-247.78 246.45,-243.27"/>
+<text text-anchor="middle" x="286" y="-257.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- n1 -->
+<g id="c3-node8" class="node">
+<title>n1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M594,-209C594,-209 353,-209 353,-209 347,-209 341,-203 341,-197 341,-197 341,-117 341,-117 341,-111 347,-105 353,-105 353,-105 594,-105 594,-105 600,-105 606,-111 606,-117 606,-117 606,-197 606,-197 606,-203 600,-209 594,-209"/>
+<text text-anchor="start" x="353" y="-191" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Not the ICC</text>
+<text text-anchor="start" x="353" y="-176" font-family="Helvetica,sans-Serif" font-size="15.00">Book the PCP, PA/NP, care team</text>
+<text text-anchor="start" x="353" y="-161" font-family="Helvetica,sans-Serif" font-size="15.00">or another office</text>
+<text text-anchor="start" x="353" y="-146" font-family="Helvetica,sans-Serif" font-size="15.00">Cannot book the same day: cold</text>
+<text text-anchor="start" x="353" y="-131" font-family="Helvetica,sans-Serif" font-size="15.00">transfer to the Nurse Triage</text>
+<text text-anchor="start" x="353" y="-116" font-family="Helvetica,sans-Serif" font-size="15.00">Line</text>
+</g>
+<!-- d_icc&#45;&gt;n1 -->
+<g id="c3-edge6" class="edge">
+<title>d_icc&#45;&gt;n1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M345.16,-283.94C364.87,-264.6 391.13,-238.83 414.75,-215.65"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="417.12,-217.74 421.34,-209.18 412.71,-213.24 417.12,-217.74"/>
+<text text-anchor="middle" x="391" y="-257.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- go -->
+<g id="jump__icc&#45;tree__go" class="node">
+<title>go</title>
+<path fill="#fff3d1" stroke="#c58b1b" stroke-width="1.8" d="M240,-44C240,-44 69,-44 69,-44 63,-44 57,-38 57,-32 57,-32 57,-12 57,-12 57,-6 63,0 69,0 69,0 240,0 240,0 246,0 252,-6 252,-12 252,-12 252,-32 252,-32 252,-38 246,-44 240,-44"/>
+<text text-anchor="start" x="69" y="-26" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Go to the next step</text>
+<text text-anchor="start" x="69" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">ICC decision tree 8072</text>
+</g>
+<!-- t1&#45;&gt;go -->
+<g id="c3-edge7" class="edge">
+<title>t1&#45;&gt;go</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M154.5,-74.8C154.5,-67.24 154.5,-59.95 154.5,-53.35"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="157.65,-53.2 154.5,-44.2 151.35,-53.2 157.65,-53.2"/>
+</g>
+</g>
+</svg>
+</div>
+<h3 id="icc-tree">ICC decision tree 8072</h3><div class="chart" aria-label="ICC decision tree 8072"><svg role="img"
+ viewBox="0.00 0.00 844.50 1086.60" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c4-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1082.6)">
+<title>G</title>
+<!-- t0 -->
+<g id="c4-node1" class="node">
+<title>t0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M459,-1078.6C459,-1078.6 183,-1078.6 183,-1078.6 177,-1078.6 171,-1072.6 171,-1066.6 171,-1066.6 171,-1031.6 171,-1031.6 171,-1025.6 177,-1019.6 183,-1019.6 183,-1019.6 459,-1019.6 459,-1019.6 465,-1019.6 471,-1025.6 471,-1031.6 471,-1031.6 471,-1066.6 471,-1066.6 471,-1072.6 465,-1078.6 459,-1078.6"/>
+<text text-anchor="start" x="183" y="-1060.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Open the ICC decision tree 8072</text>
+<text text-anchor="start" x="183" y="-1045.6" font-family="Helvetica,sans-Serif" font-size="15.00">From tree 8049: Sick/Injury,</text>
+<text text-anchor="start" x="183" y="-1030.6" font-family="Helvetica,sans-Serif" font-size="15.00">then ICC</text>
+</g>
+<!-- t1 -->
+<g id="c4-node2" class="node">
+<title>t1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M446,-988.6C446,-988.6 196,-988.6 196,-988.6 190,-988.6 184,-982.6 184,-976.6 184,-976.6 184,-821.6 184,-821.6 184,-815.6 190,-809.6 196,-809.6 196,-809.6 446,-809.6 446,-809.6 452,-809.6 458,-815.6 458,-821.6 458,-821.6 458,-976.6 458,-976.6 458,-982.6 452,-988.6 446,-988.6"/>
+<text text-anchor="start" x="196" y="-970.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Pick the reason for the visit</text>
+<text text-anchor="start" x="196" y="-955.6" font-family="Helvetica,sans-Serif" font-size="15.00">Abdominal Pain, Burns/Possible</text>
+<text text-anchor="start" x="196" y="-940.6" font-family="Helvetica,sans-Serif" font-size="15.00">Infection, COVID+, Chest Pain,</text>
+<text text-anchor="start" x="196" y="-925.6" font-family="Helvetica,sans-Serif" font-size="15.00">Cough, Cuts/Blood Clot, Eye</text>
+<text text-anchor="start" x="196" y="-910.6" font-family="Helvetica,sans-Serif" font-size="15.00">Injuries, Fainting/Weakness,</text>
+<text text-anchor="start" x="196" y="-895.6" font-family="Helvetica,sans-Serif" font-size="15.00">Fever, Foreign Body Removal,</text>
+<text text-anchor="start" x="196" y="-880.6" font-family="Helvetica,sans-Serif" font-size="15.00">Headache/Head Injury, Nose</text>
+<text text-anchor="start" x="196" y="-865.6" font-family="Helvetica,sans-Serif" font-size="15.00">Bleed, Vaginal Bleeding,</text>
+<text text-anchor="start" x="196" y="-850.6" font-family="Helvetica,sans-Serif" font-size="15.00">Vomiting/Nausea/Diarrhea, Pelvic</text>
+<text text-anchor="start" x="196" y="-835.6" font-family="Helvetica,sans-Serif" font-size="15.00">Pain/Cramps, Other Treatable</text>
+<text text-anchor="start" x="196" y="-820.6" font-family="Helvetica,sans-Serif" font-size="15.00">Conditions</text>
+</g>
+<!-- t0&#45;&gt;t1 -->
+<g id="c4-edge1" class="edge">
+<title>t0&#45;&gt;t1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M321,-1019.57C321,-1012.91 321,-1005.46 321,-997.62"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="324.15,-997.61 321,-988.61 317.85,-997.61 324.15,-997.61"/>
+</g>
+<!-- t2 -->
+<g id="c4-node3" class="node">
+<title>t2</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M451,-778.6C451,-778.6 191,-778.6 191,-778.6 185,-778.6 179,-772.6 179,-766.6 179,-766.6 179,-671.6 179,-671.6 179,-665.6 185,-659.6 191,-659.6 191,-659.6 451,-659.6 451,-659.6 457,-659.6 463,-665.6 463,-671.6 463,-671.6 463,-766.6 463,-766.6 463,-772.6 457,-778.6 451,-778.6"/>
+<text text-anchor="start" x="191" y="-760.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Answer the follow&#45;up question</text>
+<text text-anchor="start" x="191" y="-745.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">when it shows</text>
+<text text-anchor="start" x="191" y="-730.6" font-family="Helvetica,sans-Serif" font-size="15.00">Vaginal Bleeding: &quot;Are you</text>
+<text text-anchor="start" x="191" y="-715.6" font-family="Helvetica,sans-Serif" font-size="15.00">currently pregnant?&quot; Yes or No</text>
+<text text-anchor="start" x="191" y="-700.6" font-family="Helvetica,sans-Serif" font-size="15.00">Foreign Body Removal: &quot;What part</text>
+<text text-anchor="start" x="191" y="-685.6" font-family="Helvetica,sans-Serif" font-size="15.00">of the body?&quot; Eye,</text>
+<text text-anchor="start" x="191" y="-670.6" font-family="Helvetica,sans-Serif" font-size="15.00">Ear/Nose/Skin, or Other</text>
+</g>
+<!-- t1&#45;&gt;t2 -->
+<g id="c4-edge2" class="edge">
+<title>t1&#45;&gt;t2</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M321,-809.36C321,-802.3 321,-795.23 321,-788.34"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="324.15,-788.07 321,-779.07 317.85,-788.07 324.15,-788.07"/>
+</g>
+<!-- d_age -->
+<g id="c4-node4" class="node">
+<title>d_age</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="489.4,-597.58 405.2,-628.63 236.8,-628.63 152.6,-597.58 236.8,-566.52 405.2,-566.52 489.4,-597.58"/>
+<text text-anchor="start" x="228" y="-601.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is the patient under 2</text>
+<text text-anchor="start" x="268.5" y="-586.58" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">months old?</text>
+</g>
+<!-- t2&#45;&gt;d_age -->
+<g id="c4-edge3" class="edge">
+<title>t2&#45;&gt;d_age</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M321,-659.39C321,-652.08 321,-644.76 321,-637.85"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="324.15,-637.72 321,-628.72 317.85,-637.72 324.15,-637.72"/>
+</g>
+<!-- x_age -->
+<g id="c4-node5" class="node">
+<title>x_age</title>
+<path fill="#f5e8e8" stroke="#8e2f2f" stroke-width="1.4" d="M824.5,-627.08C824.5,-627.08 569.5,-627.08 569.5,-627.08 563.5,-627.08 557.5,-621.08 557.5,-615.08 557.5,-615.08 557.5,-580.08 557.5,-580.08 557.5,-574.08 563.5,-568.08 569.5,-568.08 569.5,-568.08 824.5,-568.08 824.5,-568.08 830.5,-568.08 836.5,-574.08 836.5,-580.08 836.5,-580.08 836.5,-615.08 836.5,-615.08 836.5,-621.08 830.5,-627.08 824.5,-627.08"/>
+<text text-anchor="start" x="569.5" y="-609.08" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Epic shows Deny Scheduling</text>
+<text text-anchor="start" x="569.5" y="-594.08" font-family="Helvetica,sans-Serif" font-size="15.00">Fever workup under 2 months: ED</text>
+<text text-anchor="start" x="569.5" y="-579.08" font-family="Helvetica,sans-Serif" font-size="15.00">now</text>
+</g>
+<!-- d_age&#45;&gt;x_age -->
+<g id="c4-edge4" class="edge">
+<title>d_age&#45;&gt;x_age</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M489.2,-597.58C508.87,-597.58 528.83,-597.58 548.2,-597.58"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="548.36,-600.73 557.36,-597.58 548.36,-594.43 548.36,-600.73"/>
+<text text-anchor="middle" x="523.35" y="-604.38" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_seen -->
+<g id="c4-node6" class="node">
+<title>d_seen</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="539.64,-478.27 430.32,-521.32 211.68,-521.32 102.36,-478.27 211.68,-435.22 430.32,-435.22 539.64,-478.27"/>
+<text text-anchor="start" x="197" y="-489.77" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Has the patient been seen at</text>
+<text text-anchor="start" x="224" y="-474.77" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">a Duly ICC in the last 3</text>
+<text text-anchor="start" x="293" y="-459.77" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">years?</text>
+</g>
+<!-- d_age&#45;&gt;d_seen -->
+<g id="c4-edge5" class="edge">
+<title>d_age&#45;&gt;d_seen</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M321,-566.37C321,-555.55 321,-543.03 321,-530.91"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="324.15,-530.76 321,-521.76 317.85,-530.76 324.15,-530.76"/>
+<text text-anchor="middle" x="336.5" y="-540.35" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- v1 -->
+<g id="c4-node7" class="node">
+<title>v1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M292,-390C292,-390 12,-390 12,-390 6,-390 0,-384 0,-378 0,-378 0,-366 0,-366 0,-360 6,-354 12,-354 12,-354 292,-354 292,-354 298,-354 304,-360 304,-366 304,-366 304,-378 304,-378 304,-384 298,-390 292,-390"/>
+<text text-anchor="start" x="12" y="-369.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Epic books EST PT &#45; OFFICE VISIT</text>
+</g>
+<!-- d_seen&#45;&gt;v1 -->
+<g id="c4-edge6" class="edge">
+<title>d_seen&#45;&gt;v1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M252.75,-435.16C230.46,-421.41 206.61,-406.7 187.72,-395.04"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="189.25,-392.28 179.94,-390.24 185.94,-397.64 189.25,-392.28"/>
+<text text-anchor="middle" x="245.5" y="-408.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- v2 -->
+<g id="c4-node8" class="node">
+<title>v2</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M631.5,-390C631.5,-390 348.5,-390 348.5,-390 342.5,-390 336.5,-384 336.5,-378 336.5,-378 336.5,-366 336.5,-366 336.5,-360 342.5,-354 348.5,-354 348.5,-354 631.5,-354 631.5,-354 637.5,-354 643.5,-360 643.5,-366 643.5,-366 643.5,-378 643.5,-378 643.5,-384 637.5,-390 631.5,-390"/>
+<text text-anchor="start" x="348.5" y="-369.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Epic books NEW PT &#45; ACUTE VISIT</text>
+</g>
+<!-- d_seen&#45;&gt;v2 -->
+<g id="c4-edge7" class="edge">
+<title>d_seen&#45;&gt;v2</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M389.25,-435.16C411.54,-421.41 435.39,-406.7 454.28,-395.04"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="456.06,-397.64 462.06,-390.24 452.75,-392.28 456.06,-397.64"/>
+<text text-anchor="middle" x="450.5" y="-408.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- ma -->
+<g id="c4-node9" class="node">
+<title>ma</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M450.5,-323C450.5,-323 189.5,-323 189.5,-323 183.5,-323 177.5,-317 177.5,-311 177.5,-311 177.5,-276 177.5,-276 177.5,-270 183.5,-264 189.5,-264 189.5,-264 450.5,-264 450.5,-264 456.5,-264 462.5,-270 462.5,-276 462.5,-276 462.5,-311 462.5,-311 462.5,-317 456.5,-323 450.5,-323"/>
+<text text-anchor="start" x="189.5" y="-305" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Medicare Advantage</text>
+<text text-anchor="start" x="189.5" y="-290" font-family="Helvetica,sans-Serif" font-size="15.00">Epic adds the Medicare Advantage</text>
+<text text-anchor="start" x="189.5" y="-275" font-family="Helvetica,sans-Serif" font-size="15.00">tag</text>
+</g>
+<!-- v1&#45;&gt;ma -->
+<g id="c4-edge8" class="edge">
+<title>v1&#45;&gt;ma</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M189.7,-353.83C207.22,-345.86 228.64,-336.1 249.01,-326.82"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="250.48,-329.62 257.36,-323.02 247.87,-323.89 250.48,-329.62"/>
+</g>
+<!-- v2&#45;&gt;ma -->
+<g id="c4-edge9" class="edge">
+<title>v2&#45;&gt;ma</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M451.85,-353.83C434.12,-345.86 412.45,-336.1 391.83,-326.82"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="392.88,-323.84 383.38,-323.02 390.3,-329.59 392.88,-323.84"/>
+</g>
+<!-- t3 -->
+<g id="c4-node10" class="node">
+<title>t3</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M451.5,-233C451.5,-233 188.5,-233 188.5,-233 182.5,-233 176.5,-227 176.5,-221 176.5,-221 176.5,-159 176.5,-159 176.5,-153 182.5,-147 188.5,-147 188.5,-147 451.5,-147 451.5,-147 457.5,-147 463.5,-153 463.5,-159 463.5,-159 463.5,-221 463.5,-221 463.5,-227 457.5,-233 451.5,-233"/>
+<text text-anchor="start" x="188.5" y="-215" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Check the treatable conditions</text>
+<text text-anchor="start" x="188.5" y="-200" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">and the closing time</text>
+<text text-anchor="start" x="188.5" y="-185" font-family="Helvetica,sans-Serif" font-size="15.00">See what each ICC can treat, and</text>
+<text text-anchor="start" x="188.5" y="-170" font-family="Helvetica,sans-Serif" font-size="15.00">the last 2 hours rule</text>
+<text text-anchor="start" x="188.5" y="-157.4" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the treatable conditions</text>
+</g>
+<!-- ma&#45;&gt;t3 -->
+<g id="c4-edge10" class="edge">
+<title>ma&#45;&gt;t3</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M320,-263.96C320,-257.28 320,-249.96 320,-242.62"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="323.15,-242.35 320,-233.35 316.85,-242.35 323.15,-242.35"/>
+</g>
+<!-- t4 -->
+<g id="c4-node11" class="node">
+<title>t4</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M450.5,-116C450.5,-116 189.5,-116 189.5,-116 183.5,-116 177.5,-110 177.5,-104 177.5,-104 177.5,-12 177.5,-12 177.5,-6 183.5,0 189.5,0 189.5,0 450.5,0 450.5,0 456.5,0 462.5,-6 462.5,-12 462.5,-12 462.5,-104 462.5,-104 462.5,-110 456.5,-116 450.5,-116"/>
+<text text-anchor="start" x="189.5" y="-98" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Pick the ICC and book the visit</text>
+<text text-anchor="start" x="189.5" y="-83" font-family="Helvetica,sans-Serif" font-size="15.00">ICC visits are same day</text>
+<text text-anchor="start" x="189.5" y="-68" font-family="Helvetica,sans-Serif" font-size="15.00">Book same&#45;day ICC visits sooner</text>
+<text text-anchor="start" x="189.5" y="-53" font-family="Helvetica,sans-Serif" font-size="15.00">than 1 hour out (the 1 hour rule</text>
+<text text-anchor="start" x="189.5" y="-38" font-family="Helvetica,sans-Serif" font-size="15.00">does not apply to ICC/ECC)</text>
+<text text-anchor="start" x="189.5" y="-23" font-family="Helvetica,sans-Serif" font-size="15.00">Tell the patient what to bring</text>
+<text text-anchor="start" x="189.5" y="-10.4" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see what to bring</text>
+</g>
+<!-- t3&#45;&gt;t4 -->
+<g id="c4-edge11" class="edge">
+<title>t3&#45;&gt;t4</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M320,-146.79C320,-139.91 320,-132.64 320,-125.35"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="323.15,-125.12 320,-116.12 316.85,-125.12 323.15,-125.12"/>
+</g>
+</g>
+</svg>
+</div>
+<h3 id="icc-treat">Can this ICC treat it?</h3><div class="chart" aria-label="Can this ICC treat it"><svg role="img"
+ viewBox="0.00 0.00 790.00 1057.66" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c5-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 1053.66)">
+<title>G</title>
+<!-- c0 -->
+<g id="c5-node1" class="node">
+<title>c0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M396.5,-1049.66C396.5,-1049.66 172.5,-1049.66 172.5,-1049.66 166.5,-1049.66 160.5,-1043.66 160.5,-1037.66 160.5,-1037.66 160.5,-990.66 160.5,-990.66 160.5,-984.66 166.5,-978.66 172.5,-978.66 172.5,-978.66 396.5,-978.66 396.5,-978.66 402.5,-978.66 408.5,-984.66 408.5,-990.66 408.5,-990.66 408.5,-1037.66 408.5,-1037.66 408.5,-1043.66 402.5,-1049.66 396.5,-1049.66"/>
+<text text-anchor="start" x="172.5" y="-1031.66" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Pick the ICC location</text>
+<text text-anchor="start" x="172.5" y="-1016.66" font-family="Helvetica,sans-Serif" font-size="15.00">Locations, hours and lines are</text>
+<text text-anchor="start" x="172.5" y="-1001.66" font-family="Helvetica,sans-Serif" font-size="15.00">in Section 4</text>
+<text text-anchor="start" x="172.5" y="-989.06" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the site table</text>
+</g>
+<!-- d_sad -->
+<g id="c5-node2" class="node">
+<title>d_sad</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="473.85,-916.63 379.18,-947.68 189.82,-947.68 95.15,-916.63 189.82,-885.58 379.18,-885.58 473.85,-916.63"/>
+<text text-anchor="start" x="178.5" y="-920.63" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is it Saddlewood Express</text>
+<text text-anchor="start" x="260" y="-905.63" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Care?</text>
+</g>
+<!-- c0&#45;&gt;d_sad -->
+<g id="c5-edge1" class="edge">
+<title>c0&#45;&gt;d_sad</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M284.5,-978.4C284.5,-971.5 284.5,-964.22 284.5,-957.18"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="287.65,-956.79 284.5,-947.79 281.35,-956.79 287.65,-956.79"/>
+</g>
+<!-- sa -->
+<g id="c5-node3" class="node">
+<title>sa</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M263,-840.6C263,-840.6 12,-840.6 12,-840.6 6,-840.6 0,-834.6 0,-828.6 0,-828.6 0,-736.6 0,-736.6 0,-730.6 6,-724.6 12,-724.6 12,-724.6 263,-724.6 263,-724.6 269,-724.6 275,-730.6 275,-736.6 275,-736.6 275,-828.6 275,-828.6 275,-834.6 269,-840.6 263,-840.6"/>
+<text text-anchor="start" x="12" y="-822.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Express Care</text>
+<text text-anchor="start" x="12" y="-807.6" font-family="Helvetica,sans-Serif" font-size="15.00">Basic lab, X&#45;ray and IV therapy</text>
+<text text-anchor="start" x="12" y="-792.6" font-family="Helvetica,sans-Serif" font-size="15.00">No ultrasound or CT. Limited</text>
+<text text-anchor="start" x="12" y="-777.6" font-family="Helvetica,sans-Serif" font-size="15.00">lab.</text>
+<text text-anchor="start" x="12" y="-762.6" font-family="Helvetica,sans-Serif" font-size="15.00">Check the Saddlewood column of</text>
+<text text-anchor="start" x="12" y="-747.6" font-family="Helvetica,sans-Serif" font-size="15.00">the treatable conditions table</text>
+<text text-anchor="start" x="12" y="-735" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the treatable conditions</text>
+</g>
+<!-- d_sad&#45;&gt;sa -->
+<g id="c5-edge2" class="edge">
+<title>d_sad&#45;&gt;sa</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M250.78,-885.34C237.99,-873.85 222.9,-860.3 207.97,-846.9"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="209.94,-844.43 201.14,-840.76 205.73,-849.11 209.94,-844.43"/>
+<text text-anchor="middle" x="252" y="-859.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- ic -->
+<g id="c5-node4" class="node">
+<title>ic</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M545.5,-812.1C545.5,-812.1 319.5,-812.1 319.5,-812.1 313.5,-812.1 307.5,-806.1 307.5,-800.1 307.5,-800.1 307.5,-765.1 307.5,-765.1 307.5,-759.1 313.5,-753.1 319.5,-753.1 319.5,-753.1 545.5,-753.1 545.5,-753.1 551.5,-753.1 557.5,-759.1 557.5,-765.1 557.5,-765.1 557.5,-800.1 557.5,-800.1 557.5,-806.1 551.5,-812.1 545.5,-812.1"/>
+<text text-anchor="start" x="319.5" y="-794.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Immediate Care Center</text>
+<text text-anchor="start" x="319.5" y="-779.1" font-family="Helvetica,sans-Serif" font-size="15.00">Comprehensive lab, X&#45;ray,</text>
+<text text-anchor="start" x="319.5" y="-764.1" font-family="Helvetica,sans-Serif" font-size="15.00">ultrasound, CT and IV therapy</text>
+</g>
+<!-- d_sad&#45;&gt;ic -->
+<g id="c5-edge3" class="edge">
+<title>d_sad&#45;&gt;ic</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M318.45,-885.34C340.82,-865.38 370.18,-839.2 393.51,-818.39"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="395.61,-820.73 400.23,-812.39 391.41,-816.03 395.61,-820.73"/>
+<text text-anchor="middle" x="365" y="-859.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- d_ch -->
+<g id="c5-node5" class="node">
+<title>d_ch</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="426.64,-619.1 355.57,-650.16 213.43,-650.16 142.36,-619.1 213.43,-588.05 355.57,-588.05 426.64,-619.1"/>
+<text text-anchor="start" x="210" y="-623.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is it chest pain or</text>
+<text text-anchor="start" x="207.5" y="-608.1" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">chest discomfort?</text>
+</g>
+<!-- sa&#45;&gt;d_ch -->
+<g id="c5-edge4" class="edge">
+<title>sa&#45;&gt;d_ch</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M189.74,-724.21C209.97,-701.99 232.54,-677.18 250.59,-657.36"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="253.04,-659.35 256.77,-650.57 248.38,-655.11 253.04,-659.35"/>
+</g>
+<!-- ic&#45;&gt;d_ch -->
+<g id="c5-edge5" class="edge">
+<title>ic&#45;&gt;d_ch</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M406.38,-753.1C381.87,-726.36 345.09,-686.22 318.34,-657.03"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="320.52,-654.74 312.11,-650.24 315.87,-659 320.52,-654.74"/>
+</g>
+<!-- ch -->
+<g id="c5-node6" class="node">
+<title>ch</title>
+<path fill="#f5e8e8" stroke="#8e2f2f" stroke-width="1.4" d="M770,-693.6C770,-693.6 507,-693.6 507,-693.6 501,-693.6 495,-687.6 495,-681.6 495,-681.6 495,-556.6 495,-556.6 495,-550.6 501,-544.6 507,-544.6 507,-544.6 770,-544.6 770,-544.6 776,-544.6 782,-550.6 782,-556.6 782,-556.6 782,-681.6 782,-681.6 782,-687.6 776,-693.6 770,-693.6"/>
+<text text-anchor="start" x="507" y="-675.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Not at Westmont, Lockport or</text>
+<text text-anchor="start" x="507" y="-660.6" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Saddlewood (South Naperville)</text>
+<text text-anchor="start" x="507" y="-645.6" font-family="Helvetica,sans-Serif" font-size="15.00">Chest discomfort evaluation is</text>
+<text text-anchor="start" x="507" y="-630.6" font-family="Helvetica,sans-Serif" font-size="15.00">not available there</text>
+<text text-anchor="start" x="507" y="-615.6" font-family="Helvetica,sans-Serif" font-size="15.00">Other ICCs: not for active chest</text>
+<text text-anchor="start" x="507" y="-600.6" font-family="Helvetica,sans-Serif" font-size="15.00">pain in a patient over 65 with</text>
+<text text-anchor="start" x="507" y="-585.6" font-family="Helvetica,sans-Serif" font-size="15.00">risk factors (ED now)</text>
+<text text-anchor="start" x="507" y="-570.6" font-family="Helvetica,sans-Serif" font-size="15.00">Severe chest pain or pressure:</text>
+<text text-anchor="start" x="507" y="-555.6" font-family="Helvetica,sans-Serif" font-size="15.00">911 or the ED</text>
+</g>
+<!-- d_ch&#45;&gt;ch -->
+<g id="c5-edge6" class="edge">
+<title>d_ch&#45;&gt;ch</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M426.7,-619.1C446.21,-619.1 466.3,-619.1 485.98,-619.1"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="485.99,-622.25 494.99,-619.1 485.99,-615.95 485.99,-622.25"/>
+<text text-anchor="middle" x="460.79" y="-625.9" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_cl -->
+<g id="c5-node7" class="node">
+<title>d_cl</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="504.28,-456.33 394.39,-499.38 174.61,-499.38 64.72,-456.33 174.61,-413.28 394.39,-413.28 504.28,-456.33"/>
+<text text-anchor="start" x="160" y="-467.83" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Abdominal pain, shortness of</text>
+<text text-anchor="start" x="194" y="-452.83" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">breath, or an OB/GYN</text>
+<text text-anchor="start" x="237.5" y="-437.83" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">complaint?</text>
+</g>
+<!-- d_ch&#45;&gt;d_cl -->
+<g id="c5-edge7" class="edge">
+<title>d_ch&#45;&gt;d_cl</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M284.5,-587.86C284.5,-565.57 284.5,-534.7 284.5,-508.59"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="287.65,-508.57 284.5,-499.57 281.35,-508.57 287.65,-508.57"/>
+<text text-anchor="middle" x="300" y="-518.4" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- cl -->
+<g id="c5-node8" class="node">
+<title>cl</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M313,-368.05C313,-368.05 48,-368.05 48,-368.05 42,-368.05 36,-362.05 36,-356.05 36,-356.05 36,-306.05 36,-306.05 36,-300.05 42,-294.05 48,-294.05 48,-294.05 313,-294.05 313,-294.05 319,-294.05 325,-300.05 325,-306.05 325,-306.05 325,-356.05 325,-356.05 325,-362.05 319,-368.05 313,-368.05"/>
+<text text-anchor="start" x="48" y="-350.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Do not schedule within 2 hours</text>
+<text text-anchor="start" x="48" y="-335.05" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">of closing</text>
+<text text-anchor="start" x="48" y="-320.05" font-family="Helvetica,sans-Serif" font-size="15.00">Offer an earlier time, or the</text>
+<text text-anchor="start" x="48" y="-305.05" font-family="Helvetica,sans-Serif" font-size="15.00">ICC site&#39;s hours in Section 4</text>
+</g>
+<!-- d_cl&#45;&gt;cl -->
+<g id="c5-edge8" class="edge">
+<title>d_cl&#45;&gt;cl</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M249,-413.25C238.67,-401 227.37,-387.61 216.98,-375.3"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="219.2,-373.04 210.98,-368.19 214.38,-377.1 219.2,-373.04"/>
+<text text-anchor="middle" x="255" y="-386.85" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- d_lab -->
+<g id="c5-node9" class="node">
+<title>d_lab</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="448.73,-232.03 366.62,-263.08 202.38,-263.08 120.27,-232.03 202.38,-200.97 366.62,-200.97 448.73,-232.03"/>
+<text text-anchor="start" x="194" y="-236.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Does the visit need a</text>
+<text text-anchor="start" x="267" y="-221.03" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">lab?</text>
+</g>
+<!-- d_cl&#45;&gt;d_lab -->
+<g id="c5-edge9" class="edge">
+<title>d_cl&#45;&gt;d_lab</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M318.56,-412.89C327.48,-399.35 335.89,-383.77 340.5,-368.05 349.75,-336.49 352.43,-324.7 340.5,-294.05 337.17,-285.51 332.03,-277.44 326.19,-270.13"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="328.4,-267.87 320.14,-263.09 323.61,-271.97 328.4,-267.87"/>
+<text text-anchor="middle" x="363" y="-327.35" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- cl&#45;&gt;d_lab -->
+<g id="c5-edge10" class="edge">
+<title>cl&#45;&gt;d_lab</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M219.23,-293.92C227.79,-285.93 236.88,-277.46 245.45,-269.45"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="247.78,-271.6 252.21,-263.15 243.48,-266.99 247.78,-271.6"/>
+</g>
+<!-- lb -->
+<g id="c5-node10" class="node">
+<title>lb</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M307,-156C307,-156 66,-156 66,-156 60,-156 54,-150 54,-144 54,-144 54,-79 54,-79 54,-73 60,-67 66,-67 66,-67 307,-67 307,-67 313,-67 319,-73 319,-79 319,-79 319,-144 319,-144 319,-150 313,-156 307,-156"/>
+<text text-anchor="start" x="66" y="-138" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Check the lab hours</text>
+<text text-anchor="start" x="66" y="-123" font-family="Helvetica,sans-Serif" font-size="15.00">Lockport: no lab, weekdays and</text>
+<text text-anchor="start" x="66" y="-108" font-family="Helvetica,sans-Serif" font-size="15.00">weekends</text>
+<text text-anchor="start" x="66" y="-93" font-family="Helvetica,sans-Serif" font-size="15.00">Rickert: lab weekdays 8 AM to 4</text>
+<text text-anchor="start" x="66" y="-78" font-family="Helvetica,sans-Serif" font-size="15.00">PM, no lab on weekends</text>
+</g>
+<!-- d_lab&#45;&gt;lb -->
+<g id="c5-edge11" class="edge">
+<title>d_lab&#45;&gt;lb</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M259.52,-200.81C250.04,-189.35 238.98,-175.97 228.37,-163.14"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="230.7,-161.01 222.53,-156.08 225.84,-165.02 230.7,-161.01"/>
+<text text-anchor="middle" x="266" y="-174.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> Yes </text>
+</g>
+<!-- ok -->
+<g id="c5-node11" class="node">
+<title>ok</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M343.5,-36C343.5,-36 225.5,-36 225.5,-36 219.5,-36 213.5,-30 213.5,-24 213.5,-24 213.5,-12 213.5,-12 213.5,-6 219.5,0 225.5,0 225.5,0 343.5,0 343.5,0 349.5,0 355.5,-6 355.5,-12 355.5,-12 355.5,-24 355.5,-24 355.5,-30 349.5,-36 343.5,-36"/>
+<text text-anchor="start" x="225.5" y="-15.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Book the visit</text>
+</g>
+<!-- d_lab&#45;&gt;ok -->
+<g id="c5-edge12" class="edge">
+<title>d_lab&#45;&gt;ok</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M310.67,-200.66C320.12,-187.77 329.65,-172.03 334.5,-156 345.96,-118.14 350.01,-103.39 334.5,-67 330.53,-57.68 323.76,-49.29 316.46,-42.24"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="318.48,-39.82 309.67,-36.15 314.27,-44.5 318.48,-39.82"/>
+<text text-anchor="middle" x="360" y="-107.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> No </text>
+</g>
+<!-- lb&#45;&gt;ok -->
+<g id="c5-edge13" class="edge">
+<title>lb&#45;&gt;ok</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M233.2,-66.89C242.11,-58.58 251.12,-50.17 259.05,-42.76"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="261.57,-44.72 265.99,-36.28 257.27,-40.12 261.57,-44.72"/>
+</g>
+</g>
+</svg>
+</div>
+<details id="offer-order"><summary>Offer order for sick and acute visits</summary><div class="in"><ul><li>Offer the PCP, then a PA/NP, then the Teams (care team) button or partner provider, then another office, then the ICC.</li><li>BCBS Community patients: offer the PCP, then a PA/NP, then associates in the same office. Do NOT offer ICC.</li><li>If the visit cannot be booked the same day, cold transfer to the Nurse Triage Line. If it cannot be booked for the next day, send a TE.</li><li>Hotword or urgent: listen for hotwords and transfer to the clinical team if necessary. If the site hotword line is closed, page the on-call doctor.</li></ul></div></details>
+<details id="treatable"><summary>Treatable conditions: ICC and Saddlewood Express Care</summary><div class="in"><p>ICC resources: comprehensive lab, X-ray, ultrasound, CT and IV therapy. Saddlewood Express Care: basic lab, X-ray and IV therapy only. No ultrasound or CT. Limited lab capabilities.</p><div class="tbl"><table><tr><th>Condition</th><th>ICC</th><th>Saddlewood Express Care</th></tr>
+<tr><td>Chest pain or chest discomfort</td><td>Yes, except at Westmont and Lockport. Not for active chest pain in a patient over 65 with risk factors (ED now). Severe chest pain or pressure: ED or 911.</td><td>No</td></tr>
+<tr><td>Abdominal pain</td><td>Yes. Do not schedule in the last 2 hours.</td><td>Yes, under 65. Do not schedule in the last 2 hours.</td></tr>
+<tr><td>Abdominal pain, pregnant under 20 weeks EGA</td><td>Yes</td><td>No (no ultrasound available)</td></tr>
+<tr><td>Scrotal pain or swelling</td><td>Yes</td><td>No (no ultrasound available)</td></tr>
+<tr><td>Vomiting, nausea or diarrhea</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Dizziness or lightheadedness</td><td>Yes</td><td>No</td></tr>
+<tr><td>Pulmonary embolism or DVT rule out</td><td>Yes</td><td>No (no ultrasound or CT available)</td></tr>
+<tr><td>Tachycardia or palpitations</td><td>Yes</td><td>No</td></tr>
+<tr><td>Shortness of breath (respiratory complaints)</td><td>Yes. Do not schedule within 2 hours of closing.</td><td>Yes. Do not schedule within 2 hours of closing.</td></tr>
+<tr><td>Postpartum or pregnant: chest pain or shortness of breath</td><td>Yes</td><td>No</td></tr>
+<tr><td>Pregnant with vaginal bleeding, under 20 weeks EGA</td><td>Yes (OB/GYN complaints: do not schedule within 2 hours of closing)</td><td>No</td></tr>
+<tr><td>Vaginal bleeding, not pregnant</td><td>Yes (OB/GYN complaints: do not schedule within 2 hours of closing)</td><td>Yes</td></tr>
+<tr><td>Orthopedic injuries</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Headaches and migraines</td><td>Yes</td><td>Yes</td></tr>
+<tr><td>Lacerations</td><td>Yes</td><td>Yes</td></tr>
+</table></div></div></details>
+<details id="bring"><summary>What to tell the patient to bring</summary><div class="in"><ul><li>Photo ID</li><li>Insurance card</li><li>A list of current medications</li><li>A payment method</li><li>Most major insurance plans are accepted, and self-pay options are available.</li></ul></div></details>
+<p class="top"><a href="#top">Back to the top</a></p></div></details></section><section id="sec-loc" class="sec-closed"><details class="secd"><summary><h2>Section 4: ICC locations, hours and lines</h2></summary><div class="secbody"><p class="when">Use this to answer questions about hours and locations, and to find the right line. Public phone for every ICC: 888-693-6437. Appointment line: XFER D Central ICC Scheduling. Hotword ext (INFO GRID): 630-967-3422. Hours are also on dulyhealthandcare.com/immediate-care.</p>
+<h3 id="sites-table">Locations and hours</h3><p class="when">CT hours change (effective 8/19, Monday to Friday): Westmont and Lockport last patient 5:40 PM. Glen Ellyn last patient 6 PM. Oak Lawn ICC is closed.</p><div class="tbl"><table><tr><th>Site</th><th>Address</th><th>Location in building</th><th>Weekday</th><th>Weekend</th><th>Lab and imaging</th></tr>
+<tr><td><b>Glen Ellyn</b></td><td>430 Pennsylvania Ave, Glen Ellyn, IL 60137</td><td>First floor</td><td>8 AM – 8 PM</td><td>9 AM – 4 PM</td><td>Comprehensive. CT last patient 6 PM, Mon–Fri.</td></tr>
+<tr><td><b>Bloomingdale</b></td><td>220 Springfield Dr, Bloomingdale, IL 60108</td><td>First floor</td><td>9 AM – 9 PM</td><td>9 AM – 4 PM</td><td>Comprehensive</td></tr>
+<tr><td><b>Lisle</b></td><td>430 Warrenville Rd, Lisle, IL 60532</td><td>Second floor (main)</td><td>9 AM – 9 PM</td><td>9 AM – 4 PM</td><td>Comprehensive</td></tr>
+<tr><td><b>Westmont (Ogden)</b></td><td>303 W Ogden Ave, Westmont, IL 60559</td><td>First floor</td><td>8 AM – 8 PM</td><td>8 AM – 4 PM</td><td>Comprehensive. CT last patient 5:40 PM, Mon–Fri. No chest discomfort evaluation.</td></tr>
+<tr><td><b>Clay (Hinsdale)</b></td><td>40 S Clay St, Hinsdale, IL 60521</td><td>First floor, East Building</td><td>8 AM – 8 PM</td><td>9 AM – 4 PM</td><td>Comprehensive</td></tr>
+<tr><td><b>Rickert (Naperville)</b></td><td>808 Rickert Dr, Naperville, IL 60540</td><td>First floor, north entrance</td><td>8 AM – 8 PM (lab 8 AM – 4 PM)</td><td>8 AM – 4 PM (no lab)</td><td>Lab weekdays only</td></tr>
+<tr><td><b>Joliet</b></td><td>2100 Glenwood Ave, Joliet, IL 60435</td><td>First floor</td><td>8 AM – 8 PM</td><td>8 AM – 4 PM</td><td>Comprehensive</td></tr>
+<tr><td><b>Schaumburg</b></td><td>1325 N Meacham Rd, Schaumburg, IL 60173</td><td>First floor, Door 3</td><td>8 AM – 8 PM</td><td>9 AM – 4 PM</td><td>Comprehensive</td></tr>
+<tr><td><b>Saddlewood Express Care (South Naperville)</b></td><td>4003 S Route 59, Naperville, IL 60585</td><td>Storefront access</td><td>8 AM – 8 PM</td><td>8 AM – 4 PM</td><td>Express: basic lab, X-ray, IV therapy. No ultrasound or CT. No chest discomfort evaluation.</td></tr>
+<tr><td><b>Lockport</b></td><td>1206 E 9th St, Lockport, IL 60441</td><td>First floor</td><td>9 AM – 9 PM</td><td>9 AM – 4 PM</td><td>No lab. CT last patient 5:40 PM, Mon–Fri. No chest discomfort evaluation.</td></tr>
+<tr><td><b>Tinley Park</b></td><td>17495 S LaGrange Rd, Tinley Park, IL 60487</td><td>First floor</td><td>8 AM – 8 PM</td><td>8 AM – 4 PM</td><td>Comprehensive</td></tr>
+</table></div>
+<h3>Lines and nurse pools</h3><p class="when">Backlines are internal only. Never give them to a patient.</p><div class="tbl"><table><tr><th>Site</th><th>Dept numbers</th><th>Nurse ext</th><th>Backline (internal)</th><th>Fax</th><th>Nurse pool</th></tr>
+<tr><td><b>Glen Ellyn</b></td><td>INFO GRID 11011<br>ICC tab Epic 22280</td><td>65079 / 630-286-5079</td><td>65079 / 65006</td><td>630-286-5074</td><td>P 10614</td></tr>
+<tr><td><b>Bloomingdale</b></td><td>INFO GRID 12211<br>ICC tab Epic 22790</td><td>62933 / 630-946-2933</td><td>62933</td><td>630-946-2363</td><td>P 11676</td></tr>
+<tr><td><b>Lisle</b></td><td>INFO GRID 20311<br>ICC tab Epic 22794</td><td>26207 / 630-432-6207</td><td>26207 / 630-432-6207</td><td>630-432-6201</td><td>P 200156</td></tr>
+<tr><td><b>Westmont (Ogden)</b></td><td>INFO GRID 60711<br>ICC tab Epic 26486</td><td>331-903-1790</td><td>331-903-1790</td><td>708-398-6886</td><td>P 13170</td></tr>
+<tr><td><b>Clay (Hinsdale)</b></td><td>INFO GRID 20811<br>ICC tab Epic 20811</td><td>72330 / 630-967-2330</td><td>72330</td><td>630-967-2422</td><td>P 10677</td></tr>
+<tr><td><b>Rickert (Naperville)</b></td><td>INFO GRID 17711<br>ICC tab Epic 22795</td><td>15894 / 331-551-5894</td><td>15894</td><td>630-348-3098</td><td>P 12346</td></tr>
+<tr><td><b>Joliet</b></td><td>INFO GRID 40811<br>ICC tab Epic 40811</td><td>71696</td><td>71696</td><td>815-741-6283</td><td>P 11403</td></tr>
+<tr><td><b>Schaumburg</b></td><td>INFO GRID 98611<br>ICC tab Epic (none listed)</td><td>51292 / 872-355-1292</td><td>51292</td><td></td><td>P 12430</td></tr>
+<tr><td><b>Saddlewood Express Care (South Naperville)</b></td><td>INFO GRID 56611<br>ICC tab Epic 22875</td><td>71870 / 630-967-1870</td><td>71870 (calls from doctors, pharmacies and labs only)</td><td>630-351-2044</td><td>P 12504</td></tr>
+<tr><td><b>Lockport</b></td><td>INFO GRID 58811<br>ICC tab Epic 23115</td><td>73554 / 630-967-3554</td><td>73554 / 630-967-3554</td><td>630-351-2417</td><td>P 12751</td></tr>
+<tr><td><b>Tinley Park</b></td><td>INFO GRID 41411<br>ICC tab Epic 22285</td><td>67067 / 67064 / 708-226-7032</td><td>63243 / 708-406-3243</td><td>708-226-1969</td><td>P 11674</td></tr>
+</table></div>
+<p class="top"><a href="#top">Back to the top</a></p></div></details></section><section id="sec-staff" class="sec-closed"><details class="secd"><summary><h2>Section 5: ICC staff and related calls</h2></summary><div class="secbody"><p class="when">Use this when ICC staff call, or when a caller asks about a prescription, results or a pharmacy question from an ICC visit.</p><div class="chart" aria-label="ICC staff and related calls"><svg role="img"
+ viewBox="0.00 0.00 825.34 724.50" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c6-graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 720.5)">
+<title>G</title>
+<!-- q -->
+<g id="c6-node1" class="node">
+<title>q</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="274.51,-310.5 205.84,-390.53 68.5,-390.53 -0.17,-310.5 68.5,-230.47 205.84,-230.47 274.51,-310.5"/>
+<text text-anchor="start" x="75.17" y="-344.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Who is calling,</text>
+<text text-anchor="start" x="63.17" y="-329.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">and what do they</text>
+<text text-anchor="start" x="111.17" y="-314.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">need?</text>
+<text text-anchor="start" x="81.67" y="-299.5" font-family="Helvetica,sans-Serif" font-size="15.00">A call from ICC</text>
+<text text-anchor="start" x="72.67" y="-284.5" font-family="Helvetica,sans-Serif" font-size="15.00">staff, or about an</text>
+<text text-anchor="start" x="106.17" y="-269.5" font-family="Helvetica,sans-Serif" font-size="15.00">ICC visit</text>
+</g>
+<!-- a -->
+<g id="c6-node2" class="node">
+<title>a</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M802.34,-716.5C802.34,-716.5 354.34,-716.5 354.34,-716.5 348.34,-716.5 342.34,-710.5 342.34,-704.5 342.34,-704.5 342.34,-564.5 342.34,-564.5 342.34,-558.5 348.34,-552.5 354.34,-552.5 354.34,-552.5 802.34,-552.5 802.34,-552.5 808.34,-552.5 814.34,-558.5 814.34,-564.5 814.34,-564.5 814.34,-704.5 814.34,-704.5 814.34,-710.5 808.34,-716.5 802.34,-716.5"/>
+<text text-anchor="start" x="354.34" y="-698.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">ICC or Express Care staff ask you to page a specialty</text>
+<text text-anchor="start" x="354.34" y="-683.5" font-family="Helvetica,sans-Serif" font-size="15.00">ICC and Express Care cannot be paged themselves: they</text>
+<text text-anchor="start" x="354.34" y="-668.5" font-family="Helvetica,sans-Serif" font-size="15.00">have no PerfectServe folders</text>
+<text text-anchor="start" x="354.34" y="-653.5" font-family="Helvetica,sans-Serif" font-size="15.00">Paging only: Monday to Sunday, 8:00 AM to 9:00 PM</text>
+<text text-anchor="start" x="354.34" y="-638.5" font-family="Helvetica,sans-Serif" font-size="15.00">Page the on&#45;call provider for the department they ask</text>
+<text text-anchor="start" x="354.34" y="-623.5" font-family="Helvetica,sans-Serif" font-size="15.00">for</text>
+<text text-anchor="start" x="354.34" y="-608.5" font-family="Helvetica,sans-Serif" font-size="15.00">Specialty with hospital folders: pick the hospital the</text>
+<text text-anchor="start" x="354.34" y="-593.5" font-family="Helvetica,sans-Serif" font-size="15.00">ICC would admit the patient to</text>
+<text text-anchor="start" x="354.34" y="-578.5" font-family="Helvetica,sans-Serif" font-size="15.00">Ortho: ask which hospital the patient would go to if</text>
+<text text-anchor="start" x="354.34" y="-563.5" font-family="Helvetica,sans-Serif" font-size="15.00">admitted, and page the ER folder for that hospital</text>
+</g>
+<!-- q&#45;&gt;a -->
+<g id="c6-edge1" class="edge">
+<title>q&#45;&gt;a</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M192.61,-390.76C229.27,-439.8 281.4,-500.71 339.34,-541.5 342.27,-543.56 345.25,-545.58 348.27,-547.57"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="346.6,-550.24 355.88,-552.43 349.99,-544.93 346.6,-550.24"/>
+</g>
+<!-- b -->
+<g id="c6-node3" class="node">
+<title>b</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M805.34,-530.5C805.34,-530.5 351.34,-530.5 351.34,-530.5 345.34,-530.5 339.34,-524.5 339.34,-518.5 339.34,-518.5 339.34,-438.5 339.34,-438.5 339.34,-432.5 345.34,-426.5 351.34,-426.5 351.34,-426.5 805.34,-426.5 805.34,-426.5 811.34,-426.5 817.34,-432.5 817.34,-438.5 817.34,-438.5 817.34,-518.5 817.34,-518.5 817.34,-524.5 811.34,-530.5 805.34,-530.5"/>
+<text text-anchor="start" x="351.34" y="-512.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">A prescription question from a patient seen at an ICC</text>
+<text text-anchor="start" x="351.34" y="-497.5" font-family="Helvetica,sans-Serif" font-size="15.00">Connect the call to the ICC where the patient was seen</text>
+<text text-anchor="start" x="351.34" y="-482.5" font-family="Helvetica,sans-Serif" font-size="15.00">If it is closed or unavailable, the patient calls back</text>
+<text text-anchor="start" x="351.34" y="-467.5" font-family="Helvetica,sans-Serif" font-size="15.00">when it is open</text>
+<text text-anchor="start" x="351.34" y="-452.5" font-family="Helvetica,sans-Serif" font-size="15.00">A prescription page always goes to the folder of the</text>
+<text text-anchor="start" x="351.34" y="-437.5" font-family="Helvetica,sans-Serif" font-size="15.00">provider who prescribed it</text>
+</g>
+<!-- q&#45;&gt;b -->
+<g id="c6-edge2" class="edge">
+<title>q&#45;&gt;b</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M229.31,-363.54C263.1,-381.74 302.24,-401.11 339.34,-415.5 346.36,-418.22 353.54,-420.87 360.82,-423.43"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="359.88,-426.44 369.42,-426.41 361.94,-420.49 359.88,-426.44"/>
+</g>
+<!-- c -->
+<g id="c6-node4" class="node">
+<title>c</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M801.84,-404.5C801.84,-404.5 354.84,-404.5 354.84,-404.5 348.84,-404.5 342.84,-398.5 342.84,-392.5 342.84,-392.5 342.84,-330.5 342.84,-330.5 342.84,-324.5 348.84,-318.5 354.84,-318.5 354.84,-318.5 801.84,-318.5 801.84,-318.5 807.84,-318.5 813.84,-324.5 813.84,-330.5 813.84,-330.5 813.84,-392.5 813.84,-392.5 813.84,-398.5 807.84,-404.5 801.84,-404.5"/>
+<text text-anchor="start" x="354.84" y="-386.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">A pharmacy call, prescription question or test result</text>
+<text text-anchor="start" x="354.84" y="-371.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">inquiry about an ICC visit</text>
+<text text-anchor="start" x="354.84" y="-356.5" font-family="Helvetica,sans-Serif" font-size="15.00">First try the ICC extension and backline for that site</text>
+<text text-anchor="start" x="354.84" y="-341.5" font-family="Helvetica,sans-Serif" font-size="15.00">Then you may use the ICC nurse pool for that site</text>
+<text text-anchor="start" x="354.84" y="-328.9" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">see the nurse pools</text>
+</g>
+<!-- q&#45;&gt;c -->
+<g id="c6-edge3" class="edge">
+<title>q&#45;&gt;c</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M262.26,-324.91C284.74,-327.52 308.87,-330.32 333.42,-333.17"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="333.18,-336.32 342.48,-334.23 333.9,-330.06 333.18,-336.32"/>
+</g>
+<!-- d -->
+<g id="c6-node5" class="node">
+<title>d</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M781.34,-296.5C781.34,-296.5 375.34,-296.5 375.34,-296.5 369.34,-296.5 363.34,-290.5 363.34,-284.5 363.34,-284.5 363.34,-234.5 363.34,-234.5 363.34,-228.5 369.34,-222.5 375.34,-222.5 375.34,-222.5 781.34,-222.5 781.34,-222.5 787.34,-222.5 793.34,-228.5 793.34,-234.5 793.34,-234.5 793.34,-284.5 793.34,-284.5 793.34,-290.5 787.34,-296.5 781.34,-296.5"/>
+<text text-anchor="start" x="375.34" y="-278.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">A patient told by an ER or ICC provider to see</text>
+<text text-anchor="start" x="375.34" y="-263.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Podiatry or Ortho for an infection</text>
+<text text-anchor="start" x="375.34" y="-248.5" font-family="Helvetica,sans-Serif" font-size="15.00">Make an appointment with Podiatry or Orthopedics, or</text>
+<text text-anchor="start" x="375.34" y="-233.5" font-family="Helvetica,sans-Serif" font-size="15.00">send a message for the doctor</text>
+</g>
+<!-- q&#45;&gt;d -->
+<g id="c6-edge4" class="edge">
+<title>q&#45;&gt;d</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M262.26,-296.09C290.89,-292.77 322.2,-289.13 353.63,-285.48"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="354.36,-288.57 362.94,-284.4 353.64,-282.31 354.36,-288.57"/>
+</g>
+<!-- e -->
+<g id="c6-node6" class="node">
+<title>e</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M784.34,-200C784.34,-200 372.34,-200 372.34,-200 366.34,-200 360.34,-194 360.34,-188 360.34,-188 360.34,-153 360.34,-153 360.34,-147 366.34,-141 372.34,-141 372.34,-141 784.34,-141 784.34,-141 790.34,-141 796.34,-147 796.34,-153 796.34,-153 796.34,-188 796.34,-188 796.34,-194 790.34,-200 784.34,-200"/>
+<text text-anchor="start" x="372.34" y="-182" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">An abdominal pain call at a CNT&#45;supported site</text>
+<text text-anchor="start" x="372.34" y="-167" font-family="Helvetica,sans-Serif" font-size="15.00">The triage nurses decide between the PCP and a red or</text>
+<text text-anchor="start" x="372.34" y="-152" font-family="Helvetica,sans-Serif" font-size="15.00">green ICC visit</text>
+</g>
+<!-- q&#45;&gt;e -->
+<g id="c6-edge5" class="edge">
+<title>q&#45;&gt;e</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M229.99,-258.41C263.52,-241.26 302.32,-223.52 339.34,-211.5 349.47,-208.21 359.93,-205.17 370.55,-202.37"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="371.58,-205.35 379.51,-200.06 370.01,-199.25 371.58,-205.35"/>
+</g>
+<!-- f -->
+<g id="c6-node7" class="node">
+<title>f</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M780.84,-119C780.84,-119 375.84,-119 375.84,-119 369.84,-119 363.84,-113 363.84,-107 363.84,-107 363.84,-12 363.84,-12 363.84,-6 369.84,0 375.84,0 375.84,0 780.84,0 780.84,0 786.84,0 792.84,-6 792.84,-12 792.84,-12 792.84,-107 792.84,-107 792.84,-113 786.84,-119 780.84,-119"/>
+<text text-anchor="start" x="375.84" y="-101" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">A COVID infusion question</text>
+<text text-anchor="start" x="375.84" y="-86" font-family="Helvetica,sans-Serif" font-size="15.00">All COVID infusions are temporarily suspended (since</text>
+<text text-anchor="start" x="375.84" y="-71" font-family="Helvetica,sans-Serif" font-size="15.00">12/1/22)</text>
+<text text-anchor="start" x="375.84" y="-56" font-family="Helvetica,sans-Serif" font-size="15.00">If a patient was told the ICC would contact them in 24</text>
+<text text-anchor="start" x="375.84" y="-41" font-family="Helvetica,sans-Serif" font-size="15.00">to 48 hours: do not transfer them. If they were not</text>
+<text text-anchor="start" x="375.84" y="-26" font-family="Helvetica,sans-Serif" font-size="15.00">contacted, email your supervisor with the patient</text>
+<text text-anchor="start" x="375.84" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">information.</text>
+</g>
+<!-- q&#45;&gt;f -->
+<g id="c6-edge6" class="edge">
+<title>q&#45;&gt;f</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M208.9,-233.05C244.96,-197.5 291.28,-157.38 339.34,-130.5 344.59,-127.57 349.97,-124.74 355.46,-122.02"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="356.82,-124.86 363.56,-118.11 354.09,-119.18 356.82,-124.86"/>
+</g>
+</g>
+</svg>
+</div>
+<h3 id="nurse-pools">ICC nurse pools</h3><p class="when">After you try the ICC extensions and backlines for the site, you may use the nurse pool as an additional resource. Use it for pharmacy-related calls, prescription questions and test result inquiries.</p><div class="tbl"><table><tr><th>ICC</th><th>Nurse pool</th></tr>
+<tr><td>Glen Ellyn</td><td>P 10614</td></tr>
+<tr><td>Bloomingdale</td><td>P 11676</td></tr>
+<tr><td>Lisle</td><td>P 200156</td></tr>
+<tr><td>Westmont (Ogden)</td><td>P 13170</td></tr>
+<tr><td>Clay (Hinsdale)</td><td>P 10677</td></tr>
+<tr><td>Rickert (Naperville)</td><td>P 12346</td></tr>
+<tr><td>Joliet</td><td>P 11403</td></tr>
+<tr><td>Schaumburg</td><td>P 12430</td></tr>
+<tr><td>Saddlewood Express Care (South Naperville)</td><td>P 12504</td></tr>
+<tr><td>Lockport</td><td>P 12751</td></tr>
+<tr><td>Tinley Park</td><td>P 11674</td></tr>
+</table></div>
+<p class="top"><a href="#top">Back to the top</a></p></div></details></section><section id="sec-privacy" class="sec-closed"><details class="secd"><summary><h2>Section 6: Identity and privacy</h2></summary><div class="secbody"><p class="when">Use this on every call before you share anything, and for any request that could change a patient's email, phone or login information.</p><div class="chart" aria-label="Verify identity and check for restrictions"><svg role="img"
+ viewBox="0.00 0.00 1154.88 966.63" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c7-graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 952.23)">
+<title>G</title>
+<!-- i0 -->
+<g id="c7-node1" class="node">
+<title>i0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M311.08,-937.83C311.08,-937.83 53.08,-937.83 53.08,-937.83 47.08,-937.83 41.08,-931.83 41.08,-925.83 41.08,-925.83 41.08,-845.83 41.08,-845.83 41.08,-839.83 47.08,-833.83 53.08,-833.83 53.08,-833.83 311.08,-833.83 311.08,-833.83 317.08,-833.83 323.08,-839.83 323.08,-845.83 323.08,-845.83 323.08,-925.83 323.08,-925.83 323.08,-931.83 317.08,-937.83 311.08,-937.83"/>
+<text text-anchor="start" x="53.08" y="-919.83" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Verify every caller</text>
+<text text-anchor="start" x="53.08" y="-904.83" font-family="Helvetica,sans-Serif" font-size="15.00">Ask politely: &quot;May I have the</text>
+<text text-anchor="start" x="53.08" y="-889.83" font-family="Helvetica,sans-Serif" font-size="15.00">patient&#39;s name and date of birth?&quot;</text>
+<text text-anchor="start" x="53.08" y="-874.83" font-family="Helvetica,sans-Serif" font-size="15.00">Avoid blunt questions like &quot;What&#39;s</text>
+<text text-anchor="start" x="53.08" y="-859.83" font-family="Helvetica,sans-Serif" font-size="15.00">the name? What&#39;s the date of</text>
+<text text-anchor="start" x="53.08" y="-844.83" font-family="Helvetica,sans-Serif" font-size="15.00">birth?&quot;</text>
+</g>
+<!-- i1 -->
+<g id="c7-node2" class="node">
+<title>i1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M317.58,-804.83C317.58,-804.83 46.58,-804.83 46.58,-804.83 40.58,-804.83 34.58,-798.83 34.58,-792.83 34.58,-792.83 34.58,-682.83 34.58,-682.83 34.58,-676.83 40.58,-670.83 46.58,-670.83 46.58,-670.83 317.58,-670.83 317.58,-670.83 323.58,-670.83 329.58,-676.83 329.58,-682.83 329.58,-682.83 329.58,-792.83 329.58,-792.83 329.58,-798.83 323.58,-804.83 317.58,-804.83"/>
+<text text-anchor="start" x="46.58" y="-786.83" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Match two identifiers</text>
+<text text-anchor="start" x="46.58" y="-771.83" font-family="Helvetica,sans-Serif" font-size="15.00">Primary: name, account number, GE</text>
+<text text-anchor="start" x="46.58" y="-756.83" font-family="Helvetica,sans-Serif" font-size="15.00">number, DOB, SSN</text>
+<text text-anchor="start" x="46.58" y="-741.83" font-family="Helvetica,sans-Serif" font-size="15.00">Secondary: home or billing</text>
+<text text-anchor="start" x="46.58" y="-726.83" font-family="Helvetica,sans-Serif" font-size="15.00">address, phone, PCP, emergency</text>
+<text text-anchor="start" x="46.58" y="-711.83" font-family="Helvetica,sans-Serif" font-size="15.00">contact</text>
+<text text-anchor="start" x="46.58" y="-696.83" font-family="Helvetica,sans-Serif" font-size="15.00">Have the caller state and spell</text>
+<text text-anchor="start" x="46.58" y="-681.83" font-family="Helvetica,sans-Serif" font-size="15.00">them</text>
+</g>
+<!-- i0&#45;&gt;i1 -->
+<g id="c7-edge1" class="edge">
+<title>i0&#45;&gt;i1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M182.08,-833.77C182.08,-827.38 182.08,-820.74 182.08,-814.08"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="185.23,-814.01 182.08,-805.01 178.93,-814.01 185.23,-814.01"/>
+</g>
+<!-- d_ad -->
+<g id="c7-node3" class="node">
+<title>d_ad</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="364.24,-556.92 273.16,-641.75 91,-641.75 -0.08,-556.92 91,-472.08 273.16,-472.08 364.24,-556.92"/>
+<text text-anchor="start" x="87.08" y="-590.92" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Does the chart show a</text>
+<text text-anchor="start" x="98.08" y="-575.92" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">release restriction?</text>
+<text text-anchor="start" x="82.58" y="-560.92" font-family="Helvetica,sans-Serif" font-size="15.00">Check all 4 places: Patient</text>
+<text text-anchor="start" x="95.58" y="-545.92" font-family="Helvetica,sans-Serif" font-size="15.00">Chart Advisory pop&#45;up,</text>
+<text text-anchor="start" x="96.08" y="-530.92" font-family="Helvetica,sans-Serif" font-size="15.00">Storyboard FYI, Patient</text>
+<text text-anchor="start" x="97.08" y="-515.92" font-family="Helvetica,sans-Serif" font-size="15.00">Sidebar FYIs, FYI notes</text>
+</g>
+<!-- i1&#45;&gt;d_ad -->
+<g id="c7-edge2" class="edge">
+<title>i1&#45;&gt;d_ad</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M182.08,-670.72C182.08,-664.29 182.08,-657.68 182.08,-651.05"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="185.23,-651 182.08,-642 178.93,-651 185.23,-651"/>
+</g>
+<!-- i_ad -->
+<g id="c7-node4" class="node">
+<title>i_ad</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.8" d="M719.08,-623.92C719.08,-623.92 447.08,-623.92 447.08,-623.92 441.08,-623.92 435.08,-617.92 435.08,-611.92 435.08,-611.92 435.08,-501.92 435.08,-501.92 435.08,-495.92 441.08,-489.92 447.08,-489.92 447.08,-489.92 719.08,-489.92 719.08,-489.92 725.08,-489.92 731.08,-495.92 731.08,-501.92 731.08,-501.92 731.08,-611.92 731.08,-611.92 731.08,-617.92 725.08,-623.92 719.08,-623.92"/>
+<text text-anchor="start" x="447.08" y="-605.92" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Follow the restriction first</text>
+<text text-anchor="start" x="447.08" y="-590.92" font-family="Helvetica,sans-Serif" font-size="15.00">Ask for the password, or call the</text>
+<text text-anchor="start" x="447.08" y="-575.92" font-family="Helvetica,sans-Serif" font-size="15.00">patient back at the number listed,</text>
+<text text-anchor="start" x="447.08" y="-560.92" font-family="Helvetica,sans-Serif" font-size="15.00">or use the middle initial or</text>
+<text text-anchor="start" x="447.08" y="-545.92" font-family="Helvetica,sans-Serif" font-size="15.00">address if the name and DOB match</text>
+<text text-anchor="start" x="447.08" y="-530.92" font-family="Helvetica,sans-Serif" font-size="15.00">another patient</text>
+<text text-anchor="start" x="447.08" y="-515.92" font-family="Helvetica,sans-Serif" font-size="15.00">Questions: DMG Compliance,</text>
+<text text-anchor="start" x="447.08" y="-500.92" font-family="Helvetica,sans-Serif" font-size="15.00">630&#45;545&#45;7600 #123</text>
+</g>
+<!-- d_ad&#45;&gt;i_ad -->
+<g id="c7-edge3" class="edge">
+<title>d_ad&#45;&gt;i_ad</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M364.39,-556.92C384.84,-556.92 405.55,-556.92 425.65,-556.92"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="425.84,-560.07 434.84,-556.92 425.84,-553.77 425.84,-560.07"/>
+<text text-anchor="start" x="376.62" y="-563.72" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Yes &#160;</text>
+</g>
+<!-- d_pt -->
+<g id="c7-node5" class="node">
+<title>d_pt</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="573.83,-392 477.96,-417.12 286.2,-417.12 190.33,-392 286.2,-366.88 477.96,-366.88 573.83,-392"/>
+<text text-anchor="start" x="276.58" y="-389.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is the caller the patient?</text>
+</g>
+<!-- d_ad&#45;&gt;d_pt -->
+<g id="c7-edge4" class="edge">
+<title>d_ad&#45;&gt;d_pt</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M278.86,-477.08C302.45,-457.87 326.28,-438.46 345.09,-423.13"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="347.31,-425.38 352.3,-417.26 343.33,-420.5 347.31,-425.38"/>
+<text text-anchor="start" x="318.08" y="-446.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;No &#160;</text>
+</g>
+<!-- i_ad&#45;&gt;d_pt -->
+<!-- d_ph -->
+<g id="c7-node6" class="node">
+<title>d_ph</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="774.43,-222.5 679.76,-295.34 490.4,-295.34 395.72,-222.5 490.4,-149.66 679.76,-149.66 774.43,-222.5"/>
+<text text-anchor="start" x="481.58" y="-249" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Is there an active phone</text>
+<text text-anchor="start" x="481.08" y="-234" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">consent for this person?</text>
+<text text-anchor="start" x="486.08" y="-219" font-family="Helvetica,sans-Serif" font-size="15.00">Check the FYI / media tab.</text>
+<text text-anchor="start" x="484.58" y="-204" font-family="Helvetica,sans-Serif" font-size="15.00">Check PHI versus sensitive</text>
+<text text-anchor="start" x="532.08" y="-189" font-family="Helvetica,sans-Serif" font-size="15.00">(SHI) consent.</text>
+</g>
+<!-- d_pt&#45;&gt;d_ph -->
+<g id="c7-edge7" class="edge">
+<title>d_pt&#45;&gt;d_ph</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M411.6,-366.64C432.58,-349.33 462.02,-325.04 490.7,-301.37"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="493.03,-303.53 497.97,-295.38 489.02,-298.67 493.03,-303.53"/>
+<text text-anchor="start" x="459.08" y="-329.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;No &#160;</text>
+</g>
+<!-- i_ok -->
+<g id="c7-node8" class="node">
+<title>i_ok</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M921.58,-429C921.58,-429 656.58,-429 656.58,-429 650.58,-429 644.58,-423 644.58,-417 644.58,-417 644.58,-367 644.58,-367 644.58,-361 650.58,-355 656.58,-355 656.58,-355 921.58,-355 921.58,-355 927.58,-355 933.58,-361 933.58,-367 933.58,-367 933.58,-417 933.58,-417 933.58,-423 927.58,-429 921.58,-429"/>
+<text text-anchor="start" x="656.58" y="-411" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">You may help</text>
+<text text-anchor="start" x="656.58" y="-396" font-family="Helvetica,sans-Serif" font-size="15.00">Share only the minimum necessary</text>
+<text text-anchor="start" x="656.58" y="-381" font-family="Helvetica,sans-Serif" font-size="15.00">Voicemail: never leave detailed</text>
+<text text-anchor="start" x="656.58" y="-366" font-family="Helvetica,sans-Serif" font-size="15.00">test results or treatment</text>
+</g>
+<!-- d_pt&#45;&gt;i_ok -->
+<g id="c7-edge6" class="edge">
+<title>d_pt&#45;&gt;i_ok</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M573.96,-392C594.5,-392 615.2,-392 635.22,-392"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="635.37,-395.15 644.37,-392 635.37,-388.85 635.37,-395.15"/>
+<text text-anchor="start" x="586.27" y="-398.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Yes &#160;</text>
+</g>
+<!-- i_no -->
+<g id="c7-node7" class="node">
+<title>i_no</title>
+<path fill="#f5e8e8" stroke="#8e2f2f" stroke-width="1.4" d="M1111.58,-312C1111.58,-312 850.58,-312 850.58,-312 844.58,-312 838.58,-306 838.58,-300 838.58,-300 838.58,-145 838.58,-145 838.58,-139 844.58,-133 850.58,-133 850.58,-133 1111.58,-133 1111.58,-133 1117.58,-133 1123.58,-139 1123.58,-145 1123.58,-145 1123.58,-300 1123.58,-300 1123.58,-306 1117.58,-312 1111.58,-312"/>
+<text text-anchor="start" x="850.58" y="-294" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Decline the request</text>
+<text text-anchor="start" x="850.58" y="-279" font-family="Helvetica,sans-Serif" font-size="15.00">Say: &quot;Due to HIPAA patient privacy</text>
+<text text-anchor="start" x="850.58" y="-264" font-family="Helvetica,sans-Serif" font-size="15.00">regulations I am unable to</text>
+<text text-anchor="start" x="850.58" y="-249" font-family="Helvetica,sans-Serif" font-size="15.00">complete this request without</text>
+<text text-anchor="start" x="850.58" y="-234" font-family="Helvetica,sans-Serif" font-size="15.00">prior authorization.&quot;</text>
+<text text-anchor="start" x="850.58" y="-219" font-family="Helvetica,sans-Serif" font-size="15.00">Offer: the patient can give verbal</text>
+<text text-anchor="start" x="850.58" y="-204" font-family="Helvetica,sans-Serif" font-size="15.00">consent by phone, or update the</text>
+<text text-anchor="start" x="850.58" y="-189" font-family="Helvetica,sans-Serif" font-size="15.00">consent form in the office or on</text>
+<text text-anchor="start" x="850.58" y="-174" font-family="Helvetica,sans-Serif" font-size="15.00">the Duly website</text>
+<text text-anchor="start" x="850.58" y="-159" font-family="Helvetica,sans-Serif" font-size="15.00">Agents cannot mail the form</text>
+<text text-anchor="start" x="850.58" y="-144" font-family="Helvetica,sans-Serif" font-size="15.00">Ask to speak with the patient</text>
+</g>
+<!-- d_ph&#45;&gt;i_no -->
+<g id="c7-edge9" class="edge">
+<title>d_ph&#45;&gt;i_no</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M774.67,-222.5C792.94,-222.5 811.31,-222.5 829.15,-222.5"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="829.43,-225.65 838.43,-222.5 829.43,-219.35 829.43,-225.65"/>
+<text text-anchor="start" x="786.54" y="-229.3" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;No &#160;</text>
+</g>
+<!-- d_ph&#45;&gt;i_ok -->
+<g id="c7-edge8" class="edge">
+<title>d_ph&#45;&gt;i_ok</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M672.64,-295.39C694.92,-313.69 718.15,-332.76 737.94,-349.01"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="736.11,-351.58 745.06,-354.86 740.11,-346.72 736.11,-351.58"/>
+<text text-anchor="start" x="723.08" y="-329.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Yes &#160;</text>
+</g>
+<!-- i_bb -->
+<g id="c7-node9" class="node">
+<title>i_bb</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M1114.08,-104C1114.08,-104 848.08,-104 848.08,-104 842.08,-104 836.08,-98 836.08,-92 836.08,-92 836.08,-12 836.08,-12 836.08,-6 842.08,0 848.08,0 848.08,0 1114.08,0 1114.08,0 1120.08,0 1126.08,-6 1126.08,-12 1126.08,-12 1126.08,-92 1126.08,-92 1126.08,-98 1120.08,-104 1114.08,-104"/>
+<text text-anchor="start" x="848.08" y="-86" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Provider or other healthcare</text>
+<text text-anchor="start" x="848.08" y="-71" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">caller?</text>
+<text text-anchor="start" x="848.08" y="-56" font-family="Helvetica,sans-Serif" font-size="15.00">Get their name and company</text>
+<text text-anchor="start" x="848.08" y="-41" font-family="Helvetica,sans-Serif" font-size="15.00">Require two patient identifiers</text>
+<text text-anchor="start" x="848.08" y="-26" font-family="Helvetica,sans-Serif" font-size="15.00">Follow the minimum necessary rule</text>
+<text text-anchor="start" x="848.08" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">When in doubt, ask leadership</text>
+</g>
+<!-- i_no&#45;&gt;i_bb -->
+</g>
+</svg>
+</div>
+<h3 id="high-risk">High-risk requests: email, phone or login changes</h3><div class="chart" aria-label="High-risk request flow"><svg role="img"
+ viewBox="0.00 0.00 785.92 836.14" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c8-graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 821.74)">
+<title>G</title>
+<!-- h0 -->
+<g id="c8-node1" class="node">
+<title>h0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M344.62,-807.34C344.62,-807.34 63.62,-807.34 63.62,-807.34 57.62,-807.34 51.62,-801.34 51.62,-795.34 51.62,-795.34 51.62,-760.34 51.62,-760.34 51.62,-754.34 57.62,-748.34 63.62,-748.34 63.62,-748.34 344.62,-748.34 344.62,-748.34 350.62,-748.34 356.62,-754.34 356.62,-760.34 356.62,-760.34 356.62,-795.34 356.62,-795.34 356.62,-801.34 350.62,-807.34 344.62,-807.34"/>
+<text text-anchor="start" x="63.62" y="-789.34" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">High&#45;risk request</text>
+<text text-anchor="start" x="63.62" y="-774.34" font-family="Helvetica,sans-Serif" font-size="15.00">Changing an email, phone number or</text>
+<text text-anchor="start" x="63.62" y="-759.34" font-family="Helvetica,sans-Serif" font-size="15.00">login (MyChart) information</text>
+</g>
+<!-- d_sf -->
+<g id="c8-node2" class="node">
+<title>d_sf</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="408.37,-646.67 306.25,-719.5 102,-719.5 -0.12,-646.67 102,-573.83 306.25,-573.83 408.37,-646.67"/>
+<text text-anchor="start" x="99.12" y="-673.17" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Can the patient use self&#45;</text>
+<text text-anchor="start" x="168.62" y="-658.17" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">service?</text>
+<text text-anchor="start" x="91.12" y="-643.17" font-family="Helvetica,sans-Serif" font-size="15.00">MyChart: &quot;Need Help?&quot; on the</text>
+<text text-anchor="start" x="106.12" y="-628.17" font-family="Helvetica,sans-Serif" font-size="15.00">login page; or update info</text>
+<text text-anchor="start" x="146.12" y="-613.17" font-family="Helvetica,sans-Serif" font-size="15.00">after logging in</text>
+</g>
+<!-- h0&#45;&gt;d_sf -->
+<g id="c8-edge1" class="edge">
+<title>h0&#45;&gt;d_sf</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M204.12,-748.17C204.12,-742.24 204.12,-735.72 204.12,-728.94"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="207.27,-728.56 204.12,-719.56 200.97,-728.56 207.27,-728.56"/>
+</g>
+<!-- o_sf -->
+<g id="c8-node3" class="node">
+<title>o_sf</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M745.12,-676.17C745.12,-676.17 491.12,-676.17 491.12,-676.17 485.12,-676.17 479.12,-670.17 479.12,-664.17 479.12,-664.17 479.12,-629.17 479.12,-629.17 479.12,-623.17 485.12,-617.17 491.12,-617.17 491.12,-617.17 745.12,-617.17 745.12,-617.17 751.12,-617.17 757.12,-623.17 757.12,-629.17 757.12,-629.17 757.12,-664.17 757.12,-664.17 757.12,-670.17 751.12,-676.17 745.12,-676.17"/>
+<text text-anchor="start" x="491.12" y="-658.17" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Send them to MyChart first</text>
+<text text-anchor="start" x="491.12" y="-643.17" font-family="Helvetica,sans-Serif" font-size="15.00">Username recovery and password</text>
+<text text-anchor="start" x="491.12" y="-628.17" font-family="Helvetica,sans-Serif" font-size="15.00">reset are self&#45;service</text>
+</g>
+<!-- d_sf&#45;&gt;o_sf -->
+<g id="c8-edge2" class="edge">
+<title>d_sf&#45;&gt;o_sf</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M408.4,-646.67C429.08,-646.67 449.81,-646.67 469.74,-646.67"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="469.84,-649.82 478.84,-646.67 469.84,-643.52 469.84,-649.82"/>
+<text text-anchor="start" x="420.69" y="-653.47" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Yes &#160;</text>
+</g>
+<!-- h1 -->
+<g id="c8-node4" class="node">
+<title>h1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M332.62,-531C332.62,-531 75.62,-531 75.62,-531 69.62,-531 63.62,-525 63.62,-519 63.62,-519 63.62,-394 63.62,-394 63.62,-388 69.62,-382 75.62,-382 75.62,-382 332.62,-382 332.62,-382 338.62,-382 344.62,-388 344.62,-394 344.62,-394 344.62,-519 344.62,-519 344.62,-525 338.62,-531 332.62,-531"/>
+<text text-anchor="start" x="75.62" y="-513" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Require ALL of these</text>
+<text text-anchor="start" x="75.62" y="-498" font-family="Helvetica,sans-Serif" font-size="15.00">Full name</text>
+<text text-anchor="start" x="75.62" y="-483" font-family="Helvetica,sans-Serif" font-size="15.00">Date of birth</text>
+<text text-anchor="start" x="75.62" y="-468" font-family="Helvetica,sans-Serif" font-size="15.00">Current email address on file</text>
+<text text-anchor="start" x="75.62" y="-453" font-family="Helvetica,sans-Serif" font-size="15.00">PLUS at least one: last 4 of SSN</text>
+<text text-anchor="start" x="75.62" y="-438" font-family="Helvetica,sans-Serif" font-size="15.00">(if in chart), most recent</text>
+<text text-anchor="start" x="75.62" y="-423" font-family="Helvetica,sans-Serif" font-size="15.00">appointment details (date and</text>
+<text text-anchor="start" x="75.62" y="-408" font-family="Helvetica,sans-Serif" font-size="15.00">provider), or the address or phone</text>
+<text text-anchor="start" x="75.62" y="-393" font-family="Helvetica,sans-Serif" font-size="15.00">on file</text>
+</g>
+<!-- d_sf&#45;&gt;h1 -->
+<g id="c8-edge3" class="edge">
+<title>d_sf&#45;&gt;h1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M204.12,-573.99C204.12,-563.04 204.12,-551.65 204.12,-540.48"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="207.27,-540.16 204.12,-531.16 200.97,-540.16 207.27,-540.16"/>
+<text text-anchor="start" x="204.12" y="-548.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;No &#160;</text>
+</g>
+<!-- d_em -->
+<g id="c8-node5" class="node">
+<title>d_em</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="404.84,-316 304.48,-351.85 103.77,-351.85 3.41,-316 103.77,-280.15 304.48,-280.15 404.84,-316"/>
+<text text-anchor="start" x="93.12" y="-320" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Can the caller confirm the</text>
+<text text-anchor="start" x="112.62" y="-305" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">current email on file?</text>
+</g>
+<!-- h1&#45;&gt;d_em -->
+<g id="c8-edge4" class="edge">
+<title>h1&#45;&gt;d_em</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M204.12,-381.79C204.12,-374.84 204.12,-367.96 204.12,-361.42"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="207.27,-361.11 204.12,-352.11 200.97,-361.11 207.27,-361.11"/>
+</g>
+<!-- x_em -->
+<g id="c8-node6" class="node">
+<title>x_em</title>
+<path fill="#f5e8e8" stroke="#8e2f2f" stroke-width="1.4" d="M723.12,-353C723.12,-353 481.12,-353 481.12,-353 475.12,-353 469.12,-347 469.12,-341 469.12,-341 469.12,-291 469.12,-291 469.12,-285 475.12,-279 481.12,-279 481.12,-279 723.12,-279 723.12,-279 729.12,-279 735.12,-285 735.12,-291 735.12,-291 735.12,-341 735.12,-341 735.12,-347 729.12,-353 723.12,-353"/>
+<text text-anchor="start" x="481.12" y="-335" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Stop: make no changes</text>
+<text text-anchor="start" x="481.12" y="-320" font-family="Helvetica,sans-Serif" font-size="15.00">Do not proceed with any update</text>
+<text text-anchor="start" x="481.12" y="-305" font-family="Helvetica,sans-Serif" font-size="15.00">Never rush verification, even if</text>
+<text text-anchor="start" x="481.12" y="-290" font-family="Helvetica,sans-Serif" font-size="15.00">the caller pushes</text>
+</g>
+<!-- d_em&#45;&gt;x_em -->
+<g id="c8-edge5" class="edge">
+<title>d_em&#45;&gt;x_em</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M404.87,-316C423.38,-316 441.87,-316 459.7,-316"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="459.95,-319.15 468.95,-316 459.95,-312.85 459.95,-319.15"/>
+<text text-anchor="start" x="417.05" y="-322.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;No &#160;</text>
+</g>
+<!-- d_sus -->
+<g id="c8-node7" class="node">
+<title>d_sus</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="379.08,-169 291.6,-229.34 116.64,-229.34 29.16,-169 116.64,-108.66 291.6,-108.66 379.08,-169"/>
+<text text-anchor="start" x="114.62" y="-188" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Anything suspicious?</text>
+<text text-anchor="start" x="109.12" y="-173" font-family="Helvetica,sans-Serif" font-size="15.00">Rushing, pressure, vague</text>
+<text text-anchor="start" x="112.12" y="-158" font-family="Helvetica,sans-Serif" font-size="15.00">answers, or only login or</text>
+<text text-anchor="start" x="149.62" y="-143" font-family="Helvetica,sans-Serif" font-size="15.00">email changes</text>
+</g>
+<!-- d_em&#45;&gt;d_sus -->
+<g id="c8-edge6" class="edge">
+<title>d_em&#45;&gt;d_sus</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M204.12,-279.9C204.12,-267.46 204.12,-252.99 204.12,-238.71"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="207.27,-238.39 204.12,-229.39 200.97,-238.39 207.27,-238.39"/>
+<text text-anchor="start" x="204.12" y="-253.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Yes &#160;</text>
+</g>
+<!-- o_cb -->
+<g id="c8-node8" class="node">
+<title>o_cb</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.8" d="M708.62,-236C708.62,-236 461.62,-236 461.62,-236 455.62,-236 449.62,-230 449.62,-224 449.62,-224 449.62,-114 449.62,-114 449.62,-108 455.62,-102 461.62,-102 461.62,-102 708.62,-102 708.62,-102 714.62,-102 720.62,-108 720.62,-114 720.62,-114 720.62,-224 720.62,-224 720.62,-230 714.62,-236 708.62,-236"/>
+<text text-anchor="start" x="461.62" y="-218" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Call&#45;back verification</text>
+<text text-anchor="start" x="461.62" y="-203" font-family="Helvetica,sans-Serif" font-size="15.00">Say: &quot;For security purposes, we</text>
+<text text-anchor="start" x="461.62" y="-188" font-family="Helvetica,sans-Serif" font-size="15.00">will return your call at the</text>
+<text text-anchor="start" x="461.62" y="-173" font-family="Helvetica,sans-Serif" font-size="15.00">number on file.&quot;</text>
+<text text-anchor="start" x="461.62" y="-158" font-family="Helvetica,sans-Serif" font-size="15.00">End the call and dial the number</text>
+<text text-anchor="start" x="461.62" y="-143" font-family="Helvetica,sans-Serif" font-size="15.00">in the patient&#39;s chart</text>
+<text text-anchor="start" x="461.62" y="-128" font-family="Helvetica,sans-Serif" font-size="15.00">Flag it to leadership for</text>
+<text text-anchor="start" x="461.62" y="-113" font-family="Helvetica,sans-Serif" font-size="15.00">Risk/Compliance</text>
+</g>
+<!-- d_sus&#45;&gt;o_cb -->
+<g id="c8-edge7" class="edge">
+<title>d_sus&#45;&gt;o_cb</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M379.01,-169C399.54,-169 420.31,-169 440.36,-169"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="440.52,-172.15 449.52,-169 440.52,-165.85 440.52,-172.15"/>
+<text text-anchor="start" x="391.24" y="-175.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Yes &#160;</text>
+</g>
+<!-- o_go -->
+<g id="c8-node9" class="node">
+<title>o_go</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M330.12,-59C330.12,-59 78.12,-59 78.12,-59 72.12,-59 66.12,-53 66.12,-47 66.12,-47 66.12,-12 66.12,-12 66.12,-6 72.12,0 78.12,0 78.12,0 330.12,0 330.12,0 336.12,0 342.12,-6 342.12,-12 342.12,-12 342.12,-47 342.12,-47 342.12,-53 336.12,-59 330.12,-59"/>
+<text text-anchor="start" x="78.12" y="-41" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Make the change</text>
+<text text-anchor="start" x="78.12" y="-26" font-family="Helvetica,sans-Serif" font-size="15.00">Only if every piece of information</text>
+<text text-anchor="start" x="78.12" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">matched</text>
+</g>
+<!-- d_sus&#45;&gt;o_go -->
+<g id="c8-edge8" class="edge">
+<title>d_sus&#45;&gt;o_go</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M204.12,-108.49C204.12,-94.84 204.12,-80.7 204.12,-68.26"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="207.27,-68.12 204.12,-59.12 200.97,-68.12 207.27,-68.12"/>
+<text text-anchor="start" x="204.12" y="-76.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;No &#160;</text>
+</g>
+</g>
+</svg>
+</div>
+<details><summary>Minimum necessary and good habits</summary><div class="in"><ul>
+ <li>Only look at what you need to do your job, and only share the minimum needed.</li>
+ <li>Never look up your own record, a family member's, a neighbor's or a coworker's unless it is job-related and leadership approved it.</li>
+ <li>Lock or log off your workstation when you step away. Never share or write down passwords.</li>
+ <li>Do not have patient conversations in public or common areas.</li></ul></div></details><details><summary>If you think PHI was shared by mistake</summary><div class="in"><ul>
+ <li>Tell leadership right away and email Compliance@duly.com. The compliance hotline is 630-545-7600.</li>
+ <li>Include the patient name, DOB, account or GE number, the date, how it happened, and any steps already taken.</li>
+ <li>Follow your department's protocol for noting the account.</li></ul></div></details><p class="top"><a href="#top">Back to the top</a></p></div></details></section>
+<section id="sec-lang" class="sec-closed"><details class="secd"><summary><h2>Section 7: Language Line (interpreter)</h2></summary><div class="secbody"><p class="when">Use this when the caller needs an interpreter. Use the transfer campaign "IB D Language Line" or "150 (Language Line)". The interpreter joins the call, so you can help the patient on the same call.</p><div class="chart" aria-label="Language Line steps"><svg role="img" style="max-width:782px"
+ viewBox="0.00 0.00 601.80 703.42" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c9-graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 689.02)">
+<title>G</title>
+<!-- l0 -->
+<g id="c9-node1" class="node">
+<title>l0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M338,-674.62C338,-674.62 85,-674.62 85,-674.62 79,-674.62 73,-668.62 73,-662.62 73,-662.62 73,-612.62 73,-612.62 73,-606.62 79,-600.62 85,-600.62 85,-600.62 338,-600.62 338,-600.62 344,-600.62 350,-606.62 350,-612.62 350,-612.62 350,-662.62 350,-662.62 350,-668.62 344,-674.62 338,-674.62"/>
+<text text-anchor="start" x="85" y="-656.62" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Caller needs an interpreter</text>
+<text text-anchor="start" x="85" y="-641.62" font-family="Helvetica,sans-Serif" font-size="15.00">Language Line is open 24 hours a</text>
+<text text-anchor="start" x="85" y="-626.62" font-family="Helvetica,sans-Serif" font-size="15.00">day, 7 days a week. It is a 3&#45;way</text>
+<text text-anchor="start" x="85" y="-611.62" font-family="Helvetica,sans-Serif" font-size="15.00">call.</text>
+</g>
+<!-- l1 -->
+<g id="c9-node2" class="node">
+<title>l1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M344,-571.62C344,-571.62 79,-571.62 79,-571.62 73,-571.62 67,-565.62 67,-559.62 67,-559.62 67,-509.62 67,-509.62 67,-503.62 73,-497.62 79,-497.62 79,-497.62 344,-497.62 344,-497.62 350,-497.62 356,-503.62 356,-509.62 356,-509.62 356,-559.62 356,-559.62 356,-565.62 350,-571.62 344,-571.62"/>
+<text text-anchor="start" x="79" y="-553.62" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Connect to the Language Line</text>
+<text text-anchor="start" x="79" y="-538.62" font-family="Helvetica,sans-Serif" font-size="15.00">Transfer campaign: &quot;IB D Language</text>
+<text text-anchor="start" x="79" y="-523.62" font-family="Helvetica,sans-Serif" font-size="15.00">Line&quot; or &quot;150 (Language Line)&quot;</text>
+<text text-anchor="start" x="79" y="-508.62" font-family="Helvetica,sans-Serif" font-size="15.00">Or dial 1&#45;800&#45;523&#45;1786</text>
+</g>
+<!-- l0&#45;&gt;l1 -->
+<g id="c9-edge1" class="edge">
+<title>l0&#45;&gt;l1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M211.5,-600.44C211.5,-594.21 211.5,-587.65 211.5,-581.21"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="214.65,-580.89 211.5,-571.89 208.35,-580.89 214.65,-580.89"/>
+</g>
+<!-- l2 -->
+<g id="c9-node3" class="node">
+<title>l2</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M308.5,-468.62C308.5,-468.62 114.5,-468.62 114.5,-468.62 108.5,-468.62 102.5,-462.62 102.5,-456.62 102.5,-456.62 102.5,-444.62 102.5,-444.62 102.5,-438.62 108.5,-432.62 114.5,-432.62 114.5,-432.62 308.5,-432.62 308.5,-432.62 314.5,-432.62 320.5,-438.62 320.5,-444.62 320.5,-444.62 320.5,-456.62 320.5,-456.62 320.5,-462.62 314.5,-468.62 308.5,-468.62"/>
+<text text-anchor="start" x="114.5" y="-448.12" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Enter Client ID 206254</text>
+</g>
+<!-- l1&#45;&gt;l2 -->
+<g id="c9-edge2" class="edge">
+<title>l1&#45;&gt;l2</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M211.5,-497.42C211.5,-490.89 211.5,-484.19 211.5,-478"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="214.65,-477.8 211.5,-468.8 208.35,-477.8 214.65,-477.8"/>
+</g>
+<!-- d_lg -->
+<g id="c9-node4" class="node">
+<title>d_lg</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="348.84,-378.31 280.17,-403.44 142.83,-403.44 74.16,-378.31 142.83,-353.19 280.17,-353.19 348.84,-378.31"/>
+<text text-anchor="start" x="139.5" y="-375.81" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Which language?</text>
+</g>
+<!-- l2&#45;&gt;d_lg -->
+<g id="c9-edge3" class="edge">
+<title>l2&#45;&gt;d_lg</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M211.5,-432.6C211.5,-426.62 211.5,-419.68 211.5,-412.82"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="214.65,-412.62 211.5,-403.62 208.35,-412.62 214.65,-412.62"/>
+</g>
+<!-- o_sp -->
+<g id="c9-node5" class="node">
+<title>o_sp</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M79,-310C79,-310 12,-310 12,-310 6,-310 0,-304 0,-298 0,-298 0,-278 0,-278 0,-272 6,-266 12,-266 12,-266 79,-266 79,-266 85,-266 91,-272 91,-278 91,-278 91,-298 91,-298 91,-304 85,-310 79,-310"/>
+<text text-anchor="start" x="12" y="-292" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Spanish</text>
+<text text-anchor="start" x="12" y="-277" font-family="Helvetica,sans-Serif" font-size="15.00">Press 1</text>
+</g>
+<!-- d_lg&#45;&gt;o_sp -->
+<g id="c9-edge4" class="edge">
+<title>d_lg&#45;&gt;o_sp</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M154.06,-353.06C144.42,-348.61 134.59,-343.84 125.5,-339 111.97,-331.8 97.64,-323.19 84.91,-315.15"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="86.49,-312.42 77.2,-310.24 83.1,-317.73 86.49,-312.42"/>
+<text text-anchor="start" x="125.5" y="-327.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Spanish &#160;</text>
+</g>
+<!-- o_ot -->
+<g id="c9-node6" class="node">
+<title>o_ot</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M294.5,-310C294.5,-310 128.5,-310 128.5,-310 122.5,-310 116.5,-304 116.5,-298 116.5,-298 116.5,-278 116.5,-278 116.5,-272 122.5,-266 128.5,-266 128.5,-266 294.5,-266 294.5,-266 300.5,-266 306.5,-272 306.5,-278 306.5,-278 306.5,-298 306.5,-298 306.5,-304 300.5,-310 294.5,-310"/>
+<text text-anchor="start" x="128.5" y="-292" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Any other language</text>
+<text text-anchor="start" x="128.5" y="-277" font-family="Helvetica,sans-Serif" font-size="15.00">Press 2</text>
+</g>
+<!-- d_lg&#45;&gt;o_ot -->
+<g id="c9-edge5" class="edge">
+<title>d_lg&#45;&gt;o_ot</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M211.5,-353.18C211.5,-342.75 211.5,-330.43 211.5,-319.39"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="214.65,-319.1 211.5,-310.1 208.35,-319.1 214.65,-319.1"/>
+<text text-anchor="start" x="211.5" y="-327.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Other &#160;</text>
+</g>
+<!-- o_un -->
+<g id="c9-node7" class="node">
+<title>o_un</title>
+<path fill="#e7f5e9" stroke="#3c8d45" stroke-width="1.4" d="M561,-310C561,-310 344,-310 344,-310 338,-310 332,-304 332,-298 332,-298 332,-278 332,-278 332,-272 338,-266 344,-266 344,-266 561,-266 561,-266 567,-266 573,-272 573,-278 573,-278 573,-298 573,-298 573,-304 567,-310 561,-310"/>
+<text text-anchor="start" x="344" y="-292" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Language unknown</text>
+<text text-anchor="start" x="344" y="-277" font-family="Helvetica,sans-Serif" font-size="15.00">Press 0 for further assistance</text>
+</g>
+<!-- d_lg&#45;&gt;o_un -->
+<g id="c9-edge6" class="edge">
+<title>d_lg&#45;&gt;o_un</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M277.35,-353.18C311.27,-340.75 352.52,-325.64 386.46,-313.2"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="387.56,-316.15 394.93,-310.1 385.39,-310.24 387.56,-316.15"/>
+<text text-anchor="start" x="353.5" y="-327.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Not sure &#160;</text>
+</g>
+<!-- l3 -->
+<g id="c9-node8" class="node">
+<title>l3</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M358.5,-237C358.5,-237 64.5,-237 64.5,-237 58.5,-237 52.5,-231 52.5,-225 52.5,-225 52.5,-190 52.5,-190 52.5,-184 58.5,-178 64.5,-178 64.5,-178 358.5,-178 358.5,-178 364.5,-178 370.5,-184 370.5,-190 370.5,-190 370.5,-225 370.5,-225 370.5,-231 364.5,-237 358.5,-237"/>
+<text text-anchor="start" x="64.5" y="-219" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Give the Location and Department</text>
+<text text-anchor="start" x="64.5" y="-204" font-family="Helvetica,sans-Serif" font-size="15.00">Location 018</text>
+<text text-anchor="start" x="64.5" y="-189" font-family="Helvetica,sans-Serif" font-size="15.00">Department 611</text>
+</g>
+<!-- o_sp&#45;&gt;l3 -->
+<g id="c9-edge7" class="edge">
+<title>o_sp&#45;&gt;l3</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M89.98,-265.96C106.08,-258.35 124.65,-249.57 142.36,-241.19"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="144.18,-243.82 150.97,-237.12 141.49,-238.12 144.18,-243.82"/>
+</g>
+<!-- o_ot&#45;&gt;l3 -->
+<g id="c9-edge8" class="edge">
+<title>o_ot&#45;&gt;l3</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M211.5,-265.96C211.5,-259.91 211.5,-253.11 211.5,-246.36"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="214.65,-246.27 211.5,-237.27 208.35,-246.27 214.65,-246.27"/>
+</g>
+<!-- o_un&#45;&gt;l3 -->
+<g id="c9-edge9" class="edge">
+<title>o_un&#45;&gt;l3</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M387.92,-265.96C363.38,-257.97 334.88,-248.69 308.02,-239.94"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="308.91,-236.91 299.37,-237.12 306.95,-242.9 308.91,-236.91"/>
+</g>
+<!-- l4 -->
+<g id="c9-node9" class="node">
+<title>l4</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.8" d="M341,-149C341,-149 82,-149 82,-149 76,-149 70,-143 70,-137 70,-137 70,-12 70,-12 70,-6 76,0 82,0 82,0 341,0 341,0 347,0 353,-6 353,-12 353,-12 353,-137 353,-137 353,-143 347,-149 341,-149"/>
+<text text-anchor="start" x="82" y="-131" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Stay on the line the whole call</text>
+<text text-anchor="start" x="82" y="-116" font-family="Helvetica,sans-Serif" font-size="15.00">Speak clearly and slowly</text>
+<text text-anchor="start" x="82" y="-101" font-family="Helvetica,sans-Serif" font-size="15.00">Be patient while the interpreter</text>
+<text text-anchor="start" x="82" y="-86" font-family="Helvetica,sans-Serif" font-size="15.00">works with the patient</text>
+<text text-anchor="start" x="82" y="-71" font-family="Helvetica,sans-Serif" font-size="15.00">Interpreter calls CANNOT be</text>
+<text text-anchor="start" x="82" y="-56" font-family="Helvetica,sans-Serif" font-size="15.00">transferred to another extension</text>
+<text text-anchor="start" x="82" y="-41" font-family="Helvetica,sans-Serif" font-size="15.00">or number. If the caller must be</text>
+<text text-anchor="start" x="82" y="-26" font-family="Helvetica,sans-Serif" font-size="15.00">transferred, the next agent needs</text>
+<text text-anchor="start" x="82" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">to get another interpreter.</text>
+</g>
+<!-- l3&#45;&gt;l4 -->
+<g id="c9-edge10" class="edge">
+<title>l3&#45;&gt;l4</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M211.5,-177.75C211.5,-171.85 211.5,-165.36 211.5,-158.59"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="214.65,-158.24 211.5,-149.24 208.35,-158.24 214.65,-158.24"/>
+</g>
+</g>
+</svg>
+</div>
+<p class="note">Interpreter calls cannot be transferred to another extension or phone number. If the caller needs to be transferred, the next agent must get another interpreter.</p><p class="top"><a href="#top">Back to the top</a></p></div></details></section>
+<section id="sec-epic" class="sec-closed"><details class="secd"><summary><h2>Section 8: When Epic is down</h2></summary><div class="secbody"><p class="when">Use this when Epic is being upgraded or is unavailable for any other reason.</p><div class="chart" aria-label="Epic downtime steps"><svg role="img"
+ viewBox="0.00 0.00 937.30 554.42" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g id="c10-graph0" class="graph" transform="scale(1 1) rotate(0) translate(14.4 540.02)">
+<title>G</title>
+<!-- e0 -->
+<g id="c10-node1" class="node">
+<title>e0</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M580.5,-525.62C580.5,-525.62 313.5,-525.62 313.5,-525.62 307.5,-525.62 301.5,-519.62 301.5,-513.62 301.5,-513.62 301.5,-501.62 301.5,-501.62 301.5,-495.62 307.5,-489.62 313.5,-489.62 313.5,-489.62 580.5,-489.62 580.5,-489.62 586.5,-489.62 592.5,-495.62 592.5,-501.62 592.5,-501.62 592.5,-513.62 592.5,-513.62 592.5,-519.62 586.5,-525.62 580.5,-525.62"/>
+<text text-anchor="start" x="313.5" y="-505.12" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Epic is down or being upgraded</text>
+</g>
+<!-- e1 -->
+<g id="c10-node2" class="node">
+<title>e1</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M577,-460.62C577,-460.62 317,-460.62 317,-460.62 311,-460.62 305,-454.62 305,-448.62 305,-448.62 305,-398.62 305,-398.62 305,-392.62 311,-386.62 317,-386.62 317,-386.62 577,-386.62 577,-386.62 583,-386.62 589,-392.62 589,-398.62 589,-398.62 589,-448.62 589,-448.62 589,-454.62 583,-460.62 577,-460.62"/>
+<text text-anchor="start" x="317" y="-442.62" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Open &quot;Read&#45;Only Hyperdrive&quot;</text>
+<text text-anchor="start" x="317" y="-427.62" font-family="Helvetica,sans-Serif" font-size="15.00">Click the icon on your desktop</text>
+<text text-anchor="start" x="317" y="-412.62" font-family="Helvetica,sans-Serif" font-size="15.00">Use your usual Epic username and</text>
+<text text-anchor="start" x="317" y="-397.62" font-family="Helvetica,sans-Serif" font-size="15.00">password</text>
+</g>
+<!-- e0&#45;&gt;e1 -->
+<g id="c10-edge1" class="edge">
+<title>e0&#45;&gt;e1</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M447,-489.23C447,-483.54 447,-476.94 447,-470.16"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="450.15,-469.89 447,-460.89 443.85,-469.89 450.15,-469.89"/>
+</g>
+<!-- d_ty -->
+<g id="c10-node3" class="node">
+<title>d_ty</title>
+<polygon fill="#ece9fa" stroke="#5a49b0" stroke-width="1.4" points="656.68,-332.31 551.84,-357.44 342.16,-357.44 237.32,-332.31 342.16,-307.19 551.84,-307.19 656.68,-332.31"/>
+<text text-anchor="start" x="330.5" y="-329.81" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">What does the caller need?</text>
+</g>
+<!-- e1&#45;&gt;d_ty -->
+<g id="c10-edge2" class="edge">
+<title>e1&#45;&gt;d_ty</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M447,-386.55C447,-379.98 447,-373.16 447,-366.67"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="450.15,-366.48 447,-357.48 443.85,-366.48 450.15,-366.48"/>
+</g>
+<!-- e_s -->
+<g id="c10-node4" class="node">
+<title>e_s</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M274,-264C274,-264 12,-264 12,-264 6,-264 0,-258 0,-252 0,-252 0,-130 0,-130 0,-124 6,-118 12,-118 12,-118 274,-118 274,-118 280,-118 286,-124 286,-130 286,-130 286,-252 286,-252 286,-258 280,-264 274,-264"/>
+<text text-anchor="start" x="12" y="-246" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Schedule an appointment</text>
+<text text-anchor="start" x="12" y="-231" font-family="Helvetica,sans-Serif" font-size="15.00">Pull up the patient and schedule</text>
+<text text-anchor="start" x="12" y="-216" font-family="Helvetica,sans-Serif" font-size="15.00">as normal</text>
+<text text-anchor="start" x="12" y="-201" font-family="Helvetica,sans-Serif" font-size="15.00">Write down the GE you scheduled</text>
+<text text-anchor="start" x="12" y="-186" font-family="Helvetica,sans-Serif" font-size="15.00">for Epic back up: schedule the</text>
+<text text-anchor="start" x="12" y="-171" font-family="Helvetica,sans-Serif" font-size="15.00">appointment in Epic (check details</text>
+<text text-anchor="start" x="12" y="-156" font-family="Helvetica,sans-Serif" font-size="15.00">in Read&#45;Only first)</text>
+<text text-anchor="start" x="12" y="-141" font-family="Helvetica,sans-Serif" font-size="15.00">Email the GE to your manager</text>
+<text text-anchor="start" x="12" y="-128.4" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">then go to Step 4</text>
+</g>
+<!-- d_ty&#45;&gt;e_s -->
+<g id="c10-edge3" class="edge">
+<title>d_ty&#45;&gt;e_s</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M384.5,-307.13C373.29,-302.58 361.75,-297.75 351,-293 332.61,-284.88 313.45,-276.07 294.53,-267.15"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="295.63,-264.18 286.15,-263.18 292.94,-269.88 295.63,-264.18"/>
+<text text-anchor="start" x="351" y="-281.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Schedule &#160;</text>
+</g>
+<!-- e_c -->
+<g id="c10-node5" class="node">
+<title>e_c</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M570.5,-249C570.5,-249 323.5,-249 323.5,-249 317.5,-249 311.5,-243 311.5,-237 311.5,-237 311.5,-145 311.5,-145 311.5,-139 317.5,-133 323.5,-133 323.5,-133 570.5,-133 570.5,-133 576.5,-133 582.5,-139 582.5,-145 582.5,-145 582.5,-237 582.5,-237 582.5,-243 576.5,-249 570.5,-249"/>
+<text text-anchor="start" x="323.5" y="-231" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Cancel an appointment</text>
+<text text-anchor="start" x="323.5" y="-216" font-family="Helvetica,sans-Serif" font-size="15.00">Write down the GE, which</text>
+<text text-anchor="start" x="323.5" y="-201" font-family="Helvetica,sans-Serif" font-size="15.00">appointment, and why</text>
+<text text-anchor="start" x="323.5" y="-186" font-family="Helvetica,sans-Serif" font-size="15.00">Epic back up: pull up the GE and</text>
+<text text-anchor="start" x="323.5" y="-171" font-family="Helvetica,sans-Serif" font-size="15.00">cancel it in Epic</text>
+<text text-anchor="start" x="323.5" y="-156" font-family="Helvetica,sans-Serif" font-size="15.00">Email the GE to your manager</text>
+<text text-anchor="start" x="323.5" y="-143.4" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">then go to Step 4</text>
+</g>
+<!-- d_ty&#45;&gt;e_c -->
+<g id="c10-edge4" class="edge">
+<title>d_ty&#45;&gt;e_c</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M447,-307.05C447,-293.44 447,-275.73 447,-258.31"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="450.15,-258.25 447,-249.25 443.85,-258.25 450.15,-258.25"/>
+<text text-anchor="start" x="447" y="-281.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;Cancel &#160;</text>
+</g>
+<!-- e_t -->
+<g id="c10-node6" class="node">
+<title>e_t</title>
+<path fill="#f2f8fd" stroke="#12305b" stroke-width="1.4" d="M896.5,-256.5C896.5,-256.5 619.5,-256.5 619.5,-256.5 613.5,-256.5 607.5,-250.5 607.5,-244.5 607.5,-244.5 607.5,-137.5 607.5,-137.5 607.5,-131.5 613.5,-125.5 619.5,-125.5 619.5,-125.5 896.5,-125.5 896.5,-125.5 902.5,-125.5 908.5,-131.5 908.5,-137.5 908.5,-137.5 908.5,-244.5 908.5,-244.5 908.5,-250.5 902.5,-256.5 896.5,-256.5"/>
+<text text-anchor="start" x="619.5" y="-238.5" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Send a TE</text>
+<text text-anchor="start" x="619.5" y="-223.5" font-family="Helvetica,sans-Serif" font-size="15.00">Copy down the GE, callback number,</text>
+<text text-anchor="start" x="619.5" y="-208.5" font-family="Helvetica,sans-Serif" font-size="15.00">provider, department/site and</text>
+<text text-anchor="start" x="619.5" y="-193.5" font-family="Helvetica,sans-Serif" font-size="15.00">reason</text>
+<text text-anchor="start" x="619.5" y="-178.5" font-family="Helvetica,sans-Serif" font-size="15.00">Epic back up: enter the TE</text>
+<text text-anchor="start" x="619.5" y="-163.5" font-family="Helvetica,sans-Serif" font-size="15.00">Email the GE and details to your</text>
+<text text-anchor="start" x="619.5" y="-148.5" font-family="Helvetica,sans-Serif" font-size="15.00">manager</text>
+<text text-anchor="start" x="619.5" y="-135.9" font-family="Helvetica,sans-Serif" text-decoration="underline" font-size="12.00" fill="#1f5fa8">then go to Step 4</text>
+</g>
+<!-- d_ty&#45;&gt;e_t -->
+<g id="c10-edge5" class="edge">
+<title>d_ty&#45;&gt;e_t</title>
+<path fill="none" stroke="#12305b" stroke-width="1.5" d="M501.17,-307.05C530.38,-293.96 568.03,-277.1 605.45,-260.34"/>
+<polygon fill="#12305b" stroke="#12305b" stroke-width="1.5" points="607,-263.09 613.93,-256.54 604.43,-257.34 607,-263.09"/>
+<text text-anchor="start" x="566" y="-281.8" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="14.00" fill="#12305b"> &#160;TE &#160;</text>
+</g>
+<!-- e_n -->
+<g id="c10-node7" class="node">
+<title>e_n</title>
+<path fill="#fde9e6" stroke="#c0392b" stroke-width="1.8" d="M272.5,-89C272.5,-89 13.5,-89 13.5,-89 7.5,-89 1.5,-83 1.5,-77 1.5,-77 1.5,-12 1.5,-12 1.5,-6 7.5,0 13.5,0 13.5,0 272.5,0 272.5,0 278.5,0 284.5,-6 284.5,-12 284.5,-12 284.5,-77 284.5,-77 284.5,-83 278.5,-89 272.5,-89"/>
+<text text-anchor="start" x="13.5" y="-71" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="15.00">Nothing moves by itself</text>
+<text text-anchor="start" x="13.5" y="-56" font-family="Helvetica,sans-Serif" font-size="15.00">Scheduling, cancelling and TEs do</text>
+<text text-anchor="start" x="13.5" y="-41" font-family="Helvetica,sans-Serif" font-size="15.00">NOT transfer from Read&#45;Only to</text>
+<text text-anchor="start" x="13.5" y="-26" font-family="Helvetica,sans-Serif" font-size="15.00">Epic</text>
+<text text-anchor="start" x="13.5" y="-11" font-family="Helvetica,sans-Serif" font-size="15.00">One email can list several GEs</text>
+</g>
+<!-- e_s&#45;&gt;e_n -->
+</g>
+</svg>
+</div><p class="top"><a href="#top">Back to the top</a></p></div></details></section><section id="sec-ref" class="sec-closed"><details class="secd"><summary><h2>Reference</h2></summary><div class="secbody"><p class="when">Look things up here. You do not need to read this top to bottom.</p>
+<h3 id="dt-numbers">Decision trees</h3><div class="tbl"><table><tr><th>Epic number</th><th>Tree</th><th>Use it for</th></tr>
+<tr><td><b>8049</b></td><td>Primary Care Decision Tree</td><td>Sick/Injury asks PCP, ICC or Orthopedic. Choose ICC: scheduling is limited to the ICC and ECC locations, same day only. Ask and answer the symptom prompts.</td></tr>
+<tr><td><b>8072</b></td><td>ICC Decision Tree (DULY ICC 70008072)</td><td>Reason for visit, then NEW PT - ACUTE VISIT, or EST PT - OFFICE VISIT if seen at a Duly ICC in the last 3 years. Under 2 months: Deny Scheduling.</td></tr>
+</table></div>
+<h3>South Bend Clinic ICC hours</h3><div class="tbl"><table><tr><th>Site</th><th>Hours</th></tr>
+<tr><td>Eddy Street ICC</td><td>Mon–Fri 8 AM to 4 PM Eastern. From 9/7/24 also Sat and Sun 8 AM to 2 PM Eastern.</td></tr>
+<tr><td>Day Road ICC</td><td>Hours did not change.</td></tr>
+</table></div>
+<h3>Help lines</h3><div class="tbl"><table><tr><th>Item</th><th>Contact</th></tr>
+<tr><td>Duly Immediate Care (public phone for every ICC)</td><td>888-693-6437</td></tr>
+<tr><td>ICC hotword ext (INFO GRID)</td><td>630-967-3422</td></tr>
+<tr><td>Compliance hotline and email</td><td>630-545-7600; Compliance@duly.com</td></tr>
+<tr><td>DMG Compliance (release restriction questions)</td><td>630-545-7600 #123</td></tr>
+<tr><td>Language Line</td><td>Transfer campaign: IB D Language Line or 150 (Language Line). Or dial 1-800-523-1786, Client ID 206254, Location 018, Dept 611</td></tr>
+</table></div>
+<p class="top"><a href="#top">Back to the top</a></p></div></details></section></div></main>
+<footer><div class="wrap">Built from the PC/SB Protocols workbook (rev 9/25/26): the ICC tab, ICC & Express Care tab, INFO GRID Immediate Care/Express Care rows, Key Call Types, RX Protocol, Orthopedics, Podiatry, IPD and Covid-19 tabs; the PC & ICC decision tree documentation (ICC tree 70008072); the Primary Care 8049 decision tree tip sheet; Scheduling General Info (rev 9/17/26) and Key Call Types (rev 9/17/26); Paging General Info (4/9/26); the Duly Immediate Care website (where to go, conditions we treat, what to bring); HIPAA cheat sheet (4/16/26) and training deck; Language Line tip sheet; Epic downtime steps from the other call guides; and the QA guidelines (4/21/26).</div></footer>
+<script>
+(function(){
+  var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var beh = reduce ? 'auto' : 'smooth';
+  function go(id){
+    if(id==='top'){window.scrollTo({top:0,behavior:beh});return;}
+    var el=document.getElementById(id);
+    if(!el) return;
+    if(el.tagName==='DETAILS') el.open=true;
+    if(el.tagName==='SECTION'){var sd=el.querySelector('details.secd'); if(sd) sd.open=true;}
+    for(var p=el.parentElement;p;p=p.parentElement){ if(p.tagName==='DETAILS') p.open=true; }
+    var inChart = !!(el.closest && el.closest('svg'));
+    el.scrollIntoView({behavior:beh,block:inChart?'center':'start'});
+  }
+  var NOTES=[
+    [/^then go to Step 4/i,'step4'],
+    [/privacy checks/i,'sec-privacy'],
+    [/ED now list/i,'ed-list'],
+    [/site table/i,'sites-table'],
+    [/treatable conditions/i,'treatable'],
+    [/what to bring/i,'bring'],
+    [/offer order/i,'offer-order'],
+    [/nurse pools/i,'nurse-pools']
+  ];
+  document.querySelectorAll('.chart svg text').forEach(function(t){
+    if(t.closest('g[id^="jump__"]')) return;
+    if(t.getAttribute('font-size')!=='12.00') return;
+    var txt=t.textContent.trim();
+    for(var i=0;i<NOTES.length;i++){
+      if(NOTES[i][0].test(txt)){
+        t.setAttribute('data-go',NOTES[i][1]);
+        t.setAttribute('tabindex','0'); t.setAttribute('role','link');
+        t.setAttribute('aria-label','Jump: '+txt);
+        t.style.cursor='pointer';
+        break;
+      }
+    }
+  });
+  function target(node){
+    var n=node.closest&&node.closest('[data-go]');
+    if(n) return n.getAttribute('data-go');
+    var g=node.closest&&node.closest('g[id^="jump__"]');
+    return g?g.id.split('__')[1]:null;
+  }
+  window.addEventListener('hashchange',function(){var h=location.hash.slice(1); if(h) go(h);});
+  if(location.hash) setTimeout(function(){go(location.hash.slice(1));},0);
+  document.addEventListener('click',function(e){
+    var a=e.target.closest&&e.target.closest('a[href^="#"]');
+    if(a){e.preventDefault();go(a.getAttribute('href').slice(1));return;}
+    var t=target(e.target);
+    if(t){e.preventDefault();go(t);}
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key!=='Enter'&&e.key!==' ')return;
+    var t=target(e.target);
+    if(t){e.preventDefault();go(t);}
+  });
+  document.querySelectorAll('g[id^="jump__"]').forEach(function(g){
+    g.setAttribute('tabindex','0');g.setAttribute('role','link');
+    var tt=g.querySelector('text');g.setAttribute('aria-label','Jump: '+(tt?tt.textContent:'section'));
+  });
+})();
+</script>
+</body></html>
