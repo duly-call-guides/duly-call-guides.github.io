@@ -109,25 +109,24 @@ const RULES=[
  [/switchboard|operator/,'switchboard.html'],
  [/urolog|\buro\b/,'urology.html']
 ];
-/* Non-Central, non-Switchboard skill: show "No Call Guide Found", count down, then try to close.
+/* Non-Central, non-Switchboard skill: show a short message, then try to close after CLOSE_MS.
    Browsers only allow window.close() on script-opened windows, so if it stays open, show a manual-close message. */
 function noGuide(){
- const SECONDS=5;
- document.title='No call guide found';
+ const CLOSE_MS=1000;
+ document.title='Workflows not needed';
  const m=document.querySelector('main');
- m.innerHTML=`<div class="ng"><h1>No Call Guide Found</h1>
-  <p id="ng-msg">This window will close in <strong id="ng-n">${SECONDS}</strong> seconds.</p>
+ m.innerHTML=`<div class="ng"><h1>Workflows Not Needed in This Interaction</h1>
+  <p id="ng-msg">Closing window now…</p>
   <p><button id="ng-close" type="button">Close now</button></p></div>`;
- const msg=document.getElementById('ng-msg'), num=document.getElementById('ng-n'), framed=window.top!==window.self;
+ const msg=document.getElementById('ng-msg'), framed=window.top!==window.self;
  function tryClose(){
   window.close();
   setTimeout(()=>{ if(!window.closed){ msg.innerHTML=framed
     ? '<strong>This tab can\'t close itself. Switch back to the Interaction tab to continue.</strong>'
     : '<strong>This window could not close automatically. Please close it.</strong>'; } },400);
  }
- document.getElementById('ng-close').addEventListener('click',()=>{clearInterval(t);tryClose()});
- let n=SECONDS;
- const t=setInterval(()=>{n--; if(n>0){num.textContent=n} else {clearInterval(t);tryClose()}},1000);
+ const t=setTimeout(tryClose,CLOSE_MS);
+ document.getElementById('ng-close').addEventListener('click',()=>{clearTimeout(t);tryClose()});
 }
 function norm(v){return (v||'').toLowerCase().replace(/[^a-z0-9&]+/g,' ').replace(/&/g,' ').trim()}
 function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re.test(n))return page}return null}
