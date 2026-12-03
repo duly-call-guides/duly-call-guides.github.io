@@ -12,7 +12,9 @@ li{border-bottom:1px solid var(--line)}
 li a{display:block;padding:10px 4px;color:var(--fg);text-decoration:none}
 li a:hover{color:var(--cyan)}
 #none{display:none}
-.ng{margin-top:12vh;text-align:center}
+.ng{margin-top:12vh;text-align:center}.ng h1{margin-bottom:12px}.ng p{color:var(--muted)}.ng strong{color:var(--fg)}
+.ng button{font:inherit;padding:10px 22px;border-radius:10px;border:1px solid var(--line);border-left:6px solid var(--cyan);background:var(--card);color:var(--fg);cursor:pointer}
+.ng button:hover{color:var(--cyan)}.ng button:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
 </style></head><body><main class="wrap">
 <h1>Call guides</h1><p>39 department guides. Type to filter.</p>
 <label for="q" style="position:absolute;left:-9999px">Filter guides</label>
@@ -107,10 +109,25 @@ const RULES=[
  [/switchboard|operator/,'switchboard.html'],
  [/urolog|\buro\b/,'urology.html']
 ];
-/* Non-Central, non-Switchboard skill: replace the page with a simple message. */
+/* Non-Central, non-Switchboard skill: show "No Call Guide Found", count down, then try to close.
+   Browsers only allow window.close() on script-opened windows, so if it stays open, show a manual-close message. */
 function noGuide(){
+ const SECONDS=5;
  document.title='No call guide found';
- document.querySelector('main').innerHTML='<div class="ng"><h1>No Call Guide Found</h1></div>';
+ const m=document.querySelector('main');
+ m.innerHTML=`<div class="ng"><h1>No Call Guide Found</h1>
+  <p id="ng-msg">This window will close in <strong id="ng-n">${SECONDS}</strong> seconds.</p>
+  <p><button id="ng-close" type="button">Close now</button></p></div>`;
+ const msg=document.getElementById('ng-msg'), num=document.getElementById('ng-n'), framed=window.top!==window.self;
+ function tryClose(){
+  window.close();
+  setTimeout(()=>{ if(!window.closed){ msg.innerHTML=framed
+    ? '<strong>This tab can\'t close itself. Switch back to the Interaction tab to continue.</strong>'
+    : '<strong>This window could not close automatically. Please close it.</strong>'; } },400);
+ }
+ document.getElementById('ng-close').addEventListener('click',()=>{clearInterval(t);tryClose()});
+ let n=SECONDS;
+ const t=setInterval(()=>{n--; if(n>0){num.textContent=n} else {clearInterval(t);tryClose()}},1000);
 }
 function norm(v){return (v||'').toLowerCase().replace(/[^a-z0-9&]+/g,' ').replace(/&/g,' ').trim()}
 function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re.test(n))return page}return null}
