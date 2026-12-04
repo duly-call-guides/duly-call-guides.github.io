@@ -132,6 +132,10 @@ function norm(v){return (v||'').toLowerCase().replace(/[^a-z0-9&]+/g,' ').replac
 function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re.test(n))return page}return null}
 (function(){
  const p=new URLSearchParams(location.search), skill=p.get('skill')||'', debug=p.get('debug')==='1';
+ /* Opened by the connector (it always sends these parameters) but no skill, or an outbound-type call: no guide. */
+ const fromConnector=p.has('skill')||p.has('campaign')||p.has('type');
+ const outbound=/outbound|manual|preview|autodial|predictive|progressive/i.test(p.get('type')||'');
+ if(fromConnector&&(outbound||!skill.trim()||/^@.*@$/.test(skill.trim()))){ if(!debug){noGuide();return} }
  if(!skill)return;
  const n=norm(skill), sb=/switchboard/.test(n), central=sb||/\bcentral\b/.test(n), page=sb?(matchGuide(skill.replace(/switchboard|central/ig,' '))||'switchboard.html'):(central?matchGuide(skill.replace(/central/ig,' ')):null);
  if(page&&!debug){location.replace(page==='test-central.html'?page+location.search:page);return}
