@@ -1269,8 +1269,10 @@ Error generating stack: `+ o.message + `
     <div class="cw-wrap"><h1>Customer waiting in queue</h1>
     <p class="cw-wait" id="cw-wait">This customer has been waiting in queue.</p></div>
     <script>
-        /* Queue time comes from the connector parameter queue_time (e.g. @Call.queue_time@). */
+        /* Queue time comes from the connector parameter queue_time (@Call.queue_time@). Five9 sends milliseconds; shown as hr/min/sec. */
         (function(){var q=(new URLSearchParams(location.search).get('queue_time')||'').trim();
+         if(/^\d+$/.test(q)){var t=Math.round(+q/1000),h=Math.floor(t/3600),m=Math.floor(t%3600/60),sec=t%60;
+          q=h?h+' hr '+m+' min':(m?m+' min '+sec+' sec':sec+' sec');}
          if(q&&!/^@.*@$/.test(q)){var el=document.getElementById('cw-wait');el.textContent='This customer has been waiting for ';
           var b=document.createElement('strong');b.textContent=q;el.appendChild(b);el.appendChild(document.createTextNode('.'));}})();
     </script>
