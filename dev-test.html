@@ -1,0 +1,47 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>DEV: call guide tab test</title><style>
+:root{--bg:#F6F8FB;--fg:#16233A;--muted:#52627C;--accent:#12305B;--cyan:#0A8FC4;--card:#FFFFFF;--line:#D3DCE9;--dev:#7A3EB1;--devbg:#F1E8FA;--old:#8A94A6}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;--bg:#0E1626;--fg:#E6ECF5;--muted:#A4B4CB;--accent:#8FD0F5;--cyan:#6CC4F0;--card:#16233A;--line:#2B3A55;--dev:#D2A8F5;--devbg:#2A1B3A;--old:#6B7487}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Arial,sans-serif}
+.wrap{max-width:640px;margin:0 auto;padding:32px 20px}
+.dev{background:var(--devbg);border-left:8px solid var(--dev);border-radius:10px;padding:14px 20px}
+.dev h1{margin:0;font-size:1.6rem;line-height:1.25;color:var(--dev)}.dev p{margin:4px 0 0}
+h2{font-size:1.05rem;color:var(--accent);margin:24px 0 8px}
+table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+th,td{text-align:left;padding:7px 12px;border-top:1px solid var(--line);vertical-align:top}th{color:var(--muted);font-weight:600;width:45%}tr:first-child th,tr:first-child td{border-top:0}
+#log{margin:0;padding-left:20px;color:var(--muted);font-size:.92rem}
+.stale{background:var(--card);border:1px solid var(--line);border-left:8px solid var(--old);border-radius:10px;padding:14px 20px;margin-top:18px}
+.stale[hidden]{display:none}.stale strong{display:block;font-size:1.1rem}
+body.is-stale .dev{opacity:.45}
+</style></head><body><main class="wrap">
+<div class="dev"><h1>DEV test: call guide tab #<span id="tabno">?</span></h1><p id="state">This is the newest call guide tab.</p></div>
+<div class="stale" id="stale" hidden><strong>A newer call guide opened.</strong>This tab tried to close itself but the browser didn't allow it. Please close this tab.</div>
+<h2>This tab</h2><table id="info"></table>
+<h2>Activity</h2><ol id="log"></ol>
+</main><script>
+/* "Newest tab wins": every call guide tab announces itself on a BroadcastChannel.
+   Older tabs that hear a newer announcement close themselves (allowed because Five9 opened them by script).
+   DEV channel name, so it never affects production pages. */
+(function(){
+ var CHANNEL='duly-call-guide-dev';
+ var me={id:Math.random().toString(36).slice(2,8), at:Date.now()};
+ var p=new URLSearchParams(location.search), e=function(v){return String(v).replace(/[<>&"]/g,function(c){return{'<':'&lt;','>':'&gt;','&':'&amp;','"':'&quot;'}[c]})};
+ function log(t){var li=document.createElement('li');li.textContent=new Date().toLocaleTimeString()+': '+t;document.getElementById('log').appendChild(li);}
+ document.getElementById('tabno').textContent=me.id;
+ document.getElementById('info').innerHTML=[['Tab ID',me.id],['Opened at',new Date(me.at).toLocaleTimeString()],['Skill received',p.get('skill')||'(none)'],
+  ['Campaign received',p.get('campaign')||'(none)'],['Opened by a script',window.opener?'Yes':'No / not detectable'],['Inside a frame',window.top!==window.self?'Yes':'No']]
+  .map(function(r){return '<tr><th>'+e(r[0])+'</th><td>'+e(r[1])+'</td></tr>'}).join('');
+ if(!('BroadcastChannel' in window)){log('This browser does not support BroadcastChannel; tab cleanup is unavailable.');return;}
+ var ch=new BroadcastChannel(CHANNEL), stale=false;
+ ch.onmessage=function(ev){var m=ev.data||{};
+  if(m.type==='hello'&&m.id!==me.id){
+   if(m.at>=me.at&&!stale){stale=true;log('Newer tab '+m.id+' opened. Closing this one.');
+     document.body.classList.add('is-stale');document.getElementById('state').textContent='Replaced by tab #'+m.id+'.';
+     ch.postMessage({type:'closing',id:me.id,by:m.id});
+     window.close();
+     setTimeout(function(){if(!window.closed){document.getElementById('stale').hidden=false;log('Browser blocked the close.');}},400);}
+   else if(m.at<me.at){ch.postMessage({type:'hello',id:me.id,at:me.at});}   /* an older tab woke up late: re-announce */
+  } else if(m.type==='closing'&&m.by===me.id){log('Closed older tab '+m.id+'.');}
+ };
+ ch.postMessage({type:'hello',id:me.id,at:me.at}); log('Announced this tab to other call guide tabs.');
+})();
+</script></body></html>
