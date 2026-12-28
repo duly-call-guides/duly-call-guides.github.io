@@ -69,6 +69,7 @@ q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;li.
    Rules are checked top to bottom; first match wins, so specific rules come first. */
 const RULES=[
  [/\bdavid test\b/,'test-central.html'],
+ [/^d training [12]$/,'general-surgery.html'],   /* D_Central_Training_1 and _2 only */
  [/gyn ?onc|gynecologic onc/,'gyn-onc.html'],
  [/high ?risk ?breast|\bhrb\b/,'high-risk-breast.html'],
  [/mammo/,'radiology-mammo.html'],
