@@ -25,4 +25,26 @@ const rows=[['Skill received',p.get('skill')||'(none)'],['Campaign received',p.g
  ['Opened by a script (opener found)',window.opener?'Yes':'No / not detectable'],['History entries in this tab',history.length],['Inside a frame',window.top!==window.self?'Yes':'No']];
 document.getElementById('diag').innerHTML=rows.map(r=>`<tr><th>${e(r[0])}</th><td>${e(r[1])}</td></tr>`).join('');
 document.getElementById('closeBtn').addEventListener('click',()=>{window.close();setTimeout(()=>{if(!window.closed)document.getElementById('closeResult').innerHTML='<strong>Edge blocked the close.</strong> Office-skill windows will show the "please close it" message in this setup.'},400)});
-</script></body></html>
+</script><script>
+/* Duly call guide tab cleanup ("newest tab wins").
+   Only tabs opened by the Five9 connector take part (the router marks them in sessionStorage).
+   When a newer call guide tab opens, older ones close themselves; if the browser blocks it, they show a notice. */
+(function(){
+ var KEY='duly_call_tab', CHANNEL='duly-call-guide', at=0;
+ try{at=+sessionStorage.getItem(KEY)||0;}catch(e){}
+ if(!at||!('BroadcastChannel' in window))return;
+ var ch=new BroadcastChannel(CHANNEL), me=Math.random().toString(36).slice(2), done=false;
+ function stale(){
+  if(done)return; done=true; try{window.close();}catch(e){}
+  setTimeout(function(){ if(window.closed)return;
+   var n=document.createElement('div'); n.setAttribute('role','status');
+   n.style.cssText='position:fixed;top:0;left:0;right:0;z-index:99999;padding:12px 18px;background:#5B6476;color:#fff;font:600 16px/1.4 "Segoe UI",system-ui,Arial,sans-serif;text-align:center';
+   n.textContent='A newer call guide opened for your current call. Please close this tab.';
+   document.body.appendChild(n); document.body.style.opacity='.98'; },400);
+ }
+ ch.onmessage=function(ev){var m=ev.data||{}; if(m.t!=='hello'||m.id===me)return;
+  if(m.at>at)stale(); else if(m.at<at)ch.postMessage({t:'hello',id:me,at:at});};
+ ch.postMessage({t:'hello',id:me,at:at});
+})();
+</script>
+</body></html>
