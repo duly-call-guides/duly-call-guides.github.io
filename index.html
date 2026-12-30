@@ -69,7 +69,8 @@ q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let n=0;li.
    Rules are checked top to bottom; first match wins, so specific rules come first. */
 const RULES=[
  [/\bdavid test\b/,'test-central.html'],
- [/^d training [12]$/,'general-surgery.html'],   /* D_Central_Training_1 and _2 only */
+ /* Training/test skills: open a random guide from the list below (RANDOM is handled in the router). */
+ [/\btraining\b|^d test scheduling$/,'RANDOM'],
  [/gyn ?onc|gynecologic onc/,'gyn-onc.html'],
  [/high ?risk ?breast|\bhrb\b/,'high-risk-breast.html'],
  [/mammo/,'radiology-mammo.html'],
@@ -140,10 +141,13 @@ function matchGuide(name){const n=norm(name);for(const [re,page] of RULES){if(re
  if(fromConnector&&(outbound||!skill.trim()||/^@.*@$/.test(skill.trim()))){ if(!debug){noGuide();return} }
  if(!skill)return;
  const n=norm(skill), sb=/switchboard/.test(n), central=sb||/\bcentral\b/.test(n), page=sb?(matchGuide(skill.replace(/switchboard|central/ig,' '))||'switchboard.html'):(central?matchGuide(skill.replace(/central/ig,' ')):null);
- if(page&&!debug){location.replace(page==='test-central.html'?page+location.search:page);return}
+ /* RANDOM rule: pick any guide from the list on this page. */
+ const guides=[...document.querySelectorAll('#list a')].map(x=>x.getAttribute('href'));
+ const go=page==='RANDOM'?guides[Math.floor(Math.random()*guides.length)]:page;
+ if(go&&!debug){location.replace(go==='test-central.html'?go+location.search:go);return}
  if(!central&&!debug){noGuide();return}
  const box=document.createElement('p');box.id='route';
- box.textContent=debug?`Skill "${skill}" → ${central?(page||'no guide matched'):'not a Central or Switchboard skill, no guide opened'}`:
+ box.textContent=debug?`Skill "${skill}" → ${central?(page==='RANDOM'?`random guide (this time: ${go})`:(page||'no guide matched')):'not a Central or Switchboard skill, no guide opened'}`:
    (central?`No guide is mapped to skill "${skill}". Pick one below.`:'');
  if(box.textContent)document.querySelector('h1').after(box);
 })();
